@@ -15,6 +15,8 @@ DOCS_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs"
 )
 OUTPUT = os.path.join(DOCS_DIR, "assets", "word_data.json")
+PAPER_OUTPUT = os.path.join(DOCS_DIR, "assets", "paper_data.json")
+ABSTRACT_OUTPUT = os.path.join(DOCS_DIR, "assets", "abstract_data.json")
 
 
 REPO_DIR = os.path.dirname(DOCS_DIR)
@@ -30,6 +32,16 @@ TRACK_CANONICAL = {
 def compute_content_hash(total_papers, keywords, stats):
     payload = json.dumps(
         {"total_papers": total_papers, "keywords": keywords, "stats": stats},
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
+
+
+def compute_paper_hash(papers):
+    payload = json.dumps(
+        papers,
         ensure_ascii=False,
         sort_keys=True,
         separators=(",", ":"),
@@ -162,6 +174,71 @@ def extract_heading(content):
     return match.group(1).strip() if match else ""
 
 
+def extract_paper_title(content, body, frontmatter, relpath):
+    """Return a readable title for both frontmatter and legacy paper pages."""
+    title = extract_heading(body) or extract_frontmatter_field(frontmatter, "title")
+    if title:
+        return title
+
+    # Some imported proceedings (notably DAC 2026) start with an unmarked
+    # English title before the author line instead of a Markdown H1.
+    for line in body.splitlines():
+        candidate = line.strip().strip("#`*_ ")
+        if not candidate:
+            continue
+        if candidate.lower().startswith(("authors:", "authors：", "作者:", "作者：")):
+            break
+        if not candidate.startswith(("<", "[", "---")):
+            return candidate
+        break
+
+    fallback = os.path.splitext(os.path.basename(relpath))[0]
+    return re.sub(r"[-_]+", " ", fallback).strip().title()
+
+
+def clean_search_text(value):
+    """Flatten Markdown/HTML content into readable searchable text."""
+    text = str(value or "")
+    text = re.sub(r'!\[([^\]]*)\]\([^)]*\)', r'\1', text)
+    text = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text)
+    text = re.sub(r'<[^>]+>', ' ', text)
+    text = html.unescape(text)
+    text = re.sub(r'^[>\-*+]\s*', '', text, flags=re.MULTILINE)
+    text = re.sub(r'[`*_]+', '', text)
+    text = re.sub(r'\s+', ' ', text)
+    return text.strip().strip('-').strip()
+
+
+def extract_section(body, headings):
+    """Extract a level-2 Markdown section by any of the supplied headings."""
+    heading_pattern = "|".join(re.escape(name) for name in headings)
+    match = re.search(
+        rf'^##\s+(?:{heading_pattern})\s*$',
+        body,
+        flags=re.MULTILINE | re.IGNORECASE,
+    )
+    if not match:
+        return ""
+    remainder = body[match.end():]
+    next_heading = re.search(r'^#{1,2}\s+.+$', remainder, flags=re.MULTILINE)
+    section = remainder[:next_heading.start()] if next_heading else remainder
+    section = re.split(r'^---\s*$', section, maxsplit=1, flags=re.MULTILINE)[0]
+    return clean_search_text(section)
+
+
+def extract_chinese_title(body):
+    section_title = extract_section(body, ("中文标题",))
+    if section_title:
+        return section_title.split("。", 1)[0].strip()
+
+    inline = re.search(
+        r'^\*\*中文标题\s*[:：]?\s*\*\*\s*[:：]?\s*(.+?)\s*$',
+        body,
+        flags=re.MULTILINE,
+    )
+    return clean_search_text(inline.group(1)) if inline else ""
+
+
 def paper_sort_key(paper):
     year = re.search(r'(\d{4})', paper["conf"])
     year_value = -int(year.group(1)) if year else 0
@@ -175,8 +252,9 @@ def normalize(tag):
 
     if not tag or tag in SKIP_SET or compact in SKIP_SET:
         return None
-    # Pattern skip: pure institution-like all-caps or contains digits (year)
-    if re.match(r'^[A-Z]+\d{4}$', tag):
+    # Conference/year identifiers are navigation metadata, not research keywords.
+    # Match mixed-case names too (e.g. EuroSys2026, PPoPP-2026, DAC 2026).
+    if re.fullmatch(r'[A-Za-z]+[-_ ]?20\d{2}', tag):
         return None
     translated = ZH_TO_EN.get(tag, ZH_TO_EN.get(compact, None))
     if translated:
@@ -193,7 +271,7 @@ def normalize_body_keyword(keyword):
     Returns a list to support bilingual expansion (Chinese term + mapped English term).
     """
     kw = re.sub(r"\s+", " ", str(keyword or "").strip())
-    kw = kw.strip("\"'`[](){}<>「」『』")
+    kw = kw.strip("\"'`*_[](){}<>「」『』").strip()
     kw = kw.strip("。．.!?;；,:：")
     if not kw:
         return []
@@ -354,13 +432,21 @@ def generate():
         lambda: {"count": 0, "by_conf": defaultdict(int), "papers": {}}
     )
     total_papers = 0
+    papers = []
+    abstracts = []
     # Per-conference and per-track raw counts (ALL non-index .md files)
     per_conf_raw = defaultdict(int)   # e.g. {"HPCA 2025": 19}
     per_track_raw = defaultdict(int)  # e.g. {"HPCA/2025/fhe": 4}
 
     for root, dirs, files in os.walk(DOCS_DIR):
         # Skip non-content dirs
-        dirs[:] = [d for d in dirs if d not in ("assets", "stylesheets", ".git", "site")]
+        dirs[:] = [
+            d for d in dirs
+            if d not in (
+                "assets", "stylesheets", ".git", "site",
+                "ccflist", "search-keyword", "search-title", "search-abstract",
+            )
+        ]
         for fname in files:
             if (
                 fname in {"index.md", "Code-and-Artifacts.md"}
@@ -386,10 +472,8 @@ def generate():
                 content = f.read()
 
             fm = re.match(r"^---\s*\n(.*?)\n---", content, re.DOTALL)
-            if not fm:
-                continue
-            frontmatter = fm.group(1)
-            body = content[fm.end():]
+            frontmatter = fm.group(1) if fm else ""
+            body = content[fm.end():] if fm else content
 
             # Inline array: tags: ["a", "b"]
             inline = re.search(r'tags:\s*\[([^\]]+)\]', frontmatter)
@@ -406,15 +490,34 @@ def generate():
                         block.group(1), re.MULTILINE
                     )
 
-            paper_title = extract_heading(body) or extract_frontmatter_field(frontmatter, "title")
+            paper_title = extract_paper_title(content, body, frontmatter, relpath)
+            paper_title_zh = extract_chinese_title(body)
             paper_desc = extract_frontmatter_field(frontmatter, "description")
             paper_url = relpath_to_url(relpath)
             paper_meta = {
-                "title": paper_title or os.path.splitext(os.path.basename(relpath))[0],
+                "title": paper_title,
+                "title_zh": paper_title_zh,
                 "url": paper_url,
                 "conf": conf,
                 "summary": paper_desc,
             }
+            papers.append(paper_meta)
+
+            abstract_en = extract_section(body, ("英文摘要", "English Abstract"))
+            abstract_zh = extract_section(body, ("中文摘要", "Chinese Abstract"))
+            abstract_other = ""
+            if not abstract_en and not abstract_zh:
+                abstract_other = extract_section(body, ("摘要摘录", "摘要", "Abstract"))
+            if abstract_en or abstract_zh or abstract_other:
+                abstracts.append({
+                    "title": paper_title,
+                    "title_zh": paper_title_zh,
+                    "url": paper_url,
+                    "conf": conf,
+                    "abstract_en": abstract_en,
+                    "abstract_zh": abstract_zh,
+                    "abstract_other": abstract_other,
+                })
 
             seen_tags = set()
             for raw in raw_tags:
@@ -469,13 +572,18 @@ def generate():
 
     # Sort by count descending and keep the full keyword set for the homepage table
     keywords.sort(key=lambda x: (-x["count"], x["text"]))
+    papers.sort(key=paper_sort_key)
+    abstracts.sort(key=paper_sort_key)
 
     # ── Build stats section ──────────────────────────────────────────────
     # conferences_count: top-level conf dirs in docs/ (e.g. HPCA, ISCA, ...)
     conf_dirs = [
         d for d in os.listdir(DOCS_DIR)
         if os.path.isdir(os.path.join(DOCS_DIR, d))
-        and d not in ("assets", "stylesheets", ".git", "site")
+        and d not in (
+            "assets", "stylesheets", ".git", "site",
+            "ccflist", "search-keyword", "search-title", "search-abstract",
+        )
     ]
     conferences_count = len(conf_dirs)
 
@@ -511,6 +619,52 @@ def generate():
         "per_conf":           per_conf_stats,
         "per_track":          dict(per_track_raw),
     }
+
+    paper_content_hash = compute_paper_hash(papers)
+    paper_data = {
+        "updated":      datetime.now().strftime("%Y-%m-%d"),
+        "content_hash": paper_content_hash,
+        "total_papers": len(papers),
+        "papers":       papers,
+    }
+    previous_papers = None
+    if os.path.exists(PAPER_OUTPUT):
+        try:
+            with open(PAPER_OUTPUT, encoding="utf-8") as f:
+                previous_papers = json.load(f)
+        except Exception:
+            previous_papers = None
+
+    if previous_papers and previous_papers.get("content_hash") == paper_content_hash:
+        print(f"✅ paper_data.json unchanged: {len(papers)} paper titles")
+    else:
+        os.makedirs(os.path.dirname(PAPER_OUTPUT), exist_ok=True)
+        with open(PAPER_OUTPUT, "w", encoding="utf-8") as f:
+            json.dump(paper_data, f, ensure_ascii=False, indent=2)
+        print(f"✅ paper_data.json updated: {len(papers)} paper titles")
+
+    abstract_content_hash = compute_paper_hash(abstracts)
+    abstract_data = {
+        "updated":        datetime.now().strftime("%Y-%m-%d"),
+        "content_hash":   abstract_content_hash,
+        "total_abstracts": len(abstracts),
+        "papers":         abstracts,
+    }
+    previous_abstracts = None
+    if os.path.exists(ABSTRACT_OUTPUT):
+        try:
+            with open(ABSTRACT_OUTPUT, encoding="utf-8") as f:
+                previous_abstracts = json.load(f)
+        except Exception:
+            previous_abstracts = None
+
+    if previous_abstracts and previous_abstracts.get("content_hash") == abstract_content_hash:
+        print(f"✅ abstract_data.json unchanged: {len(abstracts)} searchable abstracts")
+    else:
+        os.makedirs(os.path.dirname(ABSTRACT_OUTPUT), exist_ok=True)
+        with open(ABSTRACT_OUTPUT, "w", encoding="utf-8") as f:
+            json.dump(abstract_data, f, ensure_ascii=False, indent=2)
+        print(f"✅ abstract_data.json updated: {len(abstracts)} searchable abstracts")
 
     content_hash = compute_content_hash(total_papers, keywords, stats)
     previous = None

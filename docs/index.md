@@ -47,9 +47,17 @@ hide:
 
 </div>
 
-<div class="directions-section">
-  <a class="directions-cta__button" href="research-directions/">
-    查看全部关键词
+<div class="directions-section directions-cta">
+  <a class="directions-cta__button" href="search-keyword/">
+    按论文关键词检索
+    <span aria-hidden="true">→</span>
+  </a>
+  <a class="directions-cta__button" href="search-title/">
+    按论文标题检索
+    <span aria-hidden="true">→</span>
+  </a>
+  <a class="directions-cta__button" href="search-abstract/">
+    按论文摘要检索
     <span aria-hidden="true">→</span>
   </a>
 </div>

@@ -29,6 +29,10 @@ memory reliability, homomorphic encryption, LLM inference acceleration, PIM, and
 - English search experience:
   - Search placeholder in English
   - Focus suggestions show top 10 trending keywords from word cloud data
+- Catalog search pages:
+  - Keyword search with fuzzy matching
+  - Paper-title search covering both English and Chinese titles
+  - Paper-abstract search covering both English and Chinese abstracts
 - Dynamic academic keyword word cloud on homepage:
   - Fully English keywords
   - Font size strictly follows keyword frequency
