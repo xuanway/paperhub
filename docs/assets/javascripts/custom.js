@@ -142,6 +142,17 @@
   ─────────────────────────────────────────────────────────── */
   var CATALOG_RESULT_LIMIT = 200;
 
+  // Keywords exist on two tiers: curated tags written by hand, and keywords
+  // derived from title/abstract for papers that ship without any.  Both are
+  // searchable and both appear in the "browse all keywords" table, but only
+  // curated ones feed the word cloud and trending suggestions, which are meant
+  // to highlight research directions rather than generic vocabulary.
+  function curatedKeywords(data) {
+    var all = (data && data.keywords) || [];
+    var curated = all.filter(function (kw) { return !kw.auto; });
+    return curated.length ? curated : all;
+  }
+
   function normalizeSearchText(value) {
     var text = String(value || "");
     try { text = text.normalize("NFKD"); } catch (_err) {}
@@ -207,7 +218,7 @@
         item.abstract_other || "",
       ].join(" ");
     }
-    return item[textKey] || "";
+    return [item[textKey] || "", (item.aliases || []).join(" ")].join(" ");
   }
 
   function prepareCatalogText(item, textKey) {
@@ -315,7 +326,10 @@
     }
   }
 
+  var _keywordFallbackSeq = 0;
+
   function renderKeywordSearchResults(query, matches, shouldScroll) {
+    _keywordFallbackSeq++;  // cancel any in-flight fallback render
     var section = document.getElementById("keyword-results");
     var title = document.getElementById("keyword-results-title");
     var meta = document.getElementById("keyword-results-meta");
@@ -347,6 +361,84 @@
     section.classList.add("is-active");
     setSearchParam("keyword", query);
     if (shouldScroll) section.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  // Keyword search only knows the tag vocabulary; when a query is not in it we
+  // still want to surface papers whose title or abstract mentions it.
+  function renderKeywordFallbackResults(query, titleMatches, abstractMatches, complete) {
+    var section = document.getElementById("keyword-results");
+    var title = document.getElementById("keyword-results-title");
+    var meta = document.getElementById("keyword-results-meta");
+    var list = document.getElementById("keyword-results-list");
+    if (!section || !title || !meta || !list) return;
+
+    var seen = {};
+    var merged = [];
+    (abstractMatches || []).forEach(function (match) {
+      var paper = match.item;
+      if (!paper || !paper.url || seen[paper.url]) return;
+      seen[paper.url] = true;
+      merged.push({ paper: paper, score: match.score, fromAbstract: true });
+    });
+    (titleMatches || []).forEach(function (match) {
+      var paper = match.item;
+      if (!paper || !paper.url || seen[paper.url]) return;
+      seen[paper.url] = true;
+      merged.push({ paper: paper, score: match.score, fromAbstract: false });
+    });
+    merged.sort(function (left, right) { return right.score - left.score; });
+
+    var counts = [];
+    if ((titleMatches || []).length) counts.push("标题 " + titleMatches.length + " 篇");
+    if ((abstractMatches || []).length) counts.push("摘要 " + abstractMatches.length + " 篇");
+
+    title.textContent = "“" + query + "”的标题与摘要检索结果";
+    meta.textContent = "关键词库暂未收录该词，已回退到标题与摘要检索" +
+      (counts.length ? " · " + counts.join(" · ") : "") +
+      (complete ? "" : " · 正在补全摘要结果…");
+
+    if (!merged.length) {
+      list.innerHTML = '<div class="wc-results__empty">没有与“' + esc(query) + '”匹配的关键词、标题或摘要。</div>';
+    } else {
+      list.innerHTML = merged.slice(0, CATALOG_RESULT_LIMIT).map(function (entry) {
+        return entry.fromAbstract
+          ? renderAbstractCards([entry.paper], query)
+          : renderPaperCards([entry.paper], query, false);
+      }).join("");
+    }
+    section.classList.add("is-active");
+    setSearchParam("keyword", query);
+  }
+
+  function runKeywordFallback(query, shouldScroll) {
+    var section = document.getElementById("keyword-results");
+    var title = document.getElementById("keyword-results-title");
+    var meta = document.getElementById("keyword-results-meta");
+    var list = document.getElementById("keyword-results-list");
+    if (!section || !title || !meta || !list) return;
+
+    var token = ++_keywordFallbackSeq;
+    title.textContent = "“" + query + "”的标题与摘要检索结果";
+    meta.textContent = "关键词库暂未收录该词，正在检索论文标题与摘要…";
+    list.innerHTML = '<div class="wc-results__empty">正在检索标题与摘要，请稍候…</div>';
+    section.classList.add("is-active");
+    setSearchParam("keyword", query);
+    if (shouldScroll) section.scrollIntoView({ behavior: "smooth", block: "start" });
+
+    loadPaperData().then(function (paperData) {
+      if (token !== _keywordFallbackSeq) return null;
+      var titleMatches = findCatalogMatches(paperData.papers || [], query, "title");
+      renderKeywordFallbackResults(query, titleMatches, [], false);
+      return loadAbstractData().then(function (abstractData) {
+        if (token !== _keywordFallbackSeq) return;
+        var abstractMatches = findCatalogMatches(abstractData.papers || [], query, "abstract");
+        renderKeywordFallbackResults(query, titleMatches, abstractMatches, true);
+      });
+    }).catch(function () {
+      if (token !== _keywordFallbackSeq) return;
+      meta.textContent = "回退检索失败，请刷新页面后重试。";
+      list.innerHTML = '<div class="wc-results__empty">标题/摘要数据加载失败。</div>';
+    });
   }
 
   function renderPaperSearchResults(query, matches, shouldScroll) {
@@ -629,7 +721,10 @@
         var query = String(rawQuery || "").trim();
         if (!query || !ready) return;
         var matches = findCatalogMatches(items, query, config.textKey);
-        if (mode === "keyword") renderKeywordSearchResults(query, matches, shouldScroll);
+        if (mode === "keyword") {
+          if (matches.length) renderKeywordSearchResults(query, matches, shouldScroll);
+          else runKeywordFallback(query, shouldScroll);
+        }
         else if (mode === "abstract") renderAbstractSearchResults(query, matches, shouldScroll);
         else renderPaperSearchResults(query, matches, shouldScroll);
         closeDropdown();
@@ -681,6 +776,256 @@
   }
 
   /* ───────────────────────────────────────────────────────────
+     3b. CUSTOM SEARCH  (one query, applied to selected fields)
+  ─────────────────────────────────────────────────────────── */
+  var CATALOG_COMBO_FIELDS = {
+    keyword: { label: "关键词", textKey: "text" },
+    title: { label: "论文标题", textKey: "title" },
+    abstract: { label: "摘要内容", textKey: "abstract" },
+  };
+
+  var CATALOG_COMBO_MODES = {
+    all: { label: "同时满足全部条件（AND）" },
+    any: { label: "满足任一条件（OR）" },
+  };
+
+  function comboPaperIndex(paperData, abstractData) {
+    var index = {};
+    (paperData && paperData.papers || []).forEach(function (paper) {
+      if (paper && paper.url) index[paper.url] = { meta: paper, abstract: null };
+    });
+    (abstractData && abstractData.papers || []).forEach(function (paper) {
+      if (!paper || !paper.url) return;
+      if (!index[paper.url]) index[paper.url] = { meta: paper, abstract: paper };
+      else index[paper.url].abstract = paper;
+    });
+    return index;
+  }
+
+  function initCustomSearch() {
+    var root = document.querySelector("[data-custom-search]");
+    if (!root || root._phCustomInit) return;
+    root._phCustomInit = true;
+
+    var form = root.querySelector("form");
+    var input = root.querySelector("#custom-search-input");
+    var hint = document.getElementById("custom-search-hint");
+    var section = document.getElementById("custom-search-results");
+    var sectionTitle = document.getElementById("custom-search-results-title");
+    var sectionMeta = document.getElementById("custom-search-results-meta");
+    var list = document.getElementById("custom-search-results-list");
+    if (!form || !input || !section || !list) return;
+
+    var defaultHint = hint ? hint.textContent.trim() : "";
+    var searchToken = 0;
+
+    function fieldInputs() {
+      return Array.prototype.slice.call(
+        form.querySelectorAll("input[name=catalog-combo-field]")
+      );
+    }
+
+    function selectedFields() {
+      return fieldInputs()
+        .filter(function (box) { return box.checked; })
+        .map(function (box) { return box.value; })
+        .filter(function (value) { return CATALOG_COMBO_FIELDS[value]; });
+    }
+
+    function currentMode() {
+      var checked = form.querySelector("input[name=catalog-combo-mode]:checked");
+      var value = checked ? checked.value : "any";
+      return CATALOG_COMBO_MODES[value] ? value : "any";
+    }
+
+    function fieldsLabel(fields) {
+      return fields.map(function (field) { return CATALOG_COMBO_FIELDS[field].label; }).join(" + ");
+    }
+
+    function renderResults(query, fields, mode, counts, papers, shouldScroll) {
+      var modeInfo = CATALOG_COMBO_MODES[mode];
+      sectionTitle.textContent = "“" + query + "”的组合检索结果";
+
+      var countParts = fields.map(function (field) {
+        return CATALOG_COMBO_FIELDS[field].label + " " + counts[field] + " 篇";
+      });
+      sectionMeta.textContent = countParts.join(" · ") +
+        " · " + modeInfo.label + "后 " + papers.length + " 篇";
+
+      if (!papers.length) {
+        list.innerHTML = mode === "all"
+          ? '<div class="wc-results__empty">没有同时满足全部勾选项目的论文，可切换为“满足任一条件”，或减少勾选项目。</div>'
+          : '<div class="wc-results__empty">没有与“' + esc(query) + '”匹配的论文，可更换检索内容或勾选更多检索项目。</div>';
+      } else {
+        list.innerHTML = papers.slice(0, CATALOG_RESULT_LIMIT).map(function (entry) {
+          return entry.abstract
+            ? renderAbstractCards([entry.abstract], entry.abstractQuery)
+            : renderPaperCards([entry.meta], query, true);
+        }).join("");
+      }
+      section.classList.add("is-active");
+      if (shouldScroll) section.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function runSearch(shouldScroll) {
+      var query = input.value.trim();
+      var fields = selectedFields();
+      var mode = currentMode();
+
+      if (!fields.length) {
+        if (hint) hint.textContent = "请至少勾选一个检索项目（关键词、论文标题或摘要内容）。";
+        return;
+      }
+      if (!query) {
+        if (hint) hint.textContent = "请输入要检索的内容。";
+        return;
+      }
+
+      var token = ++searchToken;
+      if (hint) hint.textContent = "正在检索“" + fieldsLabel(fields) + "”，请稍候…";
+      sectionMeta.textContent = "正在组合检索…";
+      list.innerHTML = '<div class="wc-results__empty">正在加载检索数据，请稍候…</div>';
+      section.classList.add("is-active");
+
+      Promise.all([loadWCD(), loadPaperData(), loadAbstractData()]).then(function (results) {
+        if (token !== searchToken) return;
+        var wordData = results[0], paperData = results[1], abstractData = results[2];
+        var sources = {
+          keyword: wordData.keywords || [],
+          title: paperData.papers || [],
+          abstract: abstractData.papers || [],
+        };
+
+        var matched = {};
+        var counts = {};
+        fields.forEach(function (field) {
+          matched[field] = findCatalogMatches(
+            sources[field], query, CATALOG_COMBO_FIELDS[field].textKey
+          );
+        });
+
+        var sets = [];
+        var scores = {};
+        var abstractUrls = {};
+        function addSet(field) {
+          var urls = {};
+          matched[field].forEach(function (match) {
+            var urls_ = field === "keyword"
+              ? (match.item.papers || []).map(function (paper) { return paper.url; })
+              : [match.item.url];
+            urls_.forEach(function (url) {
+              urls[url] = true;
+              scores[url] = (scores[url] || 0) + match.score;
+            });
+            if (field === "abstract") abstractUrls[match.item.url] = true;
+          });
+          counts[field] = Object.keys(urls).length;
+          sets.push(urls);
+        }
+        fields.forEach(addSet);
+
+        var combined;
+        if (mode === "any") {
+          combined = {};
+          sets.forEach(function (set) {
+            Object.keys(set).forEach(function (url) { combined[url] = true; });
+          });
+        } else {
+          combined = Object.assign({}, sets[0]);
+          for (var i = 1; i < sets.length; i++) {
+            Object.keys(combined).forEach(function (url) {
+              if (!sets[i][url]) delete combined[url];
+            });
+          }
+        }
+
+        var index = comboPaperIndex(paperData, abstractData);
+        var papers = Object.keys(combined)
+          .filter(function (url) { return index[url]; })
+          .sort(function (left, right) {
+            var diff = (scores[right] || 0) - (scores[left] || 0);
+            if (diff) return diff;
+            return String(index[left].meta.title || "").localeCompare(String(index[right].meta.title || ""));
+          })
+          .map(function (url) {
+            return {
+              meta: index[url].meta,
+              abstract: abstractUrls[url] ? index[url].abstract : null,
+              abstractQuery: query,
+            };
+          });
+
+        setSearchParams(query, fields, mode);
+        renderResults(query, fields, mode, counts, papers, shouldScroll);
+        if (hint) hint.textContent = defaultHint;
+      }).catch(function () {
+        if (token !== searchToken) return;
+        if (hint) hint.textContent = "检索数据加载失败，请刷新页面后重试。";
+        sectionMeta.textContent = "检索数据加载失败。";
+        list.innerHTML = '<div class="wc-results__empty">请检查网络后刷新页面重试。</div>';
+      });
+    }
+
+    function setSearchParams(query, fields, mode) {
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set("q", query);
+        url.searchParams.set("fields", fields.join(","));
+        url.searchParams.set("mode", mode);
+        history.replaceState(null, "", url.toString());
+      } catch (_err) {}
+    }
+
+    function readSearchParams() {
+      var params;
+      try {
+        params = new URL(window.location.href).searchParams;
+      } catch (_err) {
+        return null;
+      }
+      var query = params.get("q") || "";
+      if (!query) return null;
+      var fields = (params.get("fields") || "keyword,title,abstract")
+        .split(",")
+        .filter(function (value) { return CATALOG_COMBO_FIELDS[value]; });
+      return {
+        query: query,
+        fields: fields.length ? fields : ["keyword"],
+        mode: params.get("mode") === "all" ? "all" : "any",
+      };
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      runSearch(true);
+    });
+
+    form.addEventListener("reset", function () {
+      searchToken++;
+      section.classList.remove("is-active");
+      sectionTitle.textContent = "组合检索";
+      sectionMeta.textContent = "输入检索内容并勾选检索项目后开始检索，结果会显示命中数与论文列表。";
+      list.innerHTML = '<div class="wc-results__empty">组合结果将显示论文标题、会议信息与命中片段。</div>';
+      if (hint) hint.textContent = defaultHint;
+      try {
+        var url = new URL(window.location.href);
+        ["q", "fields", "mode"].forEach(function (key) { url.searchParams.delete(key); });
+        history.replaceState(null, "", url.toString());
+      } catch (_err) {}
+    });
+
+    var initial = readSearchParams();
+    if (!initial) return;
+    input.value = initial.query;
+    fieldInputs().forEach(function (box) {
+      box.checked = initial.fields.indexOf(box.value) !== -1;
+    });
+    var modeInput = form.querySelector('input[name=catalog-combo-mode][value="' + initial.mode + '"]');
+    if (modeInput) modeInput.checked = true;
+    runSearch(false);
+  }
+
+  /* ───────────────────────────────────────────────────────────
      4. SITE SEARCH SUGGESTIONS  (top-10 keywords on focus)
   ─────────────────────────────────────────────────────────── */
   function initSearch() {
@@ -707,7 +1052,7 @@
       }
 
       if (_wcd) {
-        populate(_wcd.keywords);
+        populate(curatedKeywords(_wcd));
         return;
       }
 
@@ -715,7 +1060,7 @@
       drop.style.display = "block";
       loadWCD()
         .then(function (d) {
-          if (document.activeElement === inp && !inp.value.trim()) populate(d.keywords);
+          if (document.activeElement === inp && !inp.value.trim()) populate(curatedKeywords(d));
         })
         .catch(function () { drop.style.display = "none"; });
     }
@@ -928,7 +1273,7 @@
     var tableWrap = body.closest(".directions-table-wrap");
     var width = tableWrap ? tableWrap.clientWidth : window.innerWidth;
     var columns = getDirectionsColumnCount(width);
-    var directionsCount = (data.stats && (data.stats.keywords_count || data.stats.directions_count)) || keywords.length;
+    var directionsCount = keywords.length;
     var html = '<tr><td class="directions-table__heading" colspan="' + columns + '">研究方向（' + directionsCount + '）</td></tr>';
 
     for (var index = 0; index < keywords.length; index += columns) {
@@ -1003,7 +1348,7 @@
     canvas.height = height;
     canvas.style.opacity = "1";
 
-    var kws = data.keywords || [];
+    var kws = curatedKeywords(data);
     var infoMap = {}, trendMap = {}, keywordMap = {};
     kws.forEach(function (k) {
       infoMap[k.text]  = k.conf_info || "";
@@ -1346,6 +1691,7 @@
     initSearch();
     initHeroStats();
     initCatalogSearch();
+    initCustomSearch();
     initDirectionsTable();
     initVisitMap();
   }
@@ -1355,6 +1701,7 @@
     initSearch();
     initHeroStats();
     initCatalogSearch();
+    initCustomSearch();
     initDirectionsTable();
     initVisitMap();
     loadWCD().catch(function () {});

@@ -60,6 +60,10 @@ hide:
     按论文摘要检索
     <span aria-hidden="true">→</span>
   </a>
+  <a class="directions-cta__button" href="search-custom/">
+    按自定义条件检索
+    <span aria-hidden="true">→</span>
+  </a>
 </div>
 
 ---

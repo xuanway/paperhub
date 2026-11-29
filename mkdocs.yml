@@ -12,6 +12,7 @@ not_in_nav: |
   /search-keyword/index.md
   /search-title/index.md
   /search-abstract/index.md
+  /search-custom/index.md
 
 theme:
   name: material
@@ -51,6 +52,9 @@ theme:
 
 hooks:
   - scripts/hooks.py
+
+extra:
+  generator: false
 
 extra_css:
   - stylesheets/extra.css

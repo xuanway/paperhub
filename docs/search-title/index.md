@@ -46,4 +46,4 @@ hide:
   </div>
 </div>
 
-[按论文关键词检索](../search-keyword/index.md) · [按论文摘要检索](../search-abstract/index.md) · [返回首页](../index.md)
+[按论文关键词检索](../search-keyword/index.md) · [按论文摘要检索](../search-abstract/index.md) · [按自定义条件检索](../search-custom/index.md) · [返回首页](../index.md)

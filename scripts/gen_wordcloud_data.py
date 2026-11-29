@@ -7,7 +7,7 @@ Out:  docs/assets/word_data.json
 Called automatically by scripts/hooks.py on every mkdocs build.
 """
 
-import os, re, json, hashlib, html
+import os, re, sys, json, hashlib, html
 from collections import defaultdict
 from datetime import datetime
 
@@ -21,6 +21,14 @@ ABSTRACT_OUTPUT = os.path.join(DOCS_DIR, "assets", "abstract_data.json")
 
 REPO_DIR = os.path.dirname(DOCS_DIR)
 MKDOCS_YML = os.path.join(REPO_DIR, "mkdocs.yml")
+
+# Set by `auto_keywords.py --refresh` to re-extract every automatic entry.
+AUTO_KEYWORDS_REFRESH = False
+
+_SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+import auto_keywords
 
 # Canonical track-dir aliases (merge similar dirs into one direction name)
 TRACK_CANONICAL = {
@@ -431,8 +439,11 @@ def generate():
     tag_data = defaultdict(
         lambda: {"count": 0, "by_conf": defaultdict(int), "papers": {}}
     )
+    curated_keywords = set()
     total_papers = 0
     papers = []
+    papers_without_keywords = []
+    paper_meta_by_url = {}
     abstracts = []
     # Per-conference and per-track raw counts (ALL non-index .md files)
     per_conf_raw = defaultdict(int)   # e.g. {"HPCA 2025": 19}
@@ -445,6 +456,7 @@ def generate():
             if d not in (
                 "assets", "stylesheets", ".git", "site",
                 "ccflist", "search-keyword", "search-title", "search-abstract",
+                "search-custom",
             )
         ]
         for fname in files:
@@ -481,7 +493,11 @@ def generate():
                 raw_tags = re.findall(r'["\']([^"\']+)["\']', inline.group(1))
             else:
                 # Block list: tags:\n  - "a"\n  - "b"
-                block = re.search(r'tags:\s*\n((?:[ \t]*-[^\n]*\n)+)', frontmatter)
+                # The final tag line has no trailing newline when `tags:` is the
+                # last frontmatter field, so accept end-of-string as a line end.
+                block = re.search(
+                    r'tags:\s*\n((?:[ \t]*-[^\n]*(?:\n|$))+)', frontmatter
+                )
                 if not block:
                     raw_tags = []
                 else:
@@ -528,11 +544,12 @@ def generate():
                 tag_data[en]["count"] += 1
                 tag_data[en]["by_conf"][conf] += 1
                 tag_data[en]["papers"][paper_url] = paper_meta
+                curated_keywords.add(en)
 
             # Detailed per-paper keywords from body (e.g. DAC 2025 "关键词" field)
+            seen_body_terms = set()
             body_keywords = extract_body_keywords(body)
             if body_keywords:
-                seen_body_terms = set()
                 for raw_kw in body_keywords:
                     for keyword in normalize_body_keyword(raw_kw):
                         if keyword in seen_body_terms:
@@ -541,8 +558,52 @@ def generate():
                         tag_data[keyword]["count"] += 1
                         tag_data[keyword]["by_conf"][conf] += 1
                         tag_data[keyword]["papers"][paper_url] = paper_meta
+                        curated_keywords.add(keyword)
+
+            if not seen_tags and not seen_body_terms:
+                # No tags and no 关键词 field: derive keywords from title/abstract
+                papers_without_keywords.append({
+                    "url": paper_url,
+                    "title": paper_title,
+                    "title_zh": paper_title_zh,
+                    "abstract_en": abstract_en,
+                    "abstract_zh": abstract_zh,
+                })
+                paper_meta_by_url[paper_url] = paper_meta
+
+    # Fill in keywords for papers that carry none, using the curated store
+    auto_aliases = defaultdict(set)
+    if papers_without_keywords:
+        _, resolved, _ = auto_keywords.ensure_entries(
+            papers_without_keywords,
+            {p["url"] for p in papers},
+            refresh=AUTO_KEYWORDS_REFRESH,
+        )
+        applied = 0
+        for url, pairs in resolved.items():
+            meta = paper_meta_by_url.get(url)
+            if not meta or not pairs:
+                continue
+            for en, zh in pairs:
+                tag_data[en]["count"] += 1
+                tag_data[en]["by_conf"][meta["conf"]] += 1
+                tag_data[en]["papers"][url] = meta
+                if zh:
+                    auto_aliases[en].add(zh)
+            applied += 1
+        print(
+            f"✅ 无关键词论文 {len(papers_without_keywords)} 篇，"
+            f"已补全 {applied} 篇"
+        )
 
     # Build output list with trend calculation
+    # Bilingual aliases keep a Chinese query ("量化") able to reach an English
+    # keyword ("Quantization") and vice versa, since only ZH_TO_EN is available
+    # at build time and the client has no dictionary of its own.
+    zh_aliases = defaultdict(list)
+    for zh_term, en_term in ZH_TO_EN.items():
+        zh_aliases[en_term].append(zh_term)
+
     keywords = []
     for text, info in tag_data.items():
         count_2025 = sum(v for k, v in info["by_conf"].items() if "2025" in k)
@@ -561,12 +622,21 @@ def generate():
             for c, n in sorted(info["by_conf"].items())
         ]
 
+        aliases = set(zh_aliases.get(text, ()))
+        aliases.update(auto_aliases.get(text, ()))
+        mapped_en = ZH_TO_EN.get(text)
+        if mapped_en:
+            aliases.add(mapped_en)
+        aliases.discard(text)
+
         keywords.append({
             "text":        text,
             "count":       info["count"],
             "trend":       trend,
             "conf_info":   " · ".join(conf_parts),
             "search_term": text,
+            "aliases":     sorted(aliases),
+            "auto":        text not in curated_keywords,
             "papers":      sorted(info["papers"].values(), key=paper_sort_key),
         })
 
@@ -583,6 +653,7 @@ def generate():
         and d not in (
             "assets", "stylesheets", ".git", "site",
             "ccflist", "search-keyword", "search-title", "search-abstract",
+            "search-custom",
         )
     ]
     conferences_count = len(conf_dirs)

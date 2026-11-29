@@ -33,6 +33,7 @@ memory reliability, homomorphic encryption, LLM inference acceleration, PIM, and
   - Keyword search with fuzzy matching
   - Paper-title search covering both English and Chinese titles
   - Paper-abstract search covering both English and Chinese abstracts
+  - Custom search combining any of the three conditions with AND/OR
 - Dynamic academic keyword word cloud on homepage:
   - Fully English keywords
   - Font size strictly follows keyword frequency
@@ -63,6 +64,53 @@ This means:
 - New or changed paper content that affects tags will update the word cloud
 - No content change means the word cloud data file remains unchanged
 - The frontend no longer uses a time-based cache-busting query for word_data.json, so unchanged content keeps the cloud stable
+
+### Keyword search behavior
+
+- Every keyword entry carries bilingual aliases, so a Chinese query such as `量化` also matches English tags like `Quantization` (and vice versa)
+- When a query matches no keyword at all, the keyword page falls back to title and abstract search, so papers that carry no tags stay discoverable
+- Block-style `tags:` lists keep their last item even when `tags:` is the final frontmatter field
+
+### Papers without keywords
+
+Papers imported without frontmatter tags or a `关键词` field (for example the DAC 2026
+batch) get five Chinese/English keyword pairs derived from their title and abstract.
+
+- Store: `scripts/keyword_overrides.json`
+- Extractor: `scripts/auto_keywords.py` (bilingual glossary + title/abstract scoring)
+- Trigger: every `mkdocs build`, via the same generator that builds `word_data.json`
+
+The store is merged, never blindly overwritten:
+
+- A missing paper is added automatically, so a newly imported paper becomes
+  keyword-searchable on the next build without manual work
+- An existing entry is reused as-is, which keeps search results stable across builds
+- Set `"source": "manual"` to pin a hand-written entry; automatic regeneration skips it
+- Entries are dropped when their paper is deleted, or when the paper gains real tags
+
+To refresh every automatic entry after improving the glossary:
+
+```bash
+python3 scripts/auto_keywords.py --refresh
+```
+
+Generated keywords are searchable exactly like curated tags, including their Chinese
+aliases. They are flagged with `"auto": true` in `word_data.json`, so the word cloud and
+the trending suggestions keep ranking curated research directions while the
+"browse all keywords" table still lists every searchable term.
+
+### Custom (combined) search
+
+`docs/search-custom/index.md` combines the three catalog searches behind one input box.
+
+- One query is typed once; three checkboxes decide whether it is matched against keywords,
+  paper titles and/or abstracts (one, two or all three)
+- `OR` (default) keeps papers matched by any selected project, `AND` requires every one
+- Each selected project reports its own hit count next to the combined total
+- State lives in the URL (`?q=...&fields=keyword,title&mode=any|all`) so a search can be
+  shared or restored on reload
+- Rows matched on the abstract show an abstract snippet around the query; other rows show
+  the usual paper card
 
 ## Add a New Paper
 
