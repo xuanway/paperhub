@@ -17,7 +17,8 @@
   /* ───────────────────────────────────────────────────────────
      UTILITY
   ─────────────────────────────────────────────────────────── */
-  function getBase() {
+  // Resolve the script path before instant navigation changes the document URL.
+  var siteBase = (function () {
     var script = document.querySelector('script[src*="assets/javascripts/custom.js"]');
     if (script) {
       try {
@@ -30,6 +31,10 @@
     if (parts.length === 0) return "/";
     if (parts.length > 1 && parts[0] === "paperhub") return "/paperhub/";
     return "/";
+  })();
+
+  function getBase() {
+    return siteBase;
   }
 
   function esc(s) {
