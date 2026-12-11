@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10",
-  "content_hash": "b8ab86834e4a2c8e",
-  "total_papers": 3380,
+  "updated": "2026-12-11",
+  "content_hash": "71ea620831d87949",
+  "total_papers": 3548,
   "papers": [
     {
       "title": "A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs",
@@ -22467,6 +22467,573 @@
       "summary": "FAST 2024 · Cloud Storage · 第 277–292 页"
     },
     {
+      "title": "A Quantum Computer Trusted Execution Environment",
+      "title_zh": "量子计算机的可信执行环境",
+      "url": "HPCA/2024/Session-5C/a-quantum-computer-trusted-execution-environment/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Best of CAL"
+    },
+    {
+      "title": "A Two Level Neural Approach Combining Off-Chip Prediction with Adaptive Prefetch Filtering",
+      "title_zh": "结合芯片外预测与自适应预取过滤的两级神经网络方法",
+      "url": "HPCA/2024/Session-5A/a-two-level-neural-approach-combining-off-chip-prediction-with-adaptive-prefetch-filtering/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Microarchitecture"
+    },
+    {
+      "title": "ASADI: Accelerating Sparse Attention Using Diagonal-based In-Situ Computing",
+      "title_zh": "ASADI：利用基于对角线的原位计算加速稀疏注意力",
+      "url": "HPCA/2024/Session-6C/asadi-accelerating-sparse-attention-using-diagonal-based-in-situ-computing/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "Agile-DRAM: Agile Trade-Offs in Memory Capacity, Latency, and Energy for Data Centers",
+      "title_zh": "Agile-DRAM：面向数据中心的容量、时延与能耗灵活折衷",
+      "url": "HPCA/2024/Session-10C/agile-dram-agile-trade-offs-in-memory-capacity-latency-and-energy-for-data-centers/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Cache & Memory System"
+    },
+    {
+      "title": "An LPDDR-based CXL-PNM Platform for TCO-efficient Inference of Transformer-based Large Language Models",
+      "title_zh": "面向 Transformer 大语言模型高性价比推理的 LPDDR 型 CXL-PNM 平台",
+      "url": "HPCA/2024/Session-9/an-lpddr-based-cxl-pnm-platform-for-tco-efficient-inference-of-transformer-based-large-language-models/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Industrial Track"
+    },
+    {
+      "title": "An Optimizing Framework on MLIR for Efficient FPGA-based Accelerator Generation",
+      "title_zh": "面向高效 FPGA 加速器生成的 MLIR 优化框架",
+      "url": "HPCA/2024/Session-1B/an-optimizing-framework-on-mlir-for-efficient-fpga-based-accelerator-generation/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Reconfigurable Architecture & FPGA"
+    },
+    {
+      "title": "Are Superpages Super-fast? Distilling Flash Blocks to Unify Flash Pages of a Superpage in an SSD",
+      "title_zh": "超级页真的超级快吗？蒸馏闪存块以统一 SSD 中超级页的闪存页",
+      "url": "HPCA/2024/Session-6A/are-superpages-super-fast-distilling-flash-blocks-to-unify-flash-pages-of-a-superpage-in-an-ssd/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · SSD"
+    },
+    {
+      "title": "Bandwidth-Effective DRAM Cache for GPUs with Storage-Class Memory",
+      "title_zh": "面向采用存储级内存的 GPU 的带宽高效 DRAM 缓存",
+      "url": "HPCA/2024/Session-2A/bandwidth-effective-dram-cache-for-gpus-with-storage-class-memory/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerators & Memory Systems"
+    },
+    {
+      "title": "BeaconGNN: Large-Scale GNN Acceleration with Out-of-Order Streaming In-Storage Computing",
+      "title_zh": "BeaconGNN：以乱序流式存储内计算加速大规模 GNN",
+      "url": "HPCA/2024/Session-3A/beacongnn-large-scale-gnn-acceleration-with-out-of-order-streaming-in-storage-computing/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Computational SSD"
+    },
+    {
+      "title": "BitWave: Exploiting Column-Based Bit-Level Sparsity for Deep Learning Acceleration",
+      "title_zh": "BitWave：利用基于列的比特级稀疏性加速深度学习",
+      "url": "HPCA/2024/Session-6C/bitwave-exploiting-column-based-bit-level-sparsity-for-deep-learning-acceleration/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "CAMEL: Co-Designing AI Models and eDRAMs for Efficient On-Device Learning",
+      "title_zh": "CAMEL：协同设计 AI 模型与 eDRAM 以实现高效端侧学习",
+      "url": "HPCA/2024/Session-7B/camel-co-designing-ai-models-and-edrams-for-efficient-on-device-learning/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · IoT/Edge"
+    },
+    {
+      "title": "CHROME: Concurrency-Aware Holistic Cache Management Framework with Online Reinforcement Learning",
+      "title_zh": "CHROME：基于在线强化学习的并发感知整体缓存管理框架",
+      "url": "HPCA/2024/Session-10C/chrome-concurrency-aware-holistic-cache-management-framework-with-online-reinforcement-learning/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Cache & Memory System"
+    },
+    {
+      "title": "Celeritas: Out-of-Core Based Unsupervised Graph Neural Network via Cross-Layer Computing",
+      "title_zh": "Celeritas：基于跨层计算的核外无监督图神经网络",
+      "url": "HPCA/2024/Session-1C/celeritas-out-of-core-based-unsupervised-graph-neural-network-via-cross-layer-computing/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · GNN"
+    },
+    {
+      "title": "Cepheus: Accelerating Datacenter Applications with High-Performance RoCE-Capable Multicast",
+      "title_zh": "Cepheus：以高性能支持 RoCE 的多播加速数据中心应用",
+      "url": "HPCA/2024/Session-7C/cepheus-accelerating-datacenter-applications-with-high-performance-roce-capable-multicast/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Datacenter & Networks"
+    },
+    {
+      "title": "CoMeT: Count-Min-Sketch-based Row Tracking to Mitigate RowHammer at Low Cost",
+      "title_zh": "CoMeT：基于 Count-Min Sketch 的行跟踪以低成本缓解 RowHammer",
+      "url": "HPCA/2024/Session-5B/comet-count-min-sketch-based-row-tracking-to-mitigate-rowhammer-at-low-cost/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Rowhammer"
+    },
+    {
+      "title": "Computational CXL-Memory Solution for Accelerating Memory-Intensive Applications",
+      "title_zh": "用于加速访存密集型应用的计算型 CXL 内存方案",
+      "url": "HPCA/2024/Session-5C/computational-cxl-memory-solution-for-accelerating-memory-intensive-applications/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Best of CAL"
+    },
+    {
+      "title": "Data Enclave: A Data-Centric Trusted Execution Environment",
+      "title_zh": "Data Enclave：以数据为中心的机密执行环境",
+      "url": "HPCA/2024/Session-2B/data-enclave-a-data-centric-trusted-execution-environment/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Security"
+    },
+    {
+      "title": "Data Motion Acceleration: Chaining Cross-Domain Multi Accelerators",
+      "title_zh": "数据搬运加速：串联跨域多加速器",
+      "url": "HPCA/2024/Session-10A/data-motion-acceleration-chaining-cross-domain-multi-accelerators/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "Differential-Matching Prefetcher for Indirect Memory Access",
+      "title_zh": "面向间接访存的差分匹配预取器",
+      "url": "HPCA/2024/Session-3B/differential-matching-prefetcher-for-indirect-memory-access/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Side-Channel & Microarchitecture"
+    },
+    {
+      "title": "DockerSSD: Containerized In-Storage Processing and Hardware Acceleration for Computational SSDs",
+      "title_zh": "DockerSSD：面向计算型 SSD 的容器化存储内处理与硬件加速",
+      "url": "HPCA/2024/Session-3A/dockerssd-containerized-in-storage-processing-and-hardware-acceleration-for-computational-ssds/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Computational SSD"
+    },
+    {
+      "title": "E2EMap: End-to-End Reinforcement Learning for CGRA Compilation via Reverse Mapping",
+      "title_zh": "E2EMap：通过逆向映射实现 CGRA 编译的端到端强化学习",
+      "url": "HPCA/2024/Session-1B/e2emap-end-to-end-reinforcement-learning-for-cgra-compilation-via-reverse-mapping/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Reconfigurable Architecture & FPGA"
+    },
+    {
+      "title": "ECO-CHIP: Estimation of Carbon Footprint of Chiplet-based Architectures for Sustainable VLSI",
+      "title_zh": "ECO-CHIP：面向可持续 VLSI 的芯粒架构碳足迹估算",
+      "url": "HPCA/2024/Session-6B/eco-chip-estimation-of-carbon-footprint-of-chiplet-based-architectures-for-sustainable-vlsi/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Emerging Technology"
+    },
+    {
+      "title": "Effective Context-Sensitive Memory Dependence Prediction",
+      "title_zh": "高效的情境敏感内存依赖预测",
+      "url": "HPCA/2024/Session-5A/effective-context-sensitive-memory-dependence-prediction/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Microarchitecture"
+    },
+    {
+      "title": "Enabling Large Dynamic Neural Network Training with Learning-based Memory Management",
+      "title_zh": "以基于学习的内存管理支撑大规模动态神经网络训练",
+      "url": "HPCA/2024/Session-7A/enabling-large-dynamic-neural-network-training-with-learning-based-memory-management/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Distributed DNN & Training"
+    },
+    {
+      "title": "Enhancing Collective Communication in MCM Accelerators for Deep Learning Training",
+      "title_zh": "提升面向深度学习训练的多芯片模块加速器中的集合通信",
+      "url": "HPCA/2024/Session-7A/enhancing-collective-communication-in-mcm-accelerators-for-deep-learning-training/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Distributed DNN & Training"
+    },
+    {
+      "title": "Enterprise-Class Cache Compression Design",
+      "title_zh": "企业级缓存压缩设计",
+      "url": "HPCA/2024/Session-9/enterprise-class-cache-compression-design/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Industrial Track"
+    },
+    {
+      "title": "Exploitation of Security Vulnerability on Retirement",
+      "title_zh": "退役阶段的处理器安全漏洞利用",
+      "url": "HPCA/2024/Session-1A/exploitation-of-security-vulnerability-on-retirement/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Security: Side-Channel"
+    },
+    {
+      "title": "FIGNA: Integer Unit-Based Accelerator Design for FP-INT GEMM Preserving Numerical Accuracy",
+      "title_zh": "FIGNA：保持数值精度的 FP-INT GEMM 整数单元加速器设计",
+      "url": "HPCA/2024/Session-6C/figna-integer-unit-based-accelerator-design-for-fp-int-gemm-preserving-numerical-accuracy/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "FlashGNN: An In-SSD Accelerator for GNN Training",
+      "title_zh": "FlashGNN：面向 GNN 训练的 SSD 内加速器",
+      "url": "HPCA/2024/Session-3A/flashgnn-an-in-ssd-accelerator-for-gnn-training/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Computational SSD"
+    },
+    {
+      "title": "FlipBit: Approximate Flash Memory for IoT Devices",
+      "title_zh": "FlipBit：面向物联网设备的近似闪存",
+      "url": "HPCA/2024/Session-7B/flipbit-approximate-flash-memory-for-iot-devices/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · IoT/Edge"
+    },
+    {
+      "title": "Functionally-Complete Boolean Logic in Real DRAM Chips: Experimental Characterization and Analysis",
+      "title_zh": "真实 DRAM 芯片中的功能完备布尔逻辑：实验刻画与分析",
+      "url": "HPCA/2024/Session-2C/functionally-complete-boolean-logic-in-real-dram-chips-experimental-characterization-and-analysis/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Near Memory Processing"
+    },
+    {
+      "title": "GADGETSPINNER: A New Transient Execution Primitive Using the Loop Stream Detector",
+      "title_zh": "GadgetSpinner：一种利用循环流检测器的新型瞬时执行原语",
+      "url": "HPCA/2024/Session-1A/gadgetspinner-a-new-transient-execution-primitive-using-the-loop-stream-detector/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Security: Side-Channel"
+    },
+    {
+      "title": "GPU Scale-Model Simulation",
+      "title_zh": "GPU 比例模型仿真",
+      "url": "HPCA/2024/Session-10B/gpu-scale-model-simulation/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · GPU"
+    },
+    {
+      "title": "GRIT: Enhancing Multi-GPU Performance with Fine-Grained Dynamic Page Placement",
+      "title_zh": "GRIT：以细粒度动态页放置提升多 GPU 性能",
+      "url": "HPCA/2024/Session-10B/grit-enhancing-multi-gpu-performance-with-fine-grained-dynamic-page-placement/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · GPU"
+    },
+    {
+      "title": "Gemini: Mapping and Architecture Co-exploration for Large-scale DNN Chiplet Accelerators",
+      "title_zh": "Gemini：面向大规模 DNN 芯粒加速器的映射与架构协同探索",
+      "url": "HPCA/2024/Session-2A/gemini-mapping-and-architecture-co-exploration-for-large-scale-dnn-chiplet-accelerators/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerators & Memory Systems"
+    },
+    {
+      "title": "Guser: A GPGPU Power Stressmark Generator",
+      "title_zh": "Guser：一种 GPGPU 功耗压力测试程序生成器",
+      "url": "HPCA/2024/Session-10B/guser-a-gpgpu-power-stressmark-generator/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · GPU"
+    },
+    {
+      "title": "HotTiles: Accelerating SpMM with Heterogeneous Accelerator Architectures",
+      "title_zh": "HotTiles：以异构加速器架构加速 SpMM",
+      "url": "HPCA/2024/Session-10A/hottiles-accelerating-spmm-with-heterogeneous-accelerator-architectures/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "LUTein: Dense-Sparse Bit-Slice Architecture With Radix-4 LUT-Based Slice-Tensor Processing Units",
+      "title_zh": "LUTein：具备 Radix-4 查找表切片张量处理单元的稠密—稀疏比特切片架构",
+      "url": "HPCA/2024/Session-6C/lutein-dense-sparse-bit-slice-architecture-with-radix-4-lut-based-slice-tensor-processing-units/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "LearnedFTL: A Learning-Based Page-Level FTL for Reducing Double Reads in Flash-Based SSDs",
+      "title_zh": "LearnedFTL：降低闪存 SSD 双重读取的基于学习的页级 FTL",
+      "url": "HPCA/2024/Session-6A/learnedftl-a-learning-based-page-level-ftl-for-reducing-double-reads-in-flash-based-ssds/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · SSD"
+    },
+    {
+      "title": "LibPreemptible: Enabling Fast, Adaptive, and Hardware-Assisted User-Space Scheduling",
+      "title_zh": "LibPreemptible：实现快速、自适应且硬件辅助的用户态调度",
+      "url": "HPCA/2024/Session-7C/libpreemptible-enabling-fast-adaptive-and-hardware-assisted-user-space-scheduling/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Datacenter & Networks"
+    },
+    {
+      "title": "LightPool: A NVMe-oF-based High-performance and Lightweight Storage Pool Architecture for Cloud-Native Distributed Database",
+      "title_zh": "LightPool：面向云原生分布式数据库的基于 NVMe-oF 的高性能轻量级存储池架构",
+      "url": "HPCA/2024/Session-9/lightpool-a-nvme-of-based-high-performance-and-lightweight-storage-pool-architecture-for-cloud-native-distributed-database/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Industrial Track"
+    },
+    {
+      "title": "Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator",
+      "title_zh": "Lightening-Transformer：动态运行、光互连的光子 Transformer 加速器",
+      "url": "HPCA/2024/Session-6B/lightening-transformer-a-dynamically-operated-optically-interconnected-photonic-transformer-accelerator/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Emerging Technology"
+    },
+    {
+      "title": "MEGA: A Memory-Efficient GNN Accelerator Exploiting Degree-Aware Mixed-Precision Quantization",
+      "title_zh": "MEGA：利用度感知混合精度量化的内存高效 GNN 加速器",
+      "url": "HPCA/2024/Session-1C/mega-a-memory-efficient-gnn-accelerator-exploiting-degree-aware-mixed-precision-quantization/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · GNN"
+    },
+    {
+      "title": "MIMDRAM: An End-to-End Processing-Using-DRAM System for High-Throughput, Energy-Efficient and Programmer-Transparent Multiple-Instruction Multiple-Data Computing",
+      "title_zh": "MIMDRAM：面向高吞吐、高能效且对程序员透明的多指令多数据计算的全流程利用 DRAM 处理系统",
+      "url": "HPCA/2024/Session-2A/mimdram-an-end-to-end-processing-using-dram-system-for-high-throughput-energy-efficient-and-programmer-transparent-multiple-instruction-multiple-data-computing/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerators & Memory Systems"
+    },
+    {
+      "title": "MINOS: Distributed Consistency and Persistency Protocol Implementation & Offloading to SmartNICs",
+      "title_zh": "MINOS：分布式一致性与持久性协议的实现及其向 SmartNIC 的卸载",
+      "url": "HPCA/2024/Session-7C/minos-distributed-consistency-and-persistency-protocol-implementation-offloading-to-smartnics/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Datacenter & Networks"
+    },
+    {
+      "title": "MIRAGE: Quantum Circuit Decomposition and Routing Collaborative Design Using Mirror Gates",
+      "title_zh": "MIRAGE：利用镜像门协同设计量子线路的分解与路由",
+      "url": "HPCA/2024/Session-6B/mirage-quantum-circuit-decomposition-and-routing-collaborative-design-using-mirror-gates/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Emerging Technology"
+    },
+    {
+      "title": "MOPED: Efficient Motion Planning Engine with Flexible Dimension Support",
+      "title_zh": "MOPED：支持灵活维度的运动规划引擎",
+      "url": "HPCA/2024/Session-3C/moped-efficient-motion-planning-engine-with-flexible-dimension-support/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator (non-DNN)"
+    },
+    {
+      "title": "Midas Touch: Invalid-Data Assisted Reliability and Performance Boost for 3D High-Density Flash",
+      "title_zh": "Midas Touch：借助无效数据提升三维高密度闪存的可靠性与性能",
+      "url": "HPCA/2024/Session-6A/midas-touch-invalid-data-assisted-reliability-and-performance-boost-for-3d-high-density-flash/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · SSD"
+    },
+    {
+      "title": "Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates",
+      "title_zh": "通过机器学习与异地更新相结合缓解非易失内存中的写扰动",
+      "url": "HPCA/2024/Session-10C/mitigating-write-disturbance-in-non-volatile-memory-via-coupling-machine-learning-with-out-of-place-updates/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Cache & Memory System"
+    },
+    {
+      "title": "Modeling, Derivation, and Automated Analysis of Branch Predictor Security Vulnerabilities",
+      "title_zh": "分支预测器安全漏洞的建模、推导与自动化分析",
+      "url": "HPCA/2024/Session-3B/modeling-derivation-and-automated-analysis-of-branch-predictor-security-vulnerabilities/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Side-Channel & Microarchitecture"
+    },
+    {
+      "title": "Morphling: A Throughput-Maximized TFHE-based Accelerator using Transform-domain Reuse",
+      "title_zh": "Morphling：利用变换域复用的吞吐最大化 TFHE 加速器",
+      "url": "HPCA/2024/Session-2B/morphling-a-throughput-maximized-tfhe-based-accelerator-using-transform-domain-reuse/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Security"
+    },
+    {
+      "title": "PREFETCHX: Cross-Core Cache-Agnostic Prefetcher-based Side-Channel Attacks",
+      "title_zh": "PREFETCHX：跨核且与缓存无关的基于预取器的侧信道攻击",
+      "url": "HPCA/2024/Session-3B/prefetchx-cross-core-cache-agnostic-prefetcher-based-side-channel-attacks/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Side-Channel & Microarchitecture"
+    },
+    {
+      "title": "Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology",
+      "title_zh": "通过剖析商用 PIM 技术为未来 PIM 架构寻路",
+      "url": "HPCA/2024/Session-2C/pathfinding-future-pim-architectures-by-demystifying-a-commercial-pim-technology/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Near Memory Processing"
+    },
+    {
+      "title": "Prosper: Program Stack Persistence in Hybrid Memory Systems",
+      "title_zh": "Prosper：混合内存系统中的程序栈持久化",
+      "url": "HPCA/2024/Session-10C/prosper-program-stack-persistence-in-hybrid-memory-systems/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Cache & Memory System"
+    },
+    {
+      "title": "PruneGNN: Algorithm-Architecture Pruning Framework for Graph Neural Network Acceleration",
+      "title_zh": "PruneGNN：面向图神经网络加速的算法—架构协同剪枝框架",
+      "url": "HPCA/2024/Session-1C/prunegnn-algorithm-architecture-pruning-framework-for-graph-neural-network-acceleration/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · GNN"
+    },
+    {
+      "title": "RELIEF: Relieving Memory Pressure In SoCs Via Data Movement-Aware Accelerator Scheduling",
+      "title_zh": "RELIEF：通过数据搬运感知的加速器调度缓解 SoC 内存压力",
+      "url": "HPCA/2024/Session-10A/relife-relieving-memory-pressure-in-socs-via-data-movement-aware-accelerator-scheduling/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "Rapper: A Parameter-Aware Repair-in-Memory Accelerator for Blockchain Storage Platform",
+      "title_zh": "Rapper：面向区块链存储平台的参数感知存内修复加速器",
+      "url": "HPCA/2024/Session-3C/rapper-a-parameter-aware-repair-in-memory-accelerator-for-blockchain-storage-platform/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator (non-DNN)"
+    },
+    {
+      "title": "Revet: A Language and Compiler for Dataflow Threads",
+      "title_zh": "Revet：面向数据流线程的语言与编译器",
+      "url": "HPCA/2024/Session-1B/revet-a-language-and-compiler-for-dataflow-threads/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Reconfigurable Architecture & FPGA"
+    },
+    {
+      "title": "RiF: Improving Read Performance of Modern SSDs Using an On-Die Early-Retry Engine",
+      "title_zh": "RiF：利用片上提前重试引擎提升现代 SSD 的读取性能",
+      "url": "HPCA/2024/Session-6A/rif-improving-read-performance-of-modern-ssds-using-an-on-die-early-retry-engine/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · SSD"
+    },
+    {
+      "title": "SACHI: A Stationarity-Aware, All-Digital, Near-Memory, Ising Architecture",
+      "title_zh": "SACHI：驻定性感知的全数字近存伊辛架构",
+      "url": "HPCA/2024/Session-6B/sachi-a-stationarity-aware-all-digital-near-memory-ising-architecture/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Emerging Technology"
+    },
+    {
+      "title": "SPADE: Sparse Pillar-based 3D Object Detection Accelerator for Autonomous Driving",
+      "title_zh": "SPADE：面向自动驾驶的稀疏 Pillar 三维目标检测加速器",
+      "url": "HPCA/2024/Session-3C/spade-sparse-pillar-based-3d-object-detection-accelerator-for-autonomous-driving/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator (non-DNN)"
+    },
+    {
+      "title": "SPARK: Scalable and Precision-Aware Acceleration of Neural Networks via Efficient Encoding",
+      "title_zh": "SPARK：通过高效编码实现神经网络的精度感知可扩展加速",
+      "url": "HPCA/2024/Session-10A/spark-scalable-and-precision-aware-acceleration-of-neural-networks-via-efficient-encoding/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator"
+    },
+    {
+      "title": "START: Scalable Tracking for any Rowhammer Threshold",
+      "title_zh": "START：可适配任意 RowHammer 阈值的可扩展跟踪机制",
+      "url": "HPCA/2024/Session-5B/start-scalable-tracking-for-any-rowhammer-threshold/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Rowhammer"
+    },
+    {
+      "title": "STELLAR: Energy-Efficient and Low-Latency SNN Algorithm and Hardware Co-Design with Spatiotemporal Computation",
+      "title_zh": "STELLAR：面向高能效低时延 SNN 的时空计算算法—硬件协同设计",
+      "url": "HPCA/2024/Session-2A/stellar-energy-efficient-and-low-latency-snn-algorithm-and-hardware-co-design-with-spatiotemporal-computation/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerators & Memory Systems"
+    },
+    {
+      "title": "Salus: Efficient Security Support for CXL-Expanded GPU Memory",
+      "title_zh": "Salus：面向 CXL 扩展 GPU 内存的高效安全支持",
+      "url": "HPCA/2024/Session-2B/salus-efficient-security-support-for-cxl-expanded-gpu-memory/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Security"
+    },
+    {
+      "title": "SegScope: Probing Fine-grained Interrupts via Architectural Footprints",
+      "title_zh": "SegScope：借架构足迹探测细粒度中断",
+      "url": "HPCA/2024/Session-3B/segscope-probing-fine-grained-interrupts-via-architectural-footprints/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Side-Channel & Microarchitecture"
+    },
+    {
+      "title": "Smart-Infinity: Fast Large Language Model Training using Near-Storage Processing on a Real System",
+      "title_zh": "Smart-Infinity：在真实系统上利用近存储处理加速大语言模型训练",
+      "url": "HPCA/2024/Session-3A/smart-infinity-fast-large-language-model-training-using-near-storage-processing-on-a-real-system/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Computational SSD"
+    },
+    {
+      "title": "SmartDIMM: In-Memory Acceleration of Upper Layer Protocols",
+      "title_zh": "SmartDIMM：上层协议的存内加速",
+      "url": "HPCA/2024/Session-2C/smartdimm-in-memory-acceleration-of-upper-layer-protocols/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Near Memory Processing"
+    },
+    {
+      "title": "Spatial Variation-Aware Read Disturbance Defenses: Experimental Analysis of Real DRAM Chips and Implications on Future Solutions",
+      "title_zh": "空间差异感知的读扰动防御：真实 DRAM 芯片的实验分析与对未来方案的启示",
+      "url": "HPCA/2024/Session-5B/spatial-variation-aware-read-disturbance-defenses-experimental-analysis-of-real-dram-chips-and-implications-on-future-solutions/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Rowhammer"
+    },
+    {
+      "title": "SpecFL: An Efficient Speculative Federated Learning System for Tree-based Model Training",
+      "title_zh": "SpecFL：面向树形模型训练的高效推测式联邦学习系统",
+      "url": "HPCA/2024/Session-7A/specfl-an-efficient-speculative-federated-learning-system-for-tree-based-model-training/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Distributed DNN & Training"
+    },
+    {
+      "title": "StreamPIM: Streaming Matrix Computation in Racetrack Memory",
+      "title_zh": "StreamPIM：赛道存储器中的流式矩阵计算",
+      "url": "HPCA/2024/Session-2C/streampim-streaming-matrix-computation-in-racetrack-memory/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Near Memory Processing"
+    },
+    {
+      "title": "Supporting Secure Multi-GPU Computing with Dynamic and Batched Metadata Management",
+      "title_zh": "以动态与批量元数据管理支持安全的多 GPU 计算",
+      "url": "HPCA/2024/Session-2B/supporting-secure-multi-gpu-computing-with-dynamic-and-batched-metadata-management/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Security"
+    },
+    {
+      "title": "TALCO: Tiling Genome Sequence Alignment Using Convergence of Traceback Pointers",
+      "title_zh": "TALCO：利用回溯指针收敛的基因组序列比对分块方法",
+      "url": "HPCA/2024/Session-3C/talco-tiling-genome-sequence-alignment-using-convergence-of-traceback-pointers/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Accelerator (non-DNN)"
+    },
+    {
+      "title": "Tessel: Boosting Distributed Execution of Large DNN Models via Flexible Schedule Search",
+      "title_zh": "Tessel：通过灵活的调度搜索提升大型 DNN 模型的分布式执行",
+      "url": "HPCA/2024/Session-7A/tessel-boosting-distributed-execution-of-large-dnn-models-via-flexible-schedule-search/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Distributed DNN & Training"
+    },
+    {
+      "title": "TinyTS: Memory-Efficient TinyML Model Compiler Framework on Microcontrollers",
+      "title_zh": "TinyTS：面向微控制器的内存高效 TinyML 模型编译框架",
+      "url": "HPCA/2024/Session-7B/tinyts-memory-efficient-tinyml-model-compiler-framework-on-microcontrollers/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · IoT/Edge"
+    },
+    {
+      "title": "Uncovering and Exploiting AMD Speculative Memory Access Predictors for Fun and Profit",
+      "title_zh": "揭示并利用 AMD 推测式内存访问预测器",
+      "url": "HPCA/2024/Session-1A/uncovering-and-exploiting-amd-speculative-memory-access-predictors-for-fun-and-profit/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Security: Side-Channel"
+    },
+    {
+      "title": "Unleashing the Potential of PIM: Accelerating Large Batched Inference of Transformer-Based Generative Models",
+      "title_zh": "释放 PIM 的潜力：加速基于 Transformer 的生成模型的大批量推理",
+      "url": "HPCA/2024/Session-5C/unleashing-the-potential-of-pim-accelerating-large-batched-inference-of-transformer-based-generative-models/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Best of CAL"
+    },
+    {
+      "title": "Ursa: Lightweight Resource Management for Cloud-Native Microservices",
+      "title_zh": "Ursa：面向云原生微服务的轻量级资源管理",
+      "url": "HPCA/2024/Session-7C/ursa-lightweight-resource-management-for-cloud-native-microservices/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Datacenter & Networks"
+    },
+    {
+      "title": "Usás: A Sustainable Continuous-Learning Framework for Edge Servers",
+      "title_zh": "Usás：面向边缘服务器的可持续持续学习框架",
+      "url": "HPCA/2024/Session-7B/usas-a-sustainable-continuous-learning-framework-for-edge-servers/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · IoT/Edge"
+    },
+    {
+      "title": "WASP: Exploiting GPU Pipeline Parallelism with Hardware-Accelerated Automatic Warp Specialization",
+      "title_zh": "WASP：以硬件加速的自动线程束特化利用 GPU 流水线并行",
+      "url": "HPCA/2024/Session-10B/wasp-exploiting-gpu-pipeline-parallelism-with-hardware-accelerated-automatic-warp-specialization/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · GPU"
+    },
+    {
+      "title": "gem5-MARVEL: Microarchitecture-Level Resilience Analysis of Heterogeneous SoC Architectures",
+      "title_zh": "gem5-MARVEL：异构 SoC 架构的微架构级可靠性分析",
+      "url": "HPCA/2024/Session-5A/gem5-marvel-microarchitecture-level-resilience-analysis-of-heterogeneous-soc-architectures/",
+      "conf": "HPCA 2024",
+      "summary": "HPCA 2024 · Microarchitecture"
+    },
+    {
       "title": "A Portable, Fast, DCT-based Compressor for AI Accelerators",
       "title_zh": "",
       "url": "HPDC/2024/Session-1/a-portable-fast-dct-based-compressor-for-ai-accelerators/",
@@ -22647,6 +23214,615 @@
       "url": "HPDC/2024/Session-8/scaledfs-accelerating-decentralized-and-private-file-sharing-via-scaling-directed-acyclic-graph-processing/",
       "conf": "HPDC 2024",
       "summary": "HPDC 2024 · Session 8 — Communication & Storage"
+    },
+    {
+      "title": "(MC)2: Lazy MemCopy at the Memory Controller",
+      "title_zh": "(MC)2：内存控制器中的惰性内存拷贝",
+      "url": "ISCA/2024/Session-9B/mc-2-lazy-memcopy-at-the-memory-controller/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9B · (MC)2：内存控制器中的惰性内存拷贝"
+    },
+    {
+      "title": "A New Formulation of Neural Data Prefetching",
+      "title_zh": "神经数据预取的新形式化表述",
+      "url": "ISCA/2024/Session-10A/a-new-formulation-of-neural-data-prefetching/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10A · 神经数据预取的新形式化表述"
+    },
+    {
+      "title": "A SAT Scalpel for Lattice Surgery: Representation and Synthesis of Subroutines for Surface-Code Fault-Tolerant Quantum Computing",
+      "title_zh": "面向格点手术的 SAT 手术刀：表面码容错量子计算中子程序的表示与综合",
+      "url": "ISCA/2024/Session-3B/a-sat-scalpel-for-lattice-surgery-representation-and-synthesis-of-subroutines-for-surface-code-fault-tolerant-quantum-computing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3B · 面向格点手术的 SAT 手术刀：表面码容错量子计算中子程序的表示与综合"
+    },
+    {
+      "title": "A Tale of Two Domains: Exploring Efficient Architecture Design for Truly Autonomous Things",
+      "title_zh": "两个领域的对话：探索面向真正自主物联网设备的高效架构设计",
+      "url": "ISCA/2024/Session-2/a-tale-of-two-domains-exploring-efficient-architecture-design-for-truly-autonomous-things/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 2 · 两个领域的对话：探索面向真正自主物联网设备的高效架构设计"
+    },
+    {
+      "title": "AIO: An Abstraction for Performance Analysis Across Diverse Accelerator Architectures",
+      "title_zh": "AIO：一种面向多样化加速器架构性能分析的抽象",
+      "url": "ISCA/2024/Session-5A/aio-an-abstraction-for-performance-analysis-across-diverse-accelerator-architectures/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5A · AIO：一种面向多样化加速器架构性能分析的抽象"
+    },
+    {
+      "title": "ALISA: Accelerating Large Language Model Inference via Sparsity-Aware KV Caching",
+      "title_zh": "ALISA：通过稀疏感知 KV 缓存加速大语言模型推理",
+      "url": "ISCA/2024/Session-8B/alisa-accelerating-large-language-model-inference-via-sparsity-aware-kv-caching/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8B · ALISA：通过稀疏感知 KV 缓存加速大语言模型推理"
+    },
+    {
+      "title": "AVM-BTB: Adaptive and Virtualized Multi-level Branch Target Buffer",
+      "title_zh": "AVM-BTB：自适应且虚拟化的多级分支目标缓冲",
+      "url": "ISCA/2024/Session-1A/avm-btb-adaptive-and-virtualized-multi-level-branch-target-buffer/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 1A · AVM-BTB：自适应且虚拟化的多级分支目标缓冲"
+    },
+    {
+      "title": "Alternate Path Fetch",
+      "title_zh": "交替路径取指",
+      "url": "ISCA/2024/Session-10A/alternate-path-fetch/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10A · 交替路径取指"
+    },
+    {
+      "title": "Alternate Path μ-op Cache Prefetching",
+      "title_zh": "交替路径 μ-op 缓存预取",
+      "url": "ISCA/2024/Session-10A/alternate-path-u-op-cache-prefetching/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10A · 交替路径 μ-op 缓存预取"
+    },
+    {
+      "title": "Atomique: A Quantum Compiler for Reconfigurable Neutral Atom Arrays",
+      "title_zh": "Atomique：面向可重构中性原子阵列的量子编译器",
+      "url": "ISCA/2024/Session-3B/atomique-a-quantum-compiler-for-reconfigurable-neutral-atom-arrays/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3B · Atomique：面向可重构中性原子阵列的量子编译器"
+    },
+    {
+      "title": "BLESS: Bandwidth and Locality Enhanced SMEM Seeding Acceleration for DNA Sequencing",
+      "title_zh": "BLESS：面向 DNA 测序的带宽与局部性增强的 SMEM 种子化加速技术",
+      "url": "ISCA/2024/Session-5B/bless-bandwidth-and-locality-enhanced-smem-seeding-acceleration-for-dna-sequencing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5B · BLESS：面向 DNA 测序的带宽与局部性增强的 SMEM 种子化加速技术"
+    },
+    {
+      "title": "Barre Chord: Efficient Virtual Memory Translation for Multi-Chip-Module GPUs",
+      "title_zh": "Barre Chord：面向多芯片模块 GPU 的高效虚拟内存转换",
+      "url": "ISCA/2024/Session-6C/barre-chord-efficient-virtual-memory-translation-for-multi-chip-module-gpus/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6C · Barre Chord：面向多芯片模块 GPU 的高效虚拟内存转换"
+    },
+    {
+      "title": "BitNN: A Bit-Serial Accelerator for K-Nearest Neighbor Search in Point Clouds",
+      "title_zh": "BitNN：面向点云 k 近邻搜索的位串行加速器",
+      "url": "ISCA/2024/Session-10B/bitnn-a-bit-serial-accelerator-for-k-nearest-neighbor-search-in-point-clouds/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10B · BitNN：面向点云 k 近邻搜索的位串行加速器"
+    },
+    {
+      "title": "BlissCam: Boosting Eye Tracking Efficiency with Learned In-Sensor Sparse Sampling",
+      "title_zh": "BlissCam：借助学习型传感器内稀疏采样提升眼动追踪效率",
+      "url": "ISCA/2024/Session-10B/blisscam-boosting-eye-tracking-efficiency-with-learned-in-sensor-sparse-sampling/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10B · BlissCam：借助学习型传感器内稀疏采样提升眼动追踪效率"
+    },
+    {
+      "title": "BlitzCoin: Fully Decentralized Hardware Power Management for Accelerator-Rich SoCs",
+      "title_zh": "BlitzCoin：面向加速器密集型 SoC 的全去中心化硬件功耗管理",
+      "url": "ISCA/2024/Session-6C/blitzcoin-fully-decentralized-hardware-power-management-for-accelerator-rich-socs/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6C · BlitzCoin：面向加速器密集型 SoC 的全去中心化硬件功耗管理"
+    },
+    {
+      "title": "Bosehedral: Compiler Optimization for Bosonic Quantum Computing",
+      "title_zh": "Bosehedral：面向玻色量子计算的编译器优化",
+      "url": "ISCA/2024/Session-3B/bosehedral-compiler-optimization-for-bosonic-quantum-computing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3B · Bosehedral：面向玻色量子计算的编译器优化"
+    },
+    {
+      "title": "Cambricon-D: Full-Network Differential Acceleration for Diffusion Models",
+      "title_zh": "Cambricon-D：面向扩散模型的全网络差分加速",
+      "url": "ISCA/2024/Session-8A/cambricon-d-full-network-differential-acceleration-for-diffusion-models/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8A · Cambricon-D：面向扩散模型的全网络差分加速"
+    },
+    {
+      "title": "Cicero: Addressing Algorithmic and Architectural Bottlenecks in Neural Rendering by Radiance Warping and Memory Optimizations",
+      "title_zh": "Cicero：通过辐射扭曲与内存优化解决神经渲染的算法与架构瓶颈",
+      "url": "ISCA/2024/Session-10B/cicero-addressing-algorithmic-and-architectural-bottlenecks-in-neural-rendering-by-radiance-warping-and-memory-optimizations/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10B · Cicero：通过辐射扭曲与内存优化解决神经渲染的算法与架构瓶颈"
+    },
+    {
+      "title": "Circular Reconfigurable Parallel Processor for Edge Computing : Industrial Product ✶",
+      "title_zh": "面向边缘计算的环形可重构并行处理器（工业产品）",
+      "url": "ISCA/2024/Session-7/circular-reconfigurable-parallel-processor-for-edge-computing-industrial-product/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 7 · 面向边缘计算的环形可重构并行处理器（工业产品）"
+    },
+    {
+      "title": "Collision Prediction for Robotics Accelerators",
+      "title_zh": "面向机器人加速器的碰撞预测",
+      "url": "ISCA/2024/Session-5B/collision-prediction-for-robotics-accelerators/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5B · 面向机器人加速器的碰撞预测"
+    },
+    {
+      "title": "Compiler-Directed Whole-System Persistence",
+      "title_zh": "编译器指导的全系统持久化",
+      "url": "ISCA/2024/Session-8B/compiler-directed-whole-system-persistence/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8B · 编译器指导的全系统持久化"
+    },
+    {
+      "title": "Constable: Improving Performance and Power Efficiency by Safely Eliminating Load Instruction Execution",
+      "title_zh": "Constable：通过安全消除加载指令执行来提升性能与能效",
+      "url": "ISCA/2024/Session-2/constable-improving-performance-and-power-efficiency-by-safely-eliminating-load-instruction-execution/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 2 · Constable：通过安全消除加载指令执行来提升性能与能效"
+    },
+    {
+      "title": "Counter-light Memory Encryption",
+      "title_zh": "Counter-light：一种低计数器开销的内存加密技术",
+      "url": "ISCA/2024/Session-6B/counter-light-memory-encryption/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6B · Counter-light：一种低计数器开销的内存加密技术"
+    },
+    {
+      "title": "DACAPO: Accelerating Continuous Learning in Autonomous Systems for Video Analytics",
+      "title_zh": "DACAPO：加速自主系统中面向视频分析的持续学习",
+      "url": "ISCA/2024/Session-10B/dacapo-accelerating-continuous-learning-in-autonomous-systems-for-video-analytics/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10B · DACAPO：加速自主系统中面向视频分析的持续学习"
+    },
+    {
+      "title": "DRAMScope: Uncovering DRAM Microarchitecture and Characteristics by Issuing Memory Commands",
+      "title_zh": "DRAMScope：通过发出内存命令揭示 DRAM 微架构及其特性",
+      "url": "ISCA/2024/Session-9B/dramscope-uncovering-dram-microarchitecture-and-characteristics-by-issuing-memory-commands/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9B · DRAMScope：通过发出内存命令揭示 DRAM 微架构及其特性"
+    },
+    {
+      "title": "DS-GL: Advancing Graph Learning via Harnessing Nature's Power within Scalable Dynamical Systems",
+      "title_zh": "DS-GL：在可扩展动力系统中驾驭自然之力以推进图学习",
+      "url": "ISCA/2024/Session-1B/ds-gl-advancing-graph-learning-via-harnessing-nature-s-power-within-scalable-dynamical-systems/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 1B · DS-GL：在可扩展动力系统中驾驭自然之力以推进图学习"
+    },
+    {
+      "title": "Derm: SLA-aware Resource Management for Highly Dynamic Microservices",
+      "title_zh": "Derm：面向高度动态微服务的 SLA 感知资源管理",
+      "url": "ISCA/2024/Session-4B/derm-sla-aware-resource-management-for-highly-dynamic-microservices/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4B · Derm：面向高度动态微服务的 SLA 感知资源管理"
+    },
+    {
+      "title": "Designing Cloud Servers for Lower Carbon",
+      "title_zh": "面向更低碳排放的云服务器设计",
+      "url": "ISCA/2024/Session-4B/designing-cloud-servers-for-lower-carbon/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4B · 面向更低碳排放的云服务器设计"
+    },
+    {
+      "title": "Determining the Minimum Number of Virtual Networks for Different Coherence Protocols",
+      "title_zh": "确定不同一致性协议所需的最少虚拟网络数量",
+      "url": "ISCA/2024/Session-3A/determining-the-minimum-number-of-virtual-networks-for-different-coherence-protocols/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3A · 确定不同一致性协议所需的最少虚拟网络数量"
+    },
+    {
+      "title": "DyLeCT: Achieving Huge-page-like Translation Performance for Hardware-compressed Memory",
+      "title_zh": "DyLeCT：为硬件压缩内存实现类大页的地址转换性能",
+      "url": "ISCA/2024/Session-9B/dylect-achieving-huge-page-like-translation-performance-for-hardware-compressed-memory/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9B · DyLeCT：为硬件压缩内存实现类大页的地址转换性能"
+    },
+    {
+      "title": "EcoFaaS: Rethinking the Design of Serverless Environments for Energy Efficiency",
+      "title_zh": "EcoFaaS：重新思考面向能效的无服务器环境设计",
+      "url": "ISCA/2024/Session-4B/ecofaas-rethinking-the-design-of-serverless-environments-for-energy-efficiency/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4B · EcoFaaS：重新思考面向能效的无服务器环境设计"
+    },
+    {
+      "title": "ElasticRec: A Microservice-based Model Serving Architecture Enabling Elastic Resource Scaling for Recommendation Models",
+      "title_zh": "ElasticRec：一种支持推荐模型弹性资源伸缩的微服务化模型服务架构",
+      "url": "ISCA/2024/Session-4B/elasticrec-a-microservice-based-model-serving-architecture-enabling-elastic-resource-scaling-for-recommendation-models/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4B · ElasticRec：一种支持推荐模型弹性资源伸缩的微服务化模型服务架构"
+    },
+    {
+      "title": "Enabling Efficient Large Recommendation Model Training with Near CXL Memory Processing",
+      "title_zh": "借助近 CXL 内存处理实现高效的大规模推荐模型训练",
+      "url": "ISCA/2024/Session-4A/enabling-efficient-large-recommendation-model-training-with-near-cxl-memory-processing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4A · 借助近 CXL 内存处理实现高效的大规模推荐模型训练"
+    },
+    {
+      "title": "Exploiting Similarity Opportunities of Emerging Vision AI Models on Hybrid Bonding Architecture",
+      "title_zh": "在混合键合架构上挖掘新兴视觉 AI 模型的相似性机会",
+      "url": "ISCA/2024/Session-4A/exploiting-similarity-opportunities-of-emerging-vision-ai-models-on-hybrid-bonding-architecture/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4A · 在混合键合架构上挖掘新兴视觉 AI 模型的相似性机会"
+    },
+    {
+      "title": "FEATHER: A Reconfigurable Accelerator with Data Reordering Support for Low-Cost On-Chip Dataflow Switching",
+      "title_zh": "FEATHER：一种支持数据重排的低开销片上数据流切换可重构加速器",
+      "url": "ISCA/2024/Session-3A/feather-a-reconfigurable-accelerator-with-data-reordering-support-for-low-cost-on-chip-dataflow-switching/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3A · FEATHER：一种支持数据重排的低开销片上数据流切换可重构加速器"
+    },
+    {
+      "title": "FireAxe: Partitioned FPGA-Accelerated Simulation of Large-Scale RTL Designs",
+      "title_zh": "FireAxe：大规模 RTL 设计的划分式 FPGA 加速仿真",
+      "url": "ISCA/2024/Session-5A/fireaxe-partitioned-fpga-accelerated-simulation-of-large-scale-rtl-designs/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5A · FireAxe：大规模 RTL 设计的划分式 FPGA 加速仿真"
+    },
+    {
+      "title": "Flagger: Cooperative Acceleration for Large-Scale Cross-Silo Federated Learning Aggregation",
+      "title_zh": "Flagger：面向大规模跨孤岛联邦学习聚合的协同加速",
+      "url": "ISCA/2024/Session-8A/flagger-cooperative-acceleration-for-large-scale-cross-silo-federated-learning-aggregation/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8A · Flagger：面向大规模跨孤岛联邦学习聚合的协同加速"
+    },
+    {
+      "title": "GameStreamSR: Enabling Neural-Augmented Game Streaming on Commodity Mobile Platforms",
+      "title_zh": "GameStreamSR：在商用移动平台上实现神经增强的游戏串流",
+      "url": "ISCA/2024/Session-10B/gamestreamsr-enabling-neural-augmented-game-streaming-on-commodity-mobile-platforms/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10B · GameStreamSR：在商用移动平台上实现神经增强的游戏串流"
+    },
+    {
+      "title": "GhOST: a GPU Out-of-Order Scheduling Technique for Stall Reduction",
+      "title_zh": "GhOST：一种降低停顿的 GPU 乱序调度技术",
+      "url": "ISCA/2024/Session-1A/ghost-a-gpu-out-of-order-scheduling-technique-for-stall-reduction/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 1A · GhOST：一种降低停顿的 GPU 乱序调度技术"
+    },
+    {
+      "title": "HADES: Hardware-Assisted Distributed Transactions in the Age of Fast Networks and SmartNICs",
+      "title_zh": "HADES：快速网络与 SmartNIC 时代的硬件辅助分布式事务",
+      "url": "ISCA/2024/Session-6C/hades-hardware-assisted-distributed-transactions-in-the-age-of-fast-networks-and-smartnics/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6C · HADES：快速网络与 SmartNIC 时代的硬件辅助分布式事务"
+    },
+    {
+      "title": "HAL: Hardware-assisted Load Balancing for Energy-efficient SNIC-Host Cooperative Computing",
+      "title_zh": "HAL：面向高能效 SNIC-主机协同计算的硬件辅助负载均衡",
+      "url": "ISCA/2024/Session-6A/hal-hardware-assisted-load-balancing-for-energy-efficient-snic-host-cooperative-computing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6A · HAL：面向高能效 SNIC-主机协同计算的硬件辅助负载均衡"
+    },
+    {
+      "title": "HEAP: A Fully Homomorphic Encryption Accelerator with Parallelized Bootstrapping",
+      "title_zh": "HEAP：一种支持并行化自举的全同态加密加速器",
+      "url": "ISCA/2024/Session-6B/heap-a-fully-homomorphic-encryption-accelerator-with-parallelized-bootstrapping/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6B · HEAP：一种支持并行化自举的全同态加密加速器"
+    },
+    {
+      "title": "Harpocrates: Breaking the Silence of CPU Faults through Hardware-in-the-Loop Program Generation",
+      "title_zh": "Harpocrates：通过硬件在环程序生成打破 CPU 故障的沉默",
+      "url": "ISCA/2024/Session-5A/harpocrates-breaking-the-silence-of-cpu-faults-through-hardware-in-the-loop-program-generation/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5A · Harpocrates：通过硬件在环程序生成打破 CPU 故障的沉默"
+    },
+    {
+      "title": "Heterogeneous Acceleration Pipeline for Recommendation System Training",
+      "title_zh": "面向推荐系统训练的异构加速流水线",
+      "url": "ISCA/2024/Session-9A/heterogeneous-acceleration-pipeline-for-recommendation-system-training/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9A · 面向推荐系统训练的异构加速流水线"
+    },
+    {
+      "title": "HiFi-DRAM: Enabling High-fidelity DRAM Research by Uncovering Sense Amplifiers with IC Imaging",
+      "title_zh": "HiFi-DRAM：借助 IC 成像揭示灵敏放大器，实现高保真的 DRAM 研究",
+      "url": "ISCA/2024/Session-2/hifi-dram-enabling-high-fidelity-dram-research-by-uncovering-sense-amplifiers-with-ic-imaging/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 2 · HiFi-DRAM：借助 IC 成像揭示灵敏放大器，实现高保真的 DRAM 研究"
+    },
+    {
+      "title": "Intel Accelerators Ecosystem: An SoC-Oriented Perspective : Industry Product",
+      "title_zh": "Intel 加速器生态系统：面向 SoC 的视角（工业产品）",
+      "url": "ISCA/2024/Session-7/intel-accelerators-ecosystem-an-soc-oriented-perspective-industry-product/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 7 · Intel 加速器生态系统：面向 SoC 的视角（工业产品）"
+    },
+    {
+      "title": "LLMCompass: Enabling Efficient Hardware Design for Large Language Model Inference",
+      "title_zh": "LLMCompass：面向大语言模型推理的高效硬件设计使能",
+      "url": "ISCA/2024/Session-9A/llmcompass-enabling-efficient-hardware-design-for-large-language-model-inference/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9A · LLMCompass：面向大语言模型推理的高效硬件设计使能"
+    },
+    {
+      "title": "MAD-Max Beyond Single-Node: Enabling Large Machine Learning Model Acceleration on Distributed Systems",
+      "title_zh": "MAD-Max 超越单节点：在分布式系统上实现大规模机器学习模型加速",
+      "url": "ISCA/2024/Session-6C/mad-max-beyond-single-node-enabling-large-machine-learning-model-acceleration-on-distributed-systems/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6C · MAD-Max 超越单节点：在分布式系统上实现大规模机器学习模型加速"
+    },
+    {
+      "title": "MECLA: Memory-Compute-Efficient LLM Accelerator with Scaling Sub-matrix Partition",
+      "title_zh": "MECLA：采用缩放子矩阵划分的内存-计算高效 LLM 加速器",
+      "url": "ISCA/2024/Session-9A/mecla-memory-compute-efficient-llm-accelerator-with-scaling-sub-matrix-partition/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9A · MECLA：采用缩放子矩阵划分的内存-计算高效 LLM 加速器"
+    },
+    {
+      "title": "MegIS: High-Performance, Energy-Efficient, and Low-Cost Metagenomic Analysis with In-Storage Processing",
+      "title_zh": "MegIS：基于存储内处理的高性能、高能效、低成本宏基因组分析",
+      "url": "ISCA/2024/Session-6A/megis-high-performance-energy-efficient-and-low-cost-metagenomic-analysis-with-in-storage-processing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6A · MegIS：基于存储内处理的高性能、高能效、低成本宏基因组分析"
+    },
+    {
+      "title": "Memento: An Adaptive, Compiler-Assisted Register File Cache for GPUs",
+      "title_zh": "Memento：一种面向 GPU 的自适应、编译器辅助寄存器堆缓存",
+      "url": "ISCA/2024/Session-8B/memento-an-adaptive-compiler-assisted-register-file-cache-for-gpus/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8B · Memento：一种面向 GPU 的自适应、编译器辅助寄存器堆缓存"
+    },
+    {
+      "title": "MetaLeak: Uncovering Side Channels in Secure Processor Architectures Exploiting Metadata",
+      "title_zh": "MetaLeak：利用元数据揭示安全处理器架构中的侧信道",
+      "url": "ISCA/2024/Session-6B/metaleak-uncovering-side-channels-in-secure-processor-architectures-exploiting-metadata/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6B · MetaLeak：利用元数据揭示安全处理器架构中的侧信道"
+    },
+    {
+      "title": "Mind the Gap: Attainable Data Movement and Operational Intensity Bounds for Tensor Algorithms",
+      "title_zh": "Mind the Gap：张量算法可达到的数据移动与操作强度界限",
+      "url": "ISCA/2024/Session-2/mind-the-gap-attainable-data-movement-and-operational-intensity-bounds-for-tensor-algorithms/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 2 · Mind the Gap：张量算法可达到的数据移动与操作强度界限"
+    },
+    {
+      "title": "Mirage: An RNS-Based Photonic Accelerator for DNN Training",
+      "title_zh": "Mirage：一种基于 RNS 的 DNN 训练光计算加速器",
+      "url": "ISCA/2024/Session-1B/mirage-an-rns-based-photonic-accelerator-for-dnn-training/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 1B · Mirage：一种基于 RNS 的 DNN 训练光计算加速器"
+    },
+    {
+      "title": "NDPBridge: Enabling Cross-Bank Coordination in Near-DRAM-Bank Processing Architectures",
+      "title_zh": "NDPBridge：在近 DRAM Bank 处理架构中实现跨 Bank 协同",
+      "url": "ISCA/2024/Session-6A/ndpbridge-enabling-cross-bank-coordination-in-near-dram-bank-processing-architectures/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6A · NDPBridge：在近 DRAM Bank 处理架构中实现跨 Bank 协同"
+    },
+    {
+      "title": "NDSEARCH: Accelerating Graph-Traversal-Based Approximate Nearest Neighbor Search through Near Data Processing",
+      "title_zh": "NDSEARCH：通过近数据处理加速基于图遍历的近似最近邻搜索",
+      "url": "ISCA/2024/Session-4A/ndsearch-accelerating-graph-traversal-based-approximate-nearest-neighbor-search-through-near-data-processing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4A · NDSEARCH：通过近数据处理加速基于图遍历的近似最近邻搜索"
+    },
+    {
+      "title": "Native DRAM Cache: Re-architecting DRAM as a Large-Scale Cache for Data Centers",
+      "title_zh": "原生 DRAM 缓存：将 DRAM 重构为面向数据中心的大规模缓存",
+      "url": "ISCA/2024/Session-9B/native-dram-cache-re-architecting-dram-as-a-large-scale-cache-for-data-centers/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9B · 原生 DRAM 缓存：将 DRAM 重构为面向数据中心的大规模缓存"
+    },
+    {
+      "title": "NeuraChip: Accelerating GNN Computations with a Hash-based Decoupled Spatial Accelerator",
+      "title_zh": "NeuraChip：用基于哈希的解耦空间加速器加速 GNN 计算",
+      "url": "ISCA/2024/Session-8A/neurachip-accelerating-gnn-computations-with-a-hash-based-decoupled-spatial-accelerator/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8A · NeuraChip：用基于哈希的解耦空间加速器加速 GNN 计算"
+    },
+    {
+      "title": "On Error Correction for Nonvolatile Processing-In-Memory",
+      "title_zh": "面向非易失存内计算的纠错方法研究",
+      "url": "ISCA/2024/Session-6A/on-error-correction-for-nonvolatile-processing-in-memory/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6A · 面向非易失存内计算的纠错方法研究"
+    },
+    {
+      "title": "PID-Comm: A Fast and Flexible Collective Communication Framework for Commodity Processing-in-DIMM Devices",
+      "title_zh": "PID-Comm：面向商用存内计算 DIMM 设备的快速灵活集合通信框架",
+      "url": "ISCA/2024/Session-3A/pid-comm-a-fast-and-flexible-collective-communication-framework-for-commodity-processing-in-dimm-devices/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3A · PID-Comm：面向商用存内计算 DIMM 设备的快速灵活集合通信框架"
+    },
+    {
+      "title": "Perspective: A Principled Framework for Pliable and Secure Speculation in Operating Systems",
+      "title_zh": "Perspective：面向操作系统中灵活且安全的推测执行的原理化框架",
+      "url": "ISCA/2024/Session-6B/perspective-a-principled-framework-for-pliable-and-secure-speculation-in-operating-systems/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6B · Perspective：面向操作系统中灵活且安全的推测执行的原理化框架"
+    },
+    {
+      "title": "PrIDE: Achieving Secure Rowhammer Mitigation with Low-Cost In-DRAM Trackers",
+      "title_zh": "PrIDE：以低成本 DRAM 内跟踪器实现安全的 RowHammer 缓解",
+      "url": "ISCA/2024/Session-9B/pride-achieving-secure-rowhammer-mitigation-with-low-cost-in-dram-trackers/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9B · PrIDE：以低成本 DRAM 内跟踪器实现安全的 RowHammer 缓解"
+    },
+    {
+      "title": "Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference",
+      "title_zh": "Pre-gated MoE：面向快速可扩展混合专家推理的算法-系统协同设计",
+      "url": "ISCA/2024/Session-9A/pre-gated-moe-an-algorithm-system-co-design-for-fast-and-scalable-mixture-of-expert-inference/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9A · Pre-gated MoE：面向快速可扩展混合专家推理的算法-系统协同设计"
+    },
+    {
+      "title": "PreSto: An In-Storage Data Preprocessing System for Training Recommendation Models",
+      "title_zh": "PreSto：一种面向推荐模型训练的存储内数据预处理系统",
+      "url": "ISCA/2024/Session-4A/presto-an-in-storage-data-preprocessing-system-for-training-recommendation-models/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4A · PreSto：一种面向推荐模型训练的存储内数据预处理系统"
+    },
+    {
+      "title": "QUETZAL: Vector Acceleration Framework for Modern Genome Sequence Analysis Algorithms",
+      "title_zh": "QUETZAL：面向现代基因组序列分析算法的向量加速框架",
+      "url": "ISCA/2024/Session-5B/quetzal-vector-acceleration-framework-for-modern-genome-sequence-analysis-algorithms/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5B · QUETZAL：面向现代基因组序列分析算法的向量加速框架"
+    },
+    {
+      "title": "QuTracer: Mitigating Quantum Gate and Measurement Errors by Tracing Subsets of Qubits",
+      "title_zh": "QuTracer：通过追踪量子比特子集来缓解量子门错误与测量错误",
+      "url": "ISCA/2024/Session-2/qutracer-mitigating-quantum-gate-and-measurement-errors-by-tracing-subsets-of-qubits/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 2 · QuTracer：通过追踪量子比特子集来缓解量子门错误与测量错误"
+    },
+    {
+      "title": "ReAIM: A ReRAM-based Adaptive Ising Machine for Solving Combinatorial Optimization Problems",
+      "title_zh": "ReAIM：一种用于求解组合优化问题的基于 ReRAM 的自适应伊辛机",
+      "url": "ISCA/2024/Session-1B/reaim-a-reram-based-adaptive-ising-machine-for-solving-combinatorial-optimization-problems/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 1B · ReAIM：一种用于求解组合优化问题的基于 ReRAM 的自适应伊辛机"
+    },
+    {
+      "title": "Realizing the AMD Exascale Heterogeneous Processor Vision : Industry Product",
+      "title_zh": "实现 AMD 百亿亿次异构处理器愿景（工业产品）",
+      "url": "ISCA/2024/Session-7/realizing-the-amd-exascale-heterogeneous-processor-vision-industry-product/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 7 · 实现 AMD 百亿亿次异构处理器愿景（工业产品）"
+    },
+    {
+      "title": "Scalable, Programmable and Dense: The HammerBlade Open-Source RISC-V Manycore",
+      "title_zh": "可扩展、可编程且高密度：HammerBlade 开源 RISC-V 众核架构",
+      "url": "ISCA/2024/Session-6C/scalable-programmable-and-dense-the-hammerblade-open-source-risc-v-manycore/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6C · 可扩展、可编程且高密度：HammerBlade 开源 RISC-V 众核架构"
+    },
+    {
+      "title": "SmartOClock: Workload- and Risk-Aware Overclocking in the Cloud",
+      "title_zh": "SmartOClock：云中负载感知与风险感知的超频技术",
+      "url": "ISCA/2024/Session-4B/smartoclock-workload-and-risk-aware-overclocking-in-the-cloud/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4B · SmartOClock：云中负载感知与风险感知的超频技术"
+    },
+    {
+      "title": "Soter: Analytical Tensor-Architecture Modeling and Automatic Tensor Program Tuning for Spatial Accelerators",
+      "title_zh": "Soter：面向空间加速器的分析式张量体系结构建模与自动张量程序调优",
+      "url": "ISCA/2024/Session-8B/soter-analytical-tensor-architecture-modeling-and-automatic-tensor-program-tuning-for-spatial-accelerators/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8B · Soter：面向空间加速器的分析式张量体系结构建模与自动张量程序调优"
+    },
+    {
+      "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
+      "title_zh": "Splitwise：利用阶段拆分实现高效的生成式 LLM 推理",
+      "url": "ISCA/2024/Session-2/splitwise-efficient-generative-llm-inference-using-phase-splitting/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 2 · Splitwise：利用阶段拆分实现高效的生成式 LLM 推理"
+    },
+    {
+      "title": "Suppressing Correlated Noise in Quantum Computers via Context-Aware Compiling",
+      "title_zh": "通过上下文感知编译抑制量子计算机中的关联噪声",
+      "url": "ISCA/2024/Session-3B/suppressing-correlated-noise-in-quantum-computers-via-context-aware-compiling/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3B · 通过上下文感知编译抑制量子计算机中的关联噪声"
+    },
+    {
+      "title": "TCP: A Tensor Contraction Processor for AI Workloads Industrial Product*",
+      "title_zh": "TCP：面向 AI 工作负载的张量收缩处理器（工业产品）",
+      "url": "ISCA/2024/Session-7/tcp-a-tensor-contraction-processor-for-ai-workloads-industrial-product/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 7 · TCP：面向 AI 工作负载的张量收缩处理器（工业产品）"
+    },
+    {
+      "title": "Tartan: Microarchitecting a Robotic Processor",
+      "title_zh": "Tartan：面向机器人的处理器微架构设计",
+      "url": "ISCA/2024/Session-5B/tartan-microarchitecting-a-robotic-processor/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5B · Tartan：面向机器人的处理器微架构设计"
+    },
+    {
+      "title": "Tender: Accelerating Large Language Models via Tensor Decomposition and Runtime Requantization",
+      "title_zh": "Tender：通过张量分解与运行时重量化加速大语言模型",
+      "url": "ISCA/2024/Session-9A/tender-accelerating-large-language-models-via-tensor-decomposition-and-runtime-requantization/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 9A · Tender：通过张量分解与运行时重量化加速大语言模型"
+    },
+    {
+      "title": "Tetris: A Compilation Framework for VQA Applications in Quantum Computing",
+      "title_zh": "Tetris：面向量子计算中 VQA 应用的编译框架",
+      "url": "ISCA/2024/Session-3B/tetris-a-compilation-framework-for-vqa-applications-in-quantum-computing/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3B · Tetris：面向量子计算中 VQA 应用的编译框架"
+    },
+    {
+      "title": "The Case For Data Centre Hyperloops",
+      "title_zh": "支持数据中心超级高铁的理由",
+      "url": "ISCA/2024/Session-3A/the-case-for-data-centre-hyperloops/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3A · 支持数据中心超级高铁的理由"
+    },
+    {
+      "title": "The Dataflow Abstract Machine Simulator Framework",
+      "title_zh": "数据流抽象机（DAM）：一种数据流系统仿真器框架",
+      "url": "ISCA/2024/Session-5A/the-dataflow-abstract-machine-simulator-framework/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 5A · 数据流抽象机（DAM）：一种数据流系统仿真器框架"
+    },
+    {
+      "title": "The Maya Cache: A Storage-efficient and Secure Fully-associative Last-level Cache",
+      "title_zh": "Maya 缓存：一种存储高效且安全的全相联末级缓存",
+      "url": "ISCA/2024/Session-1A/the-maya-cache-a-storage-efficient-and-secure-fully-associative-last-level-cache/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 1A · Maya 缓存：一种存储高效且安全的全相联末级缓存"
+    },
+    {
+      "title": "Trapezoid: A Versatile Accelerator for Dense and Sparse Matrix Multiplications",
+      "title_zh": "Trapezoid：面向稠密与稀疏矩阵乘法的通用加速器",
+      "url": "ISCA/2024/Session-8A/trapezoid-a-versatile-accelerator-for-dense-and-sparse-matrix-multiplications/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 8A · Trapezoid：面向稠密与稀疏矩阵乘法的通用加速器"
+    },
+    {
+      "title": "Triangel: A High-Performance, Accurate, Timely On-Chip Temporal Prefetcher",
+      "title_zh": "Triangel：一种高性能、高准确、及时的片上时序预取器",
+      "url": "ISCA/2024/Session-10A/triangel-a-high-performance-accurate-timely-on-chip-temporal-prefetcher/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10A · Triangel：一种高性能、高准确、及时的片上时序预取器"
+    },
+    {
+      "title": "UDP: Utility-Driven Fetch Directed Instruction Prefetching",
+      "title_zh": "UDP：效用驱动的取指定向指令预取",
+      "url": "ISCA/2024/Session-10A/udp-utility-driven-fetch-directed-instruction-prefetching/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 10A · UDP：效用驱动的取指定向指令预取"
+    },
+    {
+      "title": "UM-PIM: DRAM-based PIM with Uniform & Shared Memory Space",
+      "title_zh": "UM-PIM：具有统一共享内存空间的基于 DRAM 的存内计算",
+      "url": "ISCA/2024/Session-6A/um-pim-dram-based-pim-with-uniform-shared-memory-space/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6A · UM-PIM：具有统一共享内存空间的基于 DRAM 的存内计算"
+    },
+    {
+      "title": "Waferscale Network Switches",
+      "title_zh": "晶圆级网络交换机",
+      "url": "ISCA/2024/Session-3A/waferscale-network-switches/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 3A · 晶圆级网络交换机"
+    },
+    {
+      "title": "pSyncPIM: Partially Synchronous Execution of Sparse Matrix Operations for All-Bank PIM Architectures",
+      "title_zh": "pSyncPIM：面向全 Bank 存内计算架构的稀疏矩阵运算部分同步执行",
+      "url": "ISCA/2024/Session-4A/psyncpim-partially-synchronous-execution-of-sparse-matrix-operations-for-all-bank-pim-architectures/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 4A · pSyncPIM：面向全 Bank 存内计算架构的稀疏矩阵运算部分同步执行"
+    },
+    {
+      "title": "sNPU: Trusted Execution Environments on Integrated NPUs",
+      "title_zh": "sNPU：集成式 NPU 上的可信执行环境",
+      "url": "ISCA/2024/Session-6B/snpu-trusted-execution-environments-on-integrated-npus/",
+      "conf": "ISCA 2024",
+      "summary": "ISCA 2024 · Session 6B · sNPU：集成式 NPU 上的可信执行环境"
     },
     {
       "title": "A Case for Speculative Address Translation with Rapid Validation for GPUs",

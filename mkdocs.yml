@@ -1,5 +1,5 @@
 site_name: 计算机体系结构论文
-site_description: "MICRO·ISCA·HPCA·ASPLOS·DAC·FAST·SC·EuroSys·PPoPP·ATC·HPDC 顶会论文解读 | 聚焦可信高效计算 | 2025/2026年"
+site_description: "MICRO·ISCA·HPCA·ASPLOS·DAC·FAST·SC·EuroSys·PPoPP·ATC·HPDC 顶会论文解读 | 聚焦可信高效计算 | 2024–2026年"
 site_url: https://xuanway.github.io/paperhub/
 repo_url: https://github.com/xuanway/paperhub
 repo_name: GitHub
@@ -87,6 +87,7 @@ markdown_extensions:
 
 nav:
   - 🏠 首页: index.md
+  - 📚 CCF 2026 目录: ccflist/ccf2026-ranked-list.md
   - 🚀 HPCA:
     - "HPCA 2026 (125)":
       - HPCA 2026: HPCA/2026/index.md
@@ -472,6 +473,133 @@ nav:
         - "FACIL: Flexible DRAM Address Mapping for SoC-PIM Cooperative On-device LLM Inference": HPCA/2025/Session-11C/facil-flexible-dram-address-mapping-for-soc-pim-cooperative-on-device-llm-inference.md
         - "Lincoln: Real-Time 50~100B LLM Inference on Consumer Devices with LPDDR-Interfaced, Compute-Enabled Flash Memory": HPCA/2025/Session-11C/lincoln-real-time-50-100b-llm-inference-on-consumer-devices-with-lpddr-interfaced-compute-enabled-flash-memory.md
         - "Make LLM Inference Affordable to Everyone: Augmenting GPU Memory with NDP-DIMM": HPCA/2025/Session-11C/make-llm-inference-affordable-to-everyone-augmenting-gpu-memory-with-ndp-dimm.md
+    - "HPCA 2024 (81)":
+      - HPCA 2024: HPCA/2024/index.md
+      - "Session 1A · Security: Side-Channel (3)":
+        - "Session 1A: Security: Side-Channel": HPCA/2024/Session-1A/index.md
+        - "Exploitation of Security Vulnerability on Retirement": HPCA/2024/Session-1A/exploitation-of-security-vulnerability-on-retirement.md
+        - "GADGETSPINNER: A New Transient Execution Primitive Using the Loop Stream Detector": HPCA/2024/Session-1A/gadgetspinner-a-new-transient-execution-primitive-using-the-loop-stream-detector.md
+        - "Uncovering and Exploiting AMD Speculative Memory Access Predictors for Fun and Profit": HPCA/2024/Session-1A/uncovering-and-exploiting-amd-speculative-memory-access-predictors-for-fun-and-profit.md
+      - "Session 1B · Reconfigurable Architecture & FPGA (3)":
+        - "Session 1B: Reconfigurable Architecture & FPGA": HPCA/2024/Session-1B/index.md
+        - "E2EMap: End-to-End Reinforcement Learning for CGRA Compilation via Reverse Mapping": HPCA/2024/Session-1B/e2emap-end-to-end-reinforcement-learning-for-cgra-compilation-via-reverse-mapping.md
+        - "Revet: A Language and Compiler for Dataflow Threads": HPCA/2024/Session-1B/revet-a-language-and-compiler-for-dataflow-threads.md
+        - "An Optimizing Framework on MLIR for Efficient FPGA-based Accelerator Generation": HPCA/2024/Session-1B/an-optimizing-framework-on-mlir-for-efficient-fpga-based-accelerator-generation.md
+      - "Session 1C · GNN (3)":
+        - "Session 1C: GNN": HPCA/2024/Session-1C/index.md
+        - "Celeritas: Out-of-Core Based Unsupervised Graph Neural Network via Cross-Layer Computing": HPCA/2024/Session-1C/celeritas-out-of-core-based-unsupervised-graph-neural-network-via-cross-layer-computing.md
+        - "PruneGNN: Algorithm-Architecture Pruning Framework for Graph Neural Network Acceleration": HPCA/2024/Session-1C/prunegnn-algorithm-architecture-pruning-framework-for-graph-neural-network-acceleration.md
+        - "MEGA: A Memory-Efficient GNN Accelerator Exploiting Degree-Aware Mixed-Precision Quantization": HPCA/2024/Session-1C/mega-a-memory-efficient-gnn-accelerator-exploiting-degree-aware-mixed-precision-quantization.md
+      - "Session 2A · Accelerators & Memory Systems (4)":
+        - "Session 2A: Accelerators & Memory Systems": HPCA/2024/Session-2A/index.md
+        - "Bandwidth-Effective DRAM Cache for GPUs with Storage-Class Memory": HPCA/2024/Session-2A/bandwidth-effective-dram-cache-for-gpus-with-storage-class-memory.md
+        - "Gemini: Mapping and Architecture Co-exploration for Large-scale DNN Chiplet Accelerators": HPCA/2024/Session-2A/gemini-mapping-and-architecture-co-exploration-for-large-scale-dnn-chiplet-accelerators.md
+        - "STELLAR: Energy-Efficient and Low-Latency SNN Algorithm and Hardware Co-Design with Spatiotemporal Computation": HPCA/2024/Session-2A/stellar-energy-efficient-and-low-latency-snn-algorithm-and-hardware-co-design-with-spatiotemporal-computation.md
+        - "MIMDRAM: An End-to-End Processing-Using-DRAM System for High-Throughput, Energy-Efficient and Programmer-Transparent Multiple-Instruction Multiple-Data Computing": HPCA/2024/Session-2A/mimdram-an-end-to-end-processing-using-dram-system-for-high-throughput-energy-efficient-and-programmer-transparent-multiple-instruction-multiple-data-computing.md
+      - "Session 2B · Security (4)":
+        - "Session 2B: Security": HPCA/2024/Session-2B/index.md
+        - "Supporting Secure Multi-GPU Computing with Dynamic and Batched Metadata Management": HPCA/2024/Session-2B/supporting-secure-multi-gpu-computing-with-dynamic-and-batched-metadata-management.md
+        - "Data Enclave: A Data-Centric Trusted Execution Environment": HPCA/2024/Session-2B/data-enclave-a-data-centric-trusted-execution-environment.md
+        - "Salus: Efficient Security Support for CXL-Expanded GPU Memory": HPCA/2024/Session-2B/salus-efficient-security-support-for-cxl-expanded-gpu-memory.md
+        - "Morphling: A Throughput-Maximized TFHE-based Accelerator using Transform-domain Reuse": HPCA/2024/Session-2B/morphling-a-throughput-maximized-tfhe-based-accelerator-using-transform-domain-reuse.md
+      - "Session 2C · Near Memory Processing (4)":
+        - "Session 2C: Near Memory Processing": HPCA/2024/Session-2C/index.md
+        - "Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology": HPCA/2024/Session-2C/pathfinding-future-pim-architectures-by-demystifying-a-commercial-pim-technology.md
+        - "Functionally-Complete Boolean Logic in Real DRAM Chips: Experimental Characterization and Analysis": HPCA/2024/Session-2C/functionally-complete-boolean-logic-in-real-dram-chips-experimental-characterization-and-analysis.md
+        - "StreamPIM: Streaming Matrix Computation in Racetrack Memory": HPCA/2024/Session-2C/streampim-streaming-matrix-computation-in-racetrack-memory.md
+        - "SmartDIMM: In-Memory Acceleration of Upper Layer Protocols": HPCA/2024/Session-2C/smartdimm-in-memory-acceleration-of-upper-layer-protocols.md
+      - "Session 3A · Computational SSD (4)":
+        - "Session 3A: Computational SSD": HPCA/2024/Session-3A/index.md
+        - "BeaconGNN: Large-Scale GNN Acceleration with Out-of-Order Streaming In-Storage Computing": HPCA/2024/Session-3A/beacongnn-large-scale-gnn-acceleration-with-out-of-order-streaming-in-storage-computing.md
+        - "Smart-Infinity: Fast Large Language Model Training using Near-Storage Processing on a Real System": HPCA/2024/Session-3A/smart-infinity-fast-large-language-model-training-using-near-storage-processing-on-a-real-system.md
+        - "FlashGNN: An In-SSD Accelerator for GNN Training": HPCA/2024/Session-3A/flashgnn-an-in-ssd-accelerator-for-gnn-training.md
+        - "DockerSSD: Containerized In-Storage Processing and Hardware Acceleration for Computational SSDs": HPCA/2024/Session-3A/dockerssd-containerized-in-storage-processing-and-hardware-acceleration-for-computational-ssds.md
+      - "Session 3B · Side-Channel & Microarchitecture (4)":
+        - "Session 3B: Side-Channel & Microarchitecture": HPCA/2024/Session-3B/index.md
+        - "PREFETCHX: Cross-Core Cache-Agnostic Prefetcher-based Side-Channel Attacks": HPCA/2024/Session-3B/prefetchx-cross-core-cache-agnostic-prefetcher-based-side-channel-attacks.md
+        - "Modeling, Derivation, and Automated Analysis of Branch Predictor Security Vulnerabilities": HPCA/2024/Session-3B/modeling-derivation-and-automated-analysis-of-branch-predictor-security-vulnerabilities.md
+        - "SegScope: Probing Fine-grained Interrupts via Architectural Footprints": HPCA/2024/Session-3B/segscope-probing-fine-grained-interrupts-via-architectural-footprints.md
+        - "Differential-Matching Prefetcher for Indirect Memory Access": HPCA/2024/Session-3B/differential-matching-prefetcher-for-indirect-memory-access.md
+      - "Session 3C · Accelerator (non-DNN) (4)":
+        - "Session 3C: Accelerator (non-DNN)": HPCA/2024/Session-3C/index.md
+        - "SPADE: Sparse Pillar-based 3D Object Detection Accelerator for Autonomous Driving": HPCA/2024/Session-3C/spade-sparse-pillar-based-3d-object-detection-accelerator-for-autonomous-driving.md
+        - "Rapper: A Parameter-Aware Repair-in-Memory Accelerator for Blockchain Storage Platform": HPCA/2024/Session-3C/rapper-a-parameter-aware-repair-in-memory-accelerator-for-blockchain-storage-platform.md
+        - "MOPED: Efficient Motion Planning Engine with Flexible Dimension Support": HPCA/2024/Session-3C/moped-efficient-motion-planning-engine-with-flexible-dimension-support.md
+        - "TALCO: Tiling Genome Sequence Alignment Using Convergence of Traceback Pointers": HPCA/2024/Session-3C/talco-tiling-genome-sequence-alignment-using-convergence-of-traceback-pointers.md
+      - "Session 5A · Microarchitecture (3)":
+        - "Session 5A: Microarchitecture": HPCA/2024/Session-5A/index.md
+        - "Effective Context-Sensitive Memory Dependence Prediction": HPCA/2024/Session-5A/effective-context-sensitive-memory-dependence-prediction.md
+        - "A Two Level Neural Approach Combining Off-Chip Prediction with Adaptive Prefetch Filtering": HPCA/2024/Session-5A/a-two-level-neural-approach-combining-off-chip-prediction-with-adaptive-prefetch-filtering.md
+        - "gem5-MARVEL: Microarchitecture-Level Resilience Analysis of Heterogeneous SoC Architectures": HPCA/2024/Session-5A/gem5-marvel-microarchitecture-level-resilience-analysis-of-heterogeneous-soc-architectures.md
+      - "Session 5B · Rowhammer (3)":
+        - "Session 5B: Rowhammer": HPCA/2024/Session-5B/index.md
+        - "Spatial Variation-Aware Read Disturbance Defenses: Experimental Analysis of Real DRAM Chips and Implications on Future Solutions": HPCA/2024/Session-5B/spatial-variation-aware-read-disturbance-defenses-experimental-analysis-of-real-dram-chips-and-implications-on-future-solutions.md
+        - "START: Scalable Tracking for any Rowhammer Threshold": HPCA/2024/Session-5B/start-scalable-tracking-for-any-rowhammer-threshold.md
+        - "CoMeT: Count-Min-Sketch-based Row Tracking to Mitigate RowHammer at Low Cost": HPCA/2024/Session-5B/comet-count-min-sketch-based-row-tracking-to-mitigate-rowhammer-at-low-cost.md
+      - "Session 5C · Best of CAL (3)":
+        - "Session 5C: Best of CAL": HPCA/2024/Session-5C/index.md
+        - "A Quantum Computer Trusted Execution Environment": HPCA/2024/Session-5C/a-quantum-computer-trusted-execution-environment.md
+        - "Unleashing the Potential of PIM: Accelerating Large Batched Inference of Transformer-Based Generative Models": HPCA/2024/Session-5C/unleashing-the-potential-of-pim-accelerating-large-batched-inference-of-transformer-based-generative-models.md
+        - "Computational CXL-Memory Solution for Accelerating Memory-Intensive Applications": HPCA/2024/Session-5C/computational-cxl-memory-solution-for-accelerating-memory-intensive-applications.md
+      - "Session 6A · SSD (4)":
+        - "Session 6A: SSD": HPCA/2024/Session-6A/index.md
+        - "LearnedFTL: A Learning-Based Page-Level FTL for Reducing Double Reads in Flash-Based SSDs": HPCA/2024/Session-6A/learnedftl-a-learning-based-page-level-ftl-for-reducing-double-reads-in-flash-based-ssds.md
+        - "Are Superpages Super-fast? Distilling Flash Blocks to Unify Flash Pages of a Superpage in an SSD": HPCA/2024/Session-6A/are-superpages-super-fast-distilling-flash-blocks-to-unify-flash-pages-of-a-superpage-in-an-ssd.md
+        - "RiF: Improving Read Performance of Modern SSDs Using an On-Die Early-Retry Engine": HPCA/2024/Session-6A/rif-improving-read-performance-of-modern-ssds-using-an-on-die-early-retry-engine.md
+        - "Midas Touch: Invalid-Data Assisted Reliability and Performance Boost for 3D High-Density Flash": HPCA/2024/Session-6A/midas-touch-invalid-data-assisted-reliability-and-performance-boost-for-3d-high-density-flash.md
+      - "Session 6B · Emerging Technology (4)":
+        - "Session 6B: Emerging Technology": HPCA/2024/Session-6B/index.md
+        - "ECO-CHIP: Estimation of Carbon Footprint of Chiplet-based Architectures for Sustainable VLSI": HPCA/2024/Session-6B/eco-chip-estimation-of-carbon-footprint-of-chiplet-based-architectures-for-sustainable-vlsi.md
+        - "Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator": HPCA/2024/Session-6B/lightening-transformer-a-dynamically-operated-optically-interconnected-photonic-transformer-accelerator.md
+        - "MIRAGE: Quantum Circuit Decomposition and Routing Collaborative Design Using Mirror Gates": HPCA/2024/Session-6B/mirage-quantum-circuit-decomposition-and-routing-collaborative-design-using-mirror-gates.md
+        - "SACHI: A Stationarity-Aware, All-Digital, Near-Memory, Ising Architecture": HPCA/2024/Session-6B/sachi-a-stationarity-aware-all-digital-near-memory-ising-architecture.md
+      - "Session 6C · Accelerator (4)":
+        - "Session 6C: Accelerator": HPCA/2024/Session-6C/index.md
+        - "BitWave: Exploiting Column-Based Bit-Level Sparsity for Deep Learning Acceleration": HPCA/2024/Session-6C/bitwave-exploiting-column-based-bit-level-sparsity-for-deep-learning-acceleration.md
+        - "LUTein: Dense-Sparse Bit-Slice Architecture With Radix-4 LUT-Based Slice-Tensor Processing Units": HPCA/2024/Session-6C/lutein-dense-sparse-bit-slice-architecture-with-radix-4-lut-based-slice-tensor-processing-units.md
+        - "FIGNA: Integer Unit-Based Accelerator Design for FP-INT GEMM Preserving Numerical Accuracy": HPCA/2024/Session-6C/figna-integer-unit-based-accelerator-design-for-fp-int-gemm-preserving-numerical-accuracy.md
+        - "ASADI: Accelerating Sparse Attention Using Diagonal-based In-Situ Computing": HPCA/2024/Session-6C/asadi-accelerating-sparse-attention-using-diagonal-based-in-situ-computing.md
+      - "Session 7A · Distributed DNN & Training (4)":
+        - "Session 7A: Distributed DNN & Training": HPCA/2024/Session-7A/index.md
+        - "Enabling Large Dynamic Neural Network Training with Learning-based Memory Management": HPCA/2024/Session-7A/enabling-large-dynamic-neural-network-training-with-learning-based-memory-management.md
+        - "Tessel: Boosting Distributed Execution of Large DNN Models via Flexible Schedule Search": HPCA/2024/Session-7A/tessel-boosting-distributed-execution-of-large-dnn-models-via-flexible-schedule-search.md
+        - "SpecFL: An Efficient Speculative Federated Learning System for Tree-based Model Training": HPCA/2024/Session-7A/specfl-an-efficient-speculative-federated-learning-system-for-tree-based-model-training.md
+        - "Enhancing Collective Communication in MCM Accelerators for Deep Learning Training": HPCA/2024/Session-7A/enhancing-collective-communication-in-mcm-accelerators-for-deep-learning-training.md
+      - "Session 7B · IoT/Edge (4)":
+        - "Session 7B: IoT/Edge": HPCA/2024/Session-7B/index.md
+        - "TinyTS: Memory-Efficient TinyML Model Compiler Framework on Microcontrollers": HPCA/2024/Session-7B/tinyts-memory-efficient-tinyml-model-compiler-framework-on-microcontrollers.md
+        - "CAMEL: Co-Designing AI Models and eDRAMs for Efficient On-Device Learning": HPCA/2024/Session-7B/camel-co-designing-ai-models-and-edrams-for-efficient-on-device-learning.md
+        - "FlipBit: Approximate Flash Memory for IoT Devices": HPCA/2024/Session-7B/flipbit-approximate-flash-memory-for-iot-devices.md
+        - "Usás: A Sustainable Continuous-Learning Framework for Edge Servers": HPCA/2024/Session-7B/usas-a-sustainable-continuous-learning-framework-for-edge-servers.md
+      - "Session 7C · Datacenter & Networks (4)":
+        - "Session 7C: Datacenter & Networks": HPCA/2024/Session-7C/index.md
+        - "Cepheus: Accelerating Datacenter Applications with High-Performance RoCE-Capable Multicast": HPCA/2024/Session-7C/cepheus-accelerating-datacenter-applications-with-high-performance-roce-capable-multicast.md
+        - "LibPreemptible: Enabling Fast, Adaptive, and Hardware-Assisted User-Space Scheduling": HPCA/2024/Session-7C/libpreemptible-enabling-fast-adaptive-and-hardware-assisted-user-space-scheduling.md
+        - "MINOS: Distributed Consistency and Persistency Protocol Implementation & Offloading to SmartNICs": HPCA/2024/Session-7C/minos-distributed-consistency-and-persistency-protocol-implementation-offloading-to-smartnics.md
+        - "Ursa: Lightweight Resource Management for Cloud-Native Microservices": HPCA/2024/Session-7C/ursa-lightweight-resource-management-for-cloud-native-microservices.md
+      - "Session 9 · Industrial Track (3)":
+        - "Session 9: Industrial Track": HPCA/2024/Session-9/index.md
+        - "An LPDDR-based CXL-PNM Platform for TCO-efficient Inference of Transformer-based Large Language Models": HPCA/2024/Session-9/an-lpddr-based-cxl-pnm-platform-for-tco-efficient-inference-of-transformer-based-large-language-models.md
+        - "LightPool: A NVMe-oF-based High-performance and Lightweight Storage Pool Architecture for Cloud-Native Distributed Database": HPCA/2024/Session-9/lightpool-a-nvme-of-based-high-performance-and-lightweight-storage-pool-architecture-for-cloud-native-distributed-database.md
+        - "Enterprise-Class Cache Compression Design": HPCA/2024/Session-9/enterprise-class-cache-compression-design.md
+      - "Session 10A · CPU Microarchitecture II (4)":
+        - "Session 10A: CPU Microarchitecture II": HPCA/2024/Session-10A/index.md
+        - "HotTiles: Accelerating SpMM with Heterogeneous Accelerator Architectures": HPCA/2024/Session-10A/hottiles-accelerating-spmm-with-heterogeneous-accelerator-architectures.md
+        - "SPARK: Scalable and Precision-Aware Acceleration of Neural Networks via Efficient Encoding": HPCA/2024/Session-10A/spark-scalable-and-precision-aware-acceleration-of-neural-networks-via-efficient-encoding.md
+        - "Data Motion Acceleration: Chaining Cross-Domain Multi Accelerators": HPCA/2024/Session-10A/data-motion-acceleration-chaining-cross-domain-multi-accelerators.md
+        - "RELIEF: Relieving Memory Pressure In SoCs Via Data Movement-Aware Accelerator Scheduling": HPCA/2024/Session-10A/relife-relieving-memory-pressure-in-socs-via-data-movement-aware-accelerator-scheduling.md
+      - "Session 10B · GPU (4)":
+        - "Session 10B: GPU": HPCA/2024/Session-10B/index.md
+        - "GRIT: Enhancing Multi-GPU Performance with Fine-Grained Dynamic Page Placement": HPCA/2024/Session-10B/grit-enhancing-multi-gpu-performance-with-fine-grained-dynamic-page-placement.md
+        - "WASP: Exploiting GPU Pipeline Parallelism with Hardware-Accelerated Automatic Warp Specialization": HPCA/2024/Session-10B/wasp-exploiting-gpu-pipeline-parallelism-with-hardware-accelerated-automatic-warp-specialization.md
+        - "Guser: A GPGPU Power Stressmark Generator": HPCA/2024/Session-10B/guser-a-gpgpu-power-stressmark-generator.md
+        - "GPU Scale-Model Simulation": HPCA/2024/Session-10B/gpu-scale-model-simulation.md
+      - "Session 10C · Cache & Memory System (4)":
+        - "Session 10C: Cache & Memory System": HPCA/2024/Session-10C/index.md
+        - "Agile-DRAM: Agile Trade-Offs in Memory Capacity, Latency, and Energy for Data Centers": HPCA/2024/Session-10C/agile-dram-agile-trade-offs-in-memory-capacity-latency-and-energy-for-data-centers.md
+        - "CHROME: Concurrency-Aware Holistic Cache Management Framework with Online Reinforcement Learning": HPCA/2024/Session-10C/chrome-concurrency-aware-holistic-cache-management-framework-with-online-reinforcement-learning.md
+        - "Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates": HPCA/2024/Session-10C/mitigating-write-disturbance-in-non-volatile-memory-via-coupling-machine-learning-with-out-of-place-updates.md
+        - "Prosper: Program Stack Persistence in Hybrid Memory Systems": HPCA/2024/Session-10C/prosper-program-stack-persistence-in-hybrid-memory-systems.md
   - 🏗️ ISCA:
     - ISCA 2026 (172):
       - ISCA 2026: ISCA/2026/index.md
@@ -705,6 +833,133 @@ nav:
         - "Adaptive CHERI Compartmentalization for Heterogeneous Accelerators": ISCA/2025/Session-10C/adaptive-cheri-compartmentalization-for-heterogeneous-accelerators.md
         - "Unified Memory Protection with Multi-granular MAC and Integrity Tree for Heterogeneous Processors": ISCA/2025/Session-10C/unified-memory-protection-with-multi-granular-mac-and-integrity-tree-for-heterogeneous-processors.md
         - "SpecASan: Mitigating Transient Execution Attacks Using Speculative Address Sanitization": ISCA/2025/Session-10C/specasan-mitigating-transient-execution-attacks-using-speculative-address-sanitization.md
+    - "ISCA 2024 (87)":
+      - ISCA 2024: ISCA/2024/index.md
+      - "Session 1A: · MICROARCHITECTURE (3)":
+        - "Session 1A:": ISCA/2024/Session-1A/index.md
+        - "GhOST: a GPU Out-of-Order Scheduling Technique for Stall Reduction": ISCA/2024/Session-1A/ghost-a-gpu-out-of-order-scheduling-technique-for-stall-reduction.md
+        - "AVM-BTB: Adaptive and Virtualized Multi-level Branch Target Buffer": ISCA/2024/Session-1A/avm-btb-adaptive-and-virtualized-multi-level-branch-target-buffer.md
+        - "The Maya Cache: A Storage-efficient and Secure Fully-associative Last-level Cache": ISCA/2024/Session-1A/the-maya-cache-a-storage-efficient-and-secure-fully-associative-last-level-cache.md
+      - "Session 1B: · EMERGING TECHNOLOGIES (3)":
+        - "Session 1B:": ISCA/2024/Session-1B/index.md
+        - "DS-GL: Advancing Graph Learning via Harnessing Nature's Power within Scalable Dynamical Systems": ISCA/2024/Session-1B/ds-gl-advancing-graph-learning-via-harnessing-nature-s-power-within-scalable-dynamical-systems.md
+        - "ReAIM: A ReRAM-based Adaptive Ising Machine for Solving Combinatorial Optimization Problems": ISCA/2024/Session-1B/reaim-a-reram-based-adaptive-ising-machine-for-solving-combinatorial-optimization-problems.md
+        - "Mirage: An RNS-Based Photonic Accelerator for DNN Training": ISCA/2024/Session-1B/mirage-an-rns-based-photonic-accelerator-for-dnn-training.md
+      - "Session 2: · BEST PAPER SESSION (6)":
+        - "Session 2:": ISCA/2024/Session-2/index.md
+        - "Constable: Improving Performance and Power Efficiency by Safely Eliminating Load Instruction Execution": ISCA/2024/Session-2/constable-improving-performance-and-power-efficiency-by-safely-eliminating-load-instruction-execution.md
+        - "QuTracer: Mitigating Quantum Gate and Measurement Errors by Tracing Subsets of Qubits": ISCA/2024/Session-2/qutracer-mitigating-quantum-gate-and-measurement-errors-by-tracing-subsets-of-qubits.md
+        - "Splitwise: Efficient Generative LLM Inference Using Phase Splitting": ISCA/2024/Session-2/splitwise-efficient-generative-llm-inference-using-phase-splitting.md
+        - "HiFi-DRAM: Enabling High-fidelity DRAM Research by Uncovering Sense Amplifiers with IC Imaging": ISCA/2024/Session-2/hifi-dram-enabling-high-fidelity-dram-research-by-uncovering-sense-amplifiers-with-ic-imaging.md
+        - "Mind the Gap: Attainable Data Movement and Operational Intensity Bounds for Tensor Algorithms": ISCA/2024/Session-2/mind-the-gap-attainable-data-movement-and-operational-intensity-bounds-for-tensor-algorithms.md
+        - "A Tale of Two Domains: Exploring Efficient Architecture Design for Truly Autonomous Things": ISCA/2024/Session-2/a-tale-of-two-domains-exploring-efficient-architecture-design-for-truly-autonomous-things.md
+      - "Session 3A: · NETWORKING (5)":
+        - "Session 3A:": ISCA/2024/Session-3A/index.md
+        - "Determining the Minimum Number of Virtual Networks for Different Coherence Protocols": ISCA/2024/Session-3A/determining-the-minimum-number-of-virtual-networks-for-different-coherence-protocols.md
+        - "FEATHER: A Reconfigurable Accelerator with Data Reordering Support for Low-Cost On-Chip Dataflow Switching": ISCA/2024/Session-3A/feather-a-reconfigurable-accelerator-with-data-reordering-support-for-low-cost-on-chip-dataflow-switching.md
+        - "Waferscale Network Switches": ISCA/2024/Session-3A/waferscale-network-switches.md
+        - "The Case For Data Centre Hyperloops": ISCA/2024/Session-3A/the-case-for-data-centre-hyperloops.md
+        - "PID-Comm: A Fast and Flexible Collective Communication Framework for Commodity Processing-in-DIMM Devices": ISCA/2024/Session-3A/pid-comm-a-fast-and-flexible-collective-communication-framework-for-commodity-processing-in-dimm-devices.md
+      - "Session 3B: · QUANTUM COMPUTING (5)":
+        - "Session 3B:": ISCA/2024/Session-3B/index.md
+        - "Bosehedral: Compiler Optimization for Bosonic Quantum Computing": ISCA/2024/Session-3B/bosehedral-compiler-optimization-for-bosonic-quantum-computing.md
+        - "Tetris: A Compilation Framework for VQA Applications in Quantum Computing": ISCA/2024/Session-3B/tetris-a-compilation-framework-for-vqa-applications-in-quantum-computing.md
+        - "Atomique: A Quantum Compiler for Reconfigurable Neutral Atom Arrays": ISCA/2024/Session-3B/atomique-a-quantum-compiler-for-reconfigurable-neutral-atom-arrays.md
+        - "Suppressing Correlated Noise in Quantum Computers via Context-Aware Compiling": ISCA/2024/Session-3B/suppressing-correlated-noise-in-quantum-computers-via-context-aware-compiling.md
+        - "A SAT Scalpel for Lattice Surgery: Representation and Synthesis of Subroutines for Surface-Code Fault-Tolerant Quantum Computing": ISCA/2024/Session-3B/a-sat-scalpel-for-lattice-surgery-representation-and-synthesis-of-subroutines-for-surface-code-fault-tolerant-quantum-computing.md
+      - "Session 4A: · PIM ACCELERATORS (5)":
+        - "Session 4A:": ISCA/2024/Session-4A/index.md
+        - "PreSto: An In-Storage Data Preprocessing System for Training Recommendation Models": ISCA/2024/Session-4A/presto-an-in-storage-data-preprocessing-system-for-training-recommendation-models.md
+        - "pSyncPIM: Partially Synchronous Execution of Sparse Matrix Operations for All-Bank PIM Architectures": ISCA/2024/Session-4A/psyncpim-partially-synchronous-execution-of-sparse-matrix-operations-for-all-bank-pim-architectures.md
+        - "NDSEARCH: Accelerating Graph-Traversal-Based Approximate Nearest Neighbor Search through Near Data Processing": ISCA/2024/Session-4A/ndsearch-accelerating-graph-traversal-based-approximate-nearest-neighbor-search-through-near-data-processing.md
+        - "Enabling Efficient Large Recommendation Model Training with Near CXL Memory Processing": ISCA/2024/Session-4A/enabling-efficient-large-recommendation-model-training-with-near-cxl-memory-processing.md
+        - "Exploiting Similarity Opportunities of Emerging Vision AI Models on Hybrid Bonding Architecture": ISCA/2024/Session-4A/exploiting-similarity-opportunities-of-emerging-vision-ai-models-on-hybrid-bonding-architecture.md
+      - "Session 4B: · CLOUD TECHNOLOGIES (5)":
+        - "Session 4B:": ISCA/2024/Session-4B/index.md
+        - "ElasticRec: A Microservice-based Model Serving Architecture Enabling Elastic Resource Scaling for Recommendation Models": ISCA/2024/Session-4B/elasticrec-a-microservice-based-model-serving-architecture-enabling-elastic-resource-scaling-for-recommendation-models.md
+        - "Derm: SLA-aware Resource Management for Highly Dynamic Microservices": ISCA/2024/Session-4B/derm-sla-aware-resource-management-for-highly-dynamic-microservices.md
+        - "SmartOClock: Workload- and Risk-Aware Overclocking in the Cloud": ISCA/2024/Session-4B/smartoclock-workload-and-risk-aware-overclocking-in-the-cloud.md
+        - "Designing Cloud Servers for Lower Carbon": ISCA/2024/Session-4B/designing-cloud-servers-for-lower-carbon.md
+        - "EcoFaaS: Rethinking the Design of Serverless Environments for Energy Efficiency": ISCA/2024/Session-4B/ecofaas-rethinking-the-design-of-serverless-environments-for-energy-efficiency.md
+      - "Session 5A: · TOOLS AND ANALYSIS (4)":
+        - "Session 5A:": ISCA/2024/Session-5A/index.md
+        - "AIO: An Abstraction for Performance Analysis Across Diverse Accelerator Architectures": ISCA/2024/Session-5A/aio-an-abstraction-for-performance-analysis-across-diverse-accelerator-architectures.md
+        - "FireAxe: Partitioned FPGA-Accelerated Simulation of Large-Scale RTL Designs": ISCA/2024/Session-5A/fireaxe-partitioned-fpga-accelerated-simulation-of-large-scale-rtl-designs.md
+        - "Harpocrates: Breaking the Silence of CPU Faults through Hardware-in-the-Loop Program Generation": ISCA/2024/Session-5A/harpocrates-breaking-the-silence-of-cpu-faults-through-hardware-in-the-loop-program-generation.md
+        - "The Dataflow Abstract Machine Simulator Framework": ISCA/2024/Session-5A/the-dataflow-abstract-machine-simulator-framework.md
+      - "Session 5B: · ACCELERATORS FOR EMERGING WORKLOADS I (4)":
+        - "Session 5B:": ISCA/2024/Session-5B/index.md
+        - "Tartan: Microarchitecting a Robotic Processor": ISCA/2024/Session-5B/tartan-microarchitecting-a-robotic-processor.md
+        - "Collision Prediction for Robotics Accelerators": ISCA/2024/Session-5B/collision-prediction-for-robotics-accelerators.md
+        - "BLESS: Bandwidth and Locality Enhanced SMEM Seeding Acceleration for DNA Sequencing": ISCA/2024/Session-5B/bless-bandwidth-and-locality-enhanced-smem-seeding-acceleration-for-dna-sequencing.md
+        - "QUETZAL: Vector Acceleration Framework for Modern Genome Sequence Analysis Algorithms": ISCA/2024/Session-5B/quetzal-vector-acceleration-framework-for-modern-genome-sequence-analysis-algorithms.md
+      - "Session 6A: · NDP TECHNOLOGIES (5)":
+        - "Session 6A:": ISCA/2024/Session-6A/index.md
+        - "HAL: Hardware-assisted Load Balancing for Energy-efficient SNIC-Host Cooperative Computing": ISCA/2024/Session-6A/hal-hardware-assisted-load-balancing-for-energy-efficient-snic-host-cooperative-computing.md
+        - "NDPBridge: Enabling Cross-Bank Coordination in Near-DRAM-Bank Processing Architectures": ISCA/2024/Session-6A/ndpbridge-enabling-cross-bank-coordination-in-near-dram-bank-processing-architectures.md
+        - "UM-PIM: DRAM-based PIM with Uniform & Shared Memory Space": ISCA/2024/Session-6A/um-pim-dram-based-pim-with-uniform-shared-memory-space.md
+        - "MegIS: High-Performance, Energy-Efficient, and Low-Cost Metagenomic Analysis with In-Storage Processing": ISCA/2024/Session-6A/megis-high-performance-energy-efficient-and-low-cost-metagenomic-analysis-with-in-storage-processing.md
+        - "On Error Correction for Nonvolatile Processing-In-Memory": ISCA/2024/Session-6A/on-error-correction-for-nonvolatile-processing-in-memory.md
+      - "Session 6B: · SECURITY (5)":
+        - "Session 6B:": ISCA/2024/Session-6B/index.md
+        - "MetaLeak: Uncovering Side Channels in Secure Processor Architectures Exploiting Metadata": ISCA/2024/Session-6B/metaleak-uncovering-side-channels-in-secure-processor-architectures-exploiting-metadata.md
+        - "sNPU: Trusted Execution Environments on Integrated NPUs": ISCA/2024/Session-6B/snpu-trusted-execution-environments-on-integrated-npus.md
+        - "Counter-light Memory Encryption": ISCA/2024/Session-6B/counter-light-memory-encryption.md
+        - "Perspective: A Principled Framework for Pliable and Secure Speculation in Operating Systems": ISCA/2024/Session-6B/perspective-a-principled-framework-for-pliable-and-secure-speculation-in-operating-systems.md
+        - "HEAP: A Fully Homomorphic Encryption Accelerator with Parallelized Bootstrapping": ISCA/2024/Session-6B/heap-a-fully-homomorphic-encryption-accelerator-with-parallelized-bootstrapping.md
+      - "Session 6C: · PARALLEL ARCHITECTURES (5)":
+        - "Session 6C:": ISCA/2024/Session-6C/index.md
+        - "Scalable, Programmable and Dense: The HammerBlade Open-Source RISC-V Manycore": ISCA/2024/Session-6C/scalable-programmable-and-dense-the-hammerblade-open-source-risc-v-manycore.md
+        - "HADES: Hardware-Assisted Distributed Transactions in the Age of Fast Networks and SmartNICs": ISCA/2024/Session-6C/hades-hardware-assisted-distributed-transactions-in-the-age-of-fast-networks-and-smartnics.md
+        - "BlitzCoin: Fully Decentralized Hardware Power Management for Accelerator-Rich SoCs": ISCA/2024/Session-6C/blitzcoin-fully-decentralized-hardware-power-management-for-accelerator-rich-socs.md
+        - "MAD-Max Beyond Single-Node: Enabling Large Machine Learning Model Acceleration on Distributed Systems": ISCA/2024/Session-6C/mad-max-beyond-single-node-enabling-large-machine-learning-model-acceleration-on-distributed-systems.md
+        - "Barre Chord: Efficient Virtual Memory Translation for Multi-Chip-Module GPUs": ISCA/2024/Session-6C/barre-chord-efficient-virtual-memory-translation-for-multi-chip-module-gpus.md
+      - "Session 7: · INDUSTRY SESSION (4)":
+        - "Session 7:": ISCA/2024/Session-7/index.md
+        - "Intel Accelerators Ecosystem: An SoC-Oriented Perspective : Industry Product": ISCA/2024/Session-7/intel-accelerators-ecosystem-an-soc-oriented-perspective-industry-product.md
+        - "Circular Reconfigurable Parallel Processor for Edge Computing : Industrial Product ✶": ISCA/2024/Session-7/circular-reconfigurable-parallel-processor-for-edge-computing-industrial-product.md
+        - "Realizing the AMD Exascale Heterogeneous Processor Vision : Industry Product": ISCA/2024/Session-7/realizing-the-amd-exascale-heterogeneous-processor-vision-industry-product.md
+        - "TCP: A Tensor Contraction Processor for AI Workloads Industrial Product*": ISCA/2024/Session-7/tcp-a-tensor-contraction-processor-for-ai-workloads-industrial-product.md
+      - "Session 8A: · MACHINE LEARNING ACCELERATORS 1 (4)":
+        - "Session 8A:": ISCA/2024/Session-8A/index.md
+        - "Cambricon-D: Full-Network Differential Acceleration for Diffusion Models": ISCA/2024/Session-8A/cambricon-d-full-network-differential-acceleration-for-diffusion-models.md
+        - "Flagger: Cooperative Acceleration for Large-Scale Cross-Silo Federated Learning Aggregation": ISCA/2024/Session-8A/flagger-cooperative-acceleration-for-large-scale-cross-silo-federated-learning-aggregation.md
+        - "Trapezoid: A Versatile Accelerator for Dense and Sparse Matrix Multiplications": ISCA/2024/Session-8A/trapezoid-a-versatile-accelerator-for-dense-and-sparse-matrix-multiplications.md
+        - "NeuraChip: Accelerating GNN Computations with a Hash-based Decoupled Spatial Accelerator": ISCA/2024/Session-8A/neurachip-accelerating-gnn-computations-with-a-hash-based-decoupled-spatial-accelerator.md
+      - "Session 8B: · COMPILERS AND PROGRAMMING MODELS (4)":
+        - "Session 8B:": ISCA/2024/Session-8B/index.md
+        - "Compiler-Directed Whole-System Persistence": ISCA/2024/Session-8B/compiler-directed-whole-system-persistence.md
+        - "Memento: An Adaptive, Compiler-Assisted Register File Cache for GPUs": ISCA/2024/Session-8B/memento-an-adaptive-compiler-assisted-register-file-cache-for-gpus.md
+        - "Soter: Analytical Tensor-Architecture Modeling and Automatic Tensor Program Tuning for Spatial Accelerators": ISCA/2024/Session-8B/soter-analytical-tensor-architecture-modeling-and-automatic-tensor-program-tuning-for-spatial-accelerators.md
+        - "ALISA: Accelerating Large Language Model Inference via Sparsity-Aware KV Caching": ISCA/2024/Session-8B/alisa-accelerating-large-language-model-inference-via-sparsity-aware-kv-caching.md
+      - "Session 9A: · MACHINE LEARNING ACCELERATORS 2 (5)":
+        - "Session 9A:": ISCA/2024/Session-9A/index.md
+        - "Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference": ISCA/2024/Session-9A/pre-gated-moe-an-algorithm-system-co-design-for-fast-and-scalable-mixture-of-expert-inference.md
+        - "MECLA: Memory-Compute-Efficient LLM Accelerator with Scaling Sub-matrix Partition": ISCA/2024/Session-9A/mecla-memory-compute-efficient-llm-accelerator-with-scaling-sub-matrix-partition.md
+        - "Tender: Accelerating Large Language Models via Tensor Decomposition and Runtime Requantization": ISCA/2024/Session-9A/tender-accelerating-large-language-models-via-tensor-decomposition-and-runtime-requantization.md
+        - "Heterogeneous Acceleration Pipeline for Recommendation System Training": ISCA/2024/Session-9A/heterogeneous-acceleration-pipeline-for-recommendation-system-training.md
+        - "LLMCompass: Enabling Efficient Hardware Design for Large Language Model Inference": ISCA/2024/Session-9A/llmcompass-enabling-efficient-hardware-design-for-large-language-model-inference.md
+      - "Session 9B: · MEMORY SYSTEMS (5)":
+        - "Session 9B:": ISCA/2024/Session-9B/index.md
+        - "DRAMScope: Uncovering DRAM Microarchitecture and Characteristics by Issuing Memory Commands": ISCA/2024/Session-9B/dramscope-uncovering-dram-microarchitecture-and-characteristics-by-issuing-memory-commands.md
+        - "(MC)2: Lazy MemCopy at the Memory Controller": ISCA/2024/Session-9B/mc-2-lazy-memcopy-at-the-memory-controller.md
+        - "DyLeCT: Achieving Huge-page-like Translation Performance for Hardware-compressed Memory": ISCA/2024/Session-9B/dylect-achieving-huge-page-like-translation-performance-for-hardware-compressed-memory.md
+        - "Native DRAM Cache: Re-architecting DRAM as a Large-Scale Cache for Data Centers": ISCA/2024/Session-9B/native-dram-cache-re-architecting-dram-as-a-large-scale-cache-for-data-centers.md
+        - "PrIDE: Achieving Secure Rowhammer Mitigation with Low-Cost In-DRAM Trackers": ISCA/2024/Session-9B/pride-achieving-secure-rowhammer-mitigation-with-low-cost-in-dram-trackers.md
+      - "Session 10A: · PREFETCHING (5)":
+        - "Session 10A:": ISCA/2024/Session-10A/index.md
+        - "A New Formulation of Neural Data Prefetching": ISCA/2024/Session-10A/a-new-formulation-of-neural-data-prefetching.md
+        - "UDP: Utility-Driven Fetch Directed Instruction Prefetching": ISCA/2024/Session-10A/udp-utility-driven-fetch-directed-instruction-prefetching.md
+        - "Triangel: A High-Performance, Accurate, Timely On-Chip Temporal Prefetcher": ISCA/2024/Session-10A/triangel-a-high-performance-accurate-timely-on-chip-temporal-prefetcher.md
+        - "Alternate Path Fetch": ISCA/2024/Session-10A/alternate-path-fetch.md
+        - "Alternate Path μ-op Cache Prefetching": ISCA/2024/Session-10A/alternate-path-u-op-cache-prefetching.md
+      - "Session 10B: · ACCELERATORS FOR EMERGING WORKLOADS 2 (5)":
+        - "Session 10B:": ISCA/2024/Session-10B/index.md
+        - "DACAPO: Accelerating Continuous Learning in Autonomous Systems for Video Analytics": ISCA/2024/Session-10B/dacapo-accelerating-continuous-learning-in-autonomous-systems-for-video-analytics.md
+        - "BlissCam: Boosting Eye Tracking Efficiency with Learned In-Sensor Sparse Sampling": ISCA/2024/Session-10B/blisscam-boosting-eye-tracking-efficiency-with-learned-in-sensor-sparse-sampling.md
+        - "BitNN: A Bit-Serial Accelerator for K-Nearest Neighbor Search in Point Clouds": ISCA/2024/Session-10B/bitnn-a-bit-serial-accelerator-for-k-nearest-neighbor-search-in-point-clouds.md
+        - "Cicero: Addressing Algorithmic and Architectural Bottlenecks in Neural Rendering by Radiance Warping and Memory Optimizations": ISCA/2024/Session-10B/cicero-addressing-algorithmic-and-architectural-bottlenecks-in-neural-rendering-by-radiance-warping-and-memory-optimizations.md
+        - "GameStreamSR: Enabling Neural-Augmented Game Streaming on Commodity Mobile Platforms": ISCA/2024/Session-10B/gamestreamsr-enabling-neural-augmented-game-streaming-on-commodity-mobile-platforms.md
   - 🔬 MICRO:
     - MICRO 2026 (220):
       - MICRO 2026: MICRO/2026/index.md
@@ -1173,8 +1428,185 @@ nav:
         - "AxCore: A Quantization-Aware Approximate GEMM Unit for LLM Inference": MICRO/2025/systems_for_ai_quantization/axcore_a_quantization_aware_approximate_gemm_unit_for_llm_inference.md
         - "Amove: Accelerating LLMs through Mitigating Outliers and Salient Points via Fine-Grained Grouped Vectorized Data Type": MICRO/2025/systems_for_ai_quantization/amove_accelerating_llms_through_mitigating_outliers_and_salient_points_via_fine_grained_grouped_vectorized_data_type.md
         - "MX+: Pushing the Limits of Microscaling Formats for Efficient Large Language Model Serving": MICRO/2025/systems_for_ai_quantization/mx_pushing_the_limits_of_microscaling_formats_for_efficient_large_language_model_serving.md
-    - MICRO 2024 (113):
+    - "MICRO 2024 (113)":
       - MICRO 2024: MICRO/2024/index.md
+      - "Session \\1 · Virtual Memory/Virtualization (3)":
+        - "Session 1A: Virtual Memory/Virtualization": MICRO/2024/Session-1A/index.md
+        - "Hardware-Assisted Virtualization of Neural Processing Units for Cloud Platforms": MICRO/2024/Session-1A/hardware-assisted-virtualization-of-neural-processing-units-for-cloud-platforms.md
+        - "Elastic Translations: Fast Virtual Memory with Multiple Translation Sizes": MICRO/2024/Session-1A/elastic-translations-fast-virtual-memory-with-multiple-translation-sizes.md
+        - "Distributed Page Table: Harnessing Physical Memory as an Unbounded Hashed Page Table": MICRO/2024/Session-1A/distributed-page-table-harnessing-physical-memory-as-an-unbounded-hashed-page-table.md
+      - "Session \\1 · Accelerators for Computer Vision (3)":
+        - "Session 1B: Accelerators for Computer Vision": MICRO/2024/Session-1B/index.md
+        - "CamPU: A Multi-Camera Processing Unit for Deep Learning-based 3D Spatial Computing Systems": MICRO/2024/Session-1B/campu-a-multi-camera-processing-unit-for-deep-learning-based-3d-spatial-computing-systems.md
+        - "AdapTiV: Sign-Similarity Based Image-Adaptive Token Merging for Vision Transformer Acceleration": MICRO/2024/Session-1B/adaptiv-sign-similarity-based-image-adaptive-token-merging-for-vision-transformer-acceleration.md
+        - "Fusion-3D: Integrated Acceleration for Instant 3D Reconstruction and Real-Time Rendering": MICRO/2024/Session-1B/fusion-3d-integrated-acceleration-for-instant-3d-reconstruction-and-real-time-rendering.md
+      - "Session \\1 · Security Architecture (3)":
+        - "Session 1C: Security Architecture": MICRO/2024/Session-1C/index.md
+        - "Secure Prefetching for Secure Cache Systems": MICRO/2024/Session-1C/secure-prefetching-for-secure-cache-systems.md
+        - "HyperTEE: A Decoupled TEE Architecture with Secure Enclave Management": MICRO/2024/Session-1C/hypertee-a-decoupled-tee-architecture-with-secure-enclave-management.md
+        - "Defending Against EMI Attacks on Just-In-Time Checkpoint for Resilient Intermittent Systems": MICRO/2024/Session-1C/defending-against-emi-attacks-on-just-in-time-checkpoint-for-resilient-intermittent-systems.md
+      - "Session \\1 · Simulation (3)":
+        - "Session 2A: Simulation": MICRO/2024/Session-2A/index.md
+        - "A Mess of Memory System Benchmarking, Simulation and Application Profiling": MICRO/2024/Session-2A/a-mess-of-memory-system-benchmarking-simulation-and-application-profiling.md
+        - "vTrain: A Simulation Framework for Evaluating Cost-effective and Compute-optimal Large Language Model Training": MICRO/2024/Session-2A/vtrain-a-simulation-framework-for-evaluating-cost-effective-and-compute-optimal-large-language-model-training.md
+        - "HyFiSS: A Hybrid Fidelity Stall-Aware Simulator for GPGPUs": MICRO/2024/Session-2A/hyfiss-a-hybrid-fidelity-stall-aware-simulator-for-gpgpus.md
+      - "Session \\1 · Compiler Techniques/Optimizations (3)":
+        - "Session 2B: Compiler Techniques/Optimizations": MICRO/2024/Session-2B/index.md
+        - "Unleashing CPU Potential for Executing GPU Programs through Compiler/Runtime Optimizations": MICRO/2024/Session-2B/unleashing-cpu-potential-for-executing-gpu-programs-through-compiler-runtime-optimizations.md
+        - "A Framework for Fine-Grained Program Versioning": MICRO/2024/Session-2B/a-framework-for-fine-grained-program-versioning.md
+        - "LightWSP: Whole-System Persistence on the Cheap": MICRO/2024/Session-2B/lightwsp-whole-system-persistence-on-the-cheap.md
+      - "Session \\1 · Reliability and Fault Tolerance (3)":
+        - "Session 2C: Reliability and Fault Tolerance": MICRO/2024/Session-2C/index.md
+        - "DelayAVF: Calculating Architectural Vulnerability Factors for Delay Faults": MICRO/2024/Session-2C/delayavf-calculating-architectural-vulnerability-factors-for-delay-faults.md
+        - "Polymorphic Error Correction": MICRO/2024/Session-2C/polymorphic-error-correction.md
+        - "DRCTL: A Disorder-Resistant Computation Translation Layer Enhancing the Lifetime and Performance of Memristive CIM Architecture": MICRO/2024/Session-2C/drctl-a-disorder-resistant-computation-translation-layer-enhancing-the-lifetime-and-performance-of-memristive-cim-architecture.md
+      - "Session \\1 · GPU Microarchitecture I (4)":
+        - "Session 3A: GPU Microarchitecture I": MICRO/2024/Session-3A/index.md
+        - "A Case for Speculative Address Translation with Rapid Validation for GPUs": MICRO/2024/Session-3A/a-case-for-speculative-address-translation-with-rapid-validation-for-gpus.md
+        - "SUV: Static Analysis Guided Unified Virtual Memory": MICRO/2024/Session-3A/suv-static-analysis-guided-unified-virtual-memory.md
+        - "STAR: Sub-Entry Sharing-Aware TLB for Multi-Instance GPU": MICRO/2024/Session-3A/star-sub-entry-sharing-aware-tlb-for-multi-instance-gpu.md
+        - "CacheCraft: Enhancing GPU Performance under Memory Protection through Reconstructed Caching": MICRO/2024/Session-3A/cachecraft-enhancing-gpu-performance-under-memory-protection-through-reconstructed-caching.md
+      - "Session \\1 · Security: Accelerators and Cryptography (4)":
+        - "Session 3B: Security: Accelerators and Cryptography": MICRO/2024/Session-3B/index.md
+        - "Trinity: A General Purpose FHE Accelerator": MICRO/2024/Session-3B/trinity-a-general-purpose-fhe-accelerator.md
+        - "UFC: A Unified Accelerator for Fully Homomorphic Encryption": MICRO/2024/Session-3B/ufc-a-unified-accelerator-for-fully-homomorphic-encryption.md
+        - "Accelerating Zero-Knowledge Proofs Through Hardware-Algorithm Co-Design": MICRO/2024/Session-3B/accelerating-zero-knowledge-proofs-through-hardware-algorithm-co-design.md
+        - "A Compiler-Like Framework for Optimizing Cryptographic Big Integer Multiplication on GPUs": MICRO/2024/Session-3B/a-compiler-like-framework-for-optimizing-cryptographic-big-integer-multiplication-on-gpus.md
+      - "Session \\1 · Open-Source Hardware/Hardware Design Tools (4)":
+        - "Session 3C: Open-Source Hardware/Hardware Design Tools": MICRO/2024/Session-3C/index.md
+        - "Beehive: A Flexible Network Stack for Direct-Attached Accelerators": MICRO/2024/Session-3C/beehive-a-flexible-network-stack-for-direct-attached-accelerators.md
+        - "Stellar: An Automated Design Framework for Dense and Sparse Spatial Accelerators": MICRO/2024/Session-3C/stellar-an-automated-design-framework-for-dense-and-sparse-spatial-accelerators.md
+        - "LUCIE: A Universal Chiplet-Interposer Design Framework for Plug-and-Play Integration": MICRO/2024/Session-3C/lucie-a-universal-chiplet-interposer-design-framework-for-plug-and-play-integration.md
+        - "A Scalable, Efficient, and Robust Dynamic Memory Management Library for HLS-based FPGAs": MICRO/2024/Session-3C/a-scalable-efficient-and-robust-dynamic-memory-management-library-for-hls-based-fpgas.md
+      - "Session \\1 · CPU Microarchitecture I (5)":
+        - "Session 4A: CPU Microarchitecture I": MICRO/2024/Session-4A/index.md
+        - "Customizing Cache Indexing through Entropy Estimation": MICRO/2024/Session-4A/customizing-cache-indexing-through-entropy-estimation.md
+        - "The Last-Level Branch Predictor": MICRO/2024/Session-4A/the-last-level-branch-predictor.md
+        - "Timely, Efficient, and Accurate Branch Precomputation": MICRO/2024/Session-4A/timely-efficient-and-accurate-branch-precomputation.md
+        - "Localizing the Tag Comparisons in the Wakeup Logic to Reduce Energy Consumption of the Issue Queue": MICRO/2024/Session-4A/localizing-the-tag-comparisons-in-the-wakeup-logic-to-reduce-energy-consumption-of-the-issue-queue.md
+        - "RTL2MµPATH: Multi-µPATH Synthesis with Applications to Hardware Security Verification": MICRO/2024/Session-4A/rtl2m-path-multi-path-synthesis-with-applications-to-hardware-security-verification.md
+      - "Session \\1 · Accelerators for ML (5)":
+        - "Session 4B: Accelerators for ML": MICRO/2024/Session-4B/index.md
+        - "SRender: Boosting Neural Radiance Field Efficiency via Sensitivity-Aware Dynamic Precision Rendering": MICRO/2024/Session-4B/srender-boosting-neural-radiance-field-efficiency-via-sensitivity-aware-dynamic-precision-rendering.md
+        - "Cambricon-C: Efficient 4-bit Matrix Unit via Primitivization": MICRO/2024/Session-4B/cambricon-c-efficient-4-bit-matrix-unit-via-primitivization.md
+        - "BBS: Bi-directional Bit-level Sparsity for Deep Learning Acceleration": MICRO/2024/Session-4B/bbs-bi-directional-bit-level-sparsity-for-deep-learning-acceleration.md
+        - "SCAR: Scheduling Multi-Model AI Workloads on Heterogeneous Multi-Chiplet Module Accelerators": MICRO/2024/Session-4B/scar-scheduling-multi-model-ai-workloads-on-heterogeneous-multi-chiplet-module-accelerators.md
+        - "SCALE: A Structure-Centric Accelerator for Message Passing Graph Neural Networks": MICRO/2024/Session-4B/scale-a-structure-centric-accelerator-for-message-passing-graph-neural-networks.md
+      - "Session \\1 · Processing in/near Memory I (5)":
+        - "Session 4C: Processing in/near Memory I": MICRO/2024/Session-4C/index.md
+        - "Low-overhead General-purpose Near-Data Processing in CXL Memory Expanders": MICRO/2024/Session-4C/low-overhead-general-purpose-near-data-processing-in-cxl-memory-expanders.md
+        - "PIFS-Rec: Process-In-Fabric-Switch for Large-Scale Recommendation System Inferences": MICRO/2024/Session-4C/pifs-rec-process-in-fabric-switch-for-large-scale-recommendation-system-inferences.md
+        - "PIM-MMU: A Memory Management Unit for Accelerating Data Transfers in Commercial PIM Systems": MICRO/2024/Session-4C/pim-mmu-a-memory-management-unit-for-accelerating-data-transfers-in-commercial-pim-systems.md
+        - "Azul: An Accelerator for Sparse Iterative Solvers Leveraging Distributed On-Chip Memory": MICRO/2024/Session-4C/azul-an-accelerator-for-sparse-iterative-solvers-leveraging-distributed-on-chip-memory.md
+        - "FloatAP: Supporting High-Performance Floating-Point Arithmetic in Associative Processors": MICRO/2024/Session-4C/floatap-supporting-high-performance-floating-point-arithmetic-in-associative-processors.md
+      - "Session \\1 · GPU Synchronization/Concurrency (3)":
+        - "Session 5A: GPU Synchronization/Concurrency": MICRO/2024/Session-5A/index.md
+        - "Atomic Cache: Enabling Efficient Fine-Grained Synchronization with Relaxed Memory Consistency on GPGPUs through In-Cache Atomic Operations": MICRO/2024/Session-5A/atomic-cache-enabling-efficient-fine-grained-synchronization-with-relaxed-memory-consistency-on-gpgpus-through-in-cache-atomic-operations.md
+        - "Concurrency-Aware Register Stacks for Efficient GPU Function Calls": MICRO/2024/Session-5A/concurrency-aware-register-stacks-for-efficient-gpu-function-calls.md
+        - "CPElide: Efficient Multi-Chiplet GPU Implicit Synchronization": MICRO/2024/Session-5A/cpelide-efficient-multi-chiplet-gpu-implicit-synchronization.md
+      - "Session \\1 · Quantum (3)":
+        - "Session 5B: Quantum": MICRO/2024/Session-5B/index.md
+        - "Flag-Proxy Networks: Overcoming the Architectural, Scheduling and Decoding Obstacles of Quantum LDPC Codes": MICRO/2024/Session-5B/flag-proxy-networks-overcoming-the-architectural-scheduling-and-decoding-obstacles-of-quantum-ldpc-codes.md
+        - "Qoncord: A Multi-Device Job Scheduling Framework for Variational Quantum Algorithms": MICRO/2024/Session-5B/qoncord-a-multi-device-job-scheduling-framework-for-variational-quantum-algorithms.md
+        - "Surf-Deformer: Mitigating Dynamic Defects on Surface Code via Adaptive Deformation": MICRO/2024/Session-5B/surf-deformer-mitigating-dynamic-defects-on-surface-code-via-adaptive-deformation.md
+      - "Session \\1 · Debugging Correctness/Performance (3)":
+        - "Session 5C: Debugging Correctness/Performance": MICRO/2024/Session-5C/index.md
+        - "Hestia: An Efficient Cross-level Debugger for High-level Synthesis": MICRO/2024/Session-5C/hestia-an-efficient-cross-level-debugger-for-high-level-synthesis.md
+        - "Looking into the Black Box: Monitoring Computer Architecture Simulations in Real-Time with AkitaRTM": MICRO/2024/Session-5C/looking-into-the-black-box-monitoring-computer-architecture-simulations-in-real-time-with-akitartm.md
+        - "Over-Synchronization in GPU Programs": MICRO/2024/Session-5C/over-synchronization-in-gpu-programs.md
+      - "Session \\1 · Cache Coherence (3)":
+        - "Session 6A: Cache Coherence": MICRO/2024/Session-6A/index.md
+        - "Temporarily Unauthorized Stores: Write First, Ask for Permission Later": MICRO/2024/Session-6A/temporarily-unauthorized-stores-write-first-ask-for-permission-later.md
+        - "Leveraging Cache Coherence to Detect and Repair False Sharing On-the-fly": MICRO/2024/Session-6A/leveraging-cache-coherence-to-detect-and-repair-false-sharing-on-the-fly.md
+        - "Chaining Transactions for Effective Concurrency Management in Hardware Transactional Memory": MICRO/2024/Session-6A/chaining-transactions-for-effective-concurrency-management-in-hardware-transactional-memory.md
+      - "Session \\1 · Networks-on-Chip (3)":
+        - "Session 6B: Networks-on-Chip": MICRO/2024/Session-6B/index.md
+        - "TACOS: Topology-Aware Collective Algorithm Synthesizer for Distributed Machine Learning": MICRO/2024/Session-6B/tacos-topology-aware-collective-algorithm-synthesizer-for-distributed-machine-learning.md
+        - "Ring Road: A Scalable Polar-Coordinate-based 2D Network-on-Chip Architecture": MICRO/2024/Session-6B/ring-road-a-scalable-polar-coordinate-based-2d-network-on-chip-architecture.md
+        - "Uncovering Real GPU NoC Characteristics: Implications on Interconnect Architecture": MICRO/2024/Session-6B/uncovering-real-gpu-noc-characteristics-implications-on-interconnect-architecture.md
+      - "Session \\1 · Rowhammer (3)":
+        - "Session 6C: Rowhammer": MICRO/2024/Session-6C/index.md
+        - "MINT: Securely Mitigating Rowhammer with a Minimalist In-DRAM Tracker": MICRO/2024/Session-6C/mint-securely-mitigating-rowhammer-with-a-minimalist-in-dram-tracker.md
+        - "BreakHammer: Enhancing RowHammer Mitigations by Carefully Throttling Suspect Threads": MICRO/2024/Session-6C/breakhammer-enhancing-rowhammer-mitigations-by-carefully-throttling-suspect-threads.md
+        - "ImPress: Securing DRAM Against Data-Disturbance Errors via Implicit Row-Press Mitigation": MICRO/2024/Session-6C/impress-securing-dram-against-data-disturbance-errors-via-implicit-row-press-mitigation.md
+      - "Session \\1 · Memory (4)":
+        - "Session 7A: Memory": MICRO/2024/Session-7A/index.md
+        - "Self-Managing DRAM: A Low-Cost Framework for Enabling Autonomous and Efficient DRAM Maintenance Operations": MICRO/2024/Session-7A/self-managing-dram-a-low-cost-framework-for-enabling-autonomous-and-efficient-dram-maintenance-operations.md
+        - "Memory Allocation Under Hardware Compression": MICRO/2024/Session-7A/memory-allocation-under-hardware-compression.md
+        - "Genie Cache: Non-blocking Miss Handling and Replacement in Page-Table-based DRAM Cache": MICRO/2024/Session-7A/genie-cache-non-blocking-miss-handling-and-replacement-in-page-table-based-dram-cache.md
+        - "StarNUMA: Mitigating NUMA Challenges with Memory Pooling": MICRO/2024/Session-7A/starnuma-mitigating-numa-challenges-with-memory-pooling.md
+      - "Session \\1 · GPU Microarchitecture II (4)":
+        - "Session 7B: GPU Microarchitecture II": MICRO/2024/Session-7B/index.md
+        - "ThreadFuser: A SIMT Analysis Framework for MIMD Programs": MICRO/2024/Session-7B/threadfuser-a-simt-analysis-framework-for-mimd-programs.md
+        - "Extending GPU Ray-Tracing Units for Hierarchical Search Acceleration": MICRO/2024/Session-7B/extending-gpu-ray-tracing-units-for-hierarchical-search-acceleration.md
+        - "Generalizing Ray Tracing Accelerators for Tree Traversals on GPUs": MICRO/2024/Session-7B/generalizing-ray-tracing-accelerators-for-tree-traversals-on-gpus.md
+        - "LIBRA: Memory Bandwidth- and Locality-Aware Parallel Tile Rendering": MICRO/2024/Session-7B/libra-memory-bandwidth-and-locality-aware-parallel-tile-rendering.md
+      - "Session \\1 · Neuromorphic Processors & SNN (4)":
+        - "Session 7C: Neuromorphic Processors & SNN": MICRO/2024/Session-7C/index.md
+        - "Rearchitecting a Neuromorphic Processor for Spike-Driven Brain-Computer Interfacing": MICRO/2024/Session-7C/rearchitecting-a-neuromorphic-processor-for-spike-driven-brain-computer-interfacing.md
+        - "COMPASS: SRAM-Based Computing-in-Memory SNN Accelerator with Adaptive Spike Speculation": MICRO/2024/Session-7C/compass-sram-based-computing-in-memory-snn-accelerator-with-adaptive-spike-speculation.md
+        - "LoAS: Fully Temporal-Parallel Dataflow for Dual-Sparse Spiking Neural Networks": MICRO/2024/Session-7C/loas-fully-temporal-parallel-dataflow-for-dual-sparse-spiking-neural-networks.md
+        - "ActiveN: A Scalable and Flexibly-programmable Event-driven Neuromorphic Processor": MICRO/2024/Session-7C/activen-a-scalable-and-flexibly-programmable-event-driven-neuromorphic-processor.md
+      - "Session \\1 · Side-Channel Attacks/Defenses (3)":
+        - "Session 8A: Side-Channel Attacks/Defenses": MICRO/2024/Session-8A/index.md
+        - "Ghost Arbitration: Mitigating Interconnect Side-Channel Timing Attacks in GPU": MICRO/2024/Session-8A/ghost-arbitration-mitigating-interconnect-side-channel-timing-attacks-in-gpu.md
+        - "IvLeague: Side Channel-Resistant Secure Architectures Using Isolated Domains of Dynamic Integrity Trees": MICRO/2024/Session-8A/ivleague-side-channel-resistant-secure-architectures-using-isolated-domains-of-dynamic-integrity-trees.md
+        - "Veiled Pathways: Investigating Covert and Side Channels within GPU Uncore": MICRO/2024/Session-8A/veiled-pathways-investigating-covert-and-side-channels-within-gpu-uncore.md
+      - "Session \\1 · Dataflow & Recommendation Systems (3)":
+        - "Session 8B: Dataflow & Recommendation Systems": MICRO/2024/Session-8B/index.md
+        - "The TYR Dataflow Architecture: Improving Locality by Taming Parallelism": MICRO/2024/Session-8B/the-tyr-dataflow-architecture-improving-locality-by-taming-parallelism.md
+        - "Sparsepipe: Sparse Inter-operator Dataflow Architecture with Cross-Iteration Reuse": MICRO/2024/Session-8B/sparsepipe-sparse-inter-operator-dataflow-architecture-with-cross-iteration-reuse.md
+        - "Pushing the Performance Envelope of DNN-based Recommendation Systems Inference on GPUs": MICRO/2024/Session-8B/pushing-the-performance-envelope-of-dnn-based-recommendation-systems-inference-on-gpus.md
+      - "Session \\1 · Accelerators for Sparsity & GNN (3)":
+        - "Session 9A: Accelerators for Sparsity & GNN": MICRO/2024/Session-9A/index.md
+        - "Terminus: A Programmable Accelerator for Read and Update Operations on Sparse Data Structures": MICRO/2024/Session-9A/terminus-a-programmable-accelerator-for-read-and-update-operations-on-sparse-data-structures.md
+        - "SOFA: A Compute-Memory Optimized Sparsity Accelerator via Cross-Stage Coordinated Tiling": MICRO/2024/Session-9A/sofa-a-compute-memory-optimized-sparsity-accelerator-via-cross-stage-coordinated-tiling.md
+        - "RAHP: A Redundancy-aware Accelerator for High-performance Hypergraph Neural Network": MICRO/2024/Session-9A/rahp-a-redundancy-aware-accelerator-for-high-performance-hypergraph-neural-network.md
+      - "Session \\1 · Processing in/near Memory II (3)":
+        - "Session 9B: Processing in/near Memory II": MICRO/2024/Session-9B/index.md
+        - "Leviathan: A Unified System for General-Purpose Near-Data Computing": MICRO/2024/Session-9B/leviathan-a-unified-system-for-general-purpose-near-data-computing.md
+        - "TMiner: A Vertex-Based Task Scheduling Architecture for Graph Pattern Mining": MICRO/2024/Session-9B/tminer-a-vertex-based-task-scheduling-architecture-for-graph-pattern-mining.md
+        - "PointCIM: A Computing-in-Memory Architecture for Accelerating Deep Point Cloud Analytics": MICRO/2024/Session-9B/pointcim-a-computing-in-memory-architecture-for-accelerating-deep-point-cloud-analytics.md
+      - "Session \\1 · Reconfigurable Architectures (3)":
+        - "Session 9C: Reconfigurable Architectures": MICRO/2024/Session-9C/index.md
+        - "Blenda: Dynamically-Reconfigurable Stacked DRAM": MICRO/2024/Session-9C/blenda-dynamically-reconfigurable-stacked-dram.md
+        - "ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration": MICRO/2024/Session-9C/iced-an-integrated-cgra-framework-enabling-dvfs-aware-acceleration.md
+        - "SambaNova SN40L: Scaling the AI Memory Wall with Dataflow and Composition of Experts": MICRO/2024/Session-9C/sambanova-sn40l-scaling-the-ai-memory-wall-with-dataflow-and-composition-of-experts.md
+      - "Session \\1 · CPU Microarchitecture II (4)":
+        - "Session 10A: CPU Microarchitecture II": MICRO/2024/Session-10A/index.md
+        - "Scalar Vector Runahead": MICRO/2024/Session-10A/scalar-vector-runahead.md
+        - "Weeding out Front-End Stalls with Uneven Block Size Instruction Cache": MICRO/2024/Session-10A/weeding-out-front-end-stalls-with-uneven-block-size-instruction-cache.md
+        - "Mosaic: Harnessing the Micro-Architectural Resources of Servers in Serverless Environments": MICRO/2024/Session-10A/mosaic-harnessing-the-micro-architectural-resources-of-servers-in-serverless-environments.md
+        - "SOPHGO BM1684X: A Commercial High Performance Terminal AI Processor with Large Model Support": MICRO/2024/Session-10A/sophgo-bm1684x-a-commercial-high-performance-terminal-ai-processor-with-large-model-support.md
+      - "Session \\1 · Large Language Models (4)":
+        - "Session 10B: Large Language Models": MICRO/2024/Session-10B/index.md
+        - "Duplex: A Device for Large Language Models with Mixture of Experts, Grouped Query Attention, and Continuous Batching": MICRO/2024/Session-10B/duplex-a-device-for-large-language-models-with-mixture-of-experts-grouped-query-attention-and-continuous-batching.md
+        - "VGA: Hardware Accelerator for Scalable Long Sequence Model Inference": MICRO/2024/Session-10B/vga-hardware-accelerator-for-scalable-long-sequence-model-inference.md
+        - "FuseMax: Leveraging Extended Einsums to Optimize Attention Accelerator Design": MICRO/2024/Session-10B/fusemax-leveraging-extended-einsums-to-optimize-attention-accelerator-design.md
+        - "Cambricon-LLM: A Chiplet-Based Hybrid Architecture for On-Device Inference of 70B LLM": MICRO/2024/Session-10B/cambricon-llm-a-chiplet-based-hybrid-architecture-for-on-device-inference-of-70b-llm.md
+      - "Session \\1 · Storage Systems and CXL (4)":
+        - "Session 10C: Storage Systems and CXL": MICRO/2024/Session-10C/index.md
+        - "BABOL: A Software-Defined NAND Flash Controller": MICRO/2024/Session-10C/babol-a-software-defined-nand-flash-controller.md
+        - "Ares-Flash: Efficient Parallel Integer Arithmetic Operations Using NAND Flash Memory": MICRO/2024/Session-10C/ares-flash-efficient-parallel-integer-arithmetic-operations-using-nand-flash-memory.md
+        - "Demystifying a CXL Type-2 Device: A Heterogeneous Cooperative Computing Perspective": MICRO/2024/Session-10C/demystifying-a-cxl-type-2-device-a-heterogeneous-cooperative-computing-perspective.md
+        - "NeoMem: Hardware/Software Co-Design for CXL-Native Memory Tiering": MICRO/2024/Session-10C/neomem-hardware-software-co-design-for-cxl-native-memory-tiering.md
+      - "Session \\1 · Emerging Technologies/Applications (3)":
+        - "Session 11A: Emerging Technologies/Applications": MICRO/2024/Session-11A/index.md
+        - "SuperCore: An Ultra-Fast Superconducting Processor for Cryogenic Applications": MICRO/2024/Session-11A/supercore-an-ultra-fast-superconducting-processor-for-cryogenic-applications.md
+        - "SOPHIE: A Scalable Recurrent Ising Machine Using Optically Addressed Phase Change Memory": MICRO/2024/Session-11A/sophie-a-scalable-recurrent-ising-machine-using-optically-addressed-phase-change-memory.md
+        - "GauSPU: 3D Gaussian Splatting Processor for Real-Time SLAM Systems": MICRO/2024/Session-11A/gauspu-3d-gaussian-splatting-processor-for-real-time-slam-systems.md
+      - "Session \\1 · FPGA Architectures and Accelerators (4)":
+        - "Session 11B: FPGA Architectures and Accelerators": MICRO/2024/Session-11B/index.md
+        - "Multi-Issue Butterfly Architecture for Sparse Convex Quadratic Programming": MICRO/2024/Session-11B/multi-issue-butterfly-architecture-for-sparse-convex-quadratic-programming.md
+        - "HgPCN: A Heterogeneous Architecture for E2E Embedded Point Cloud Inference": MICRO/2024/Session-11B/hgpcn-a-heterogeneous-architecture-for-e2e-embedded-point-cloud-inference.md
+        - "Acamar: A Dynamically Reconfigurable Scientific Computing Accelerator for Robust Convergence and Minimal Resource Underutilization": MICRO/2024/Session-11B/acamar-a-dynamically-reconfigurable-scientific-computing-accelerator-for-robust-convergence-and-minimal-resource-underutilization.md
+        - "Bridging the Gap Between LLMs and LNS with Dynamic Data Format and Architecture Codesign": MICRO/2024/Session-11B/bridging-the-gap-between-llms-and-lns-with-dynamic-data-format-and-architecture-codesign.md
+      - "Session \\1 · Processing in/near Memory III (4)":
+        - "Session 11C: Processing in/near Memory III": MICRO/2024/Session-11C/index.md
+        - "PyPIM: Integrating Digital Processing-in-Memory from Microarchitectural Design to Python Tensors": MICRO/2024/Session-11C/pypim-integrating-digital-processing-in-memory-from-microarchitectural-design-to-python-tensors.md
+        - "Stream-Based Data Placement for Near-Data Processing with Extended Memory": MICRO/2024/Session-11C/stream-based-data-placement-for-near-data-processing-with-extended-memory.md
+        - "Cambricon-M: A Fibonacci-Coded Charge-Domain SRAM-Based CIM Accelerator for DNN Inference": MICRO/2024/Session-11C/cambricon-m-a-fibonacci-coded-charge-domain-sram-based-cim-accelerator-for-dnn-inference.md
+        - "MeMCISA: Memristor-enabled Memory-Centric Instruction-Set Architecture for Database Workloads": MICRO/2024/Session-11C/memcisa-memristor-enabled-memory-centric-instruction-set-architecture-for-database-workloads.md
   - 🔄 ASPLOS:
     - ASPLOS 2026 (168):
       - ASPLOS 2026: ASPLOS/2026/index.md
