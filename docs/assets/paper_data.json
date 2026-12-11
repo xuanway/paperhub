@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29",
-  "content_hash": "259faf31043c6244",
-  "total_papers": 3267,
+  "updated": "2026-12-10",
+  "content_hash": "b8ab86834e4a2c8e",
+  "total_papers": 3380,
   "papers": [
     {
       "title": "A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs",
@@ -22647,6 +22647,797 @@
       "url": "HPDC/2024/Session-8/scaledfs-accelerating-decentralized-and-private-file-sharing-via-scaling-directed-acyclic-graph-processing/",
       "conf": "HPDC 2024",
       "summary": "HPDC 2024 · Session 8 — Communication & Storage"
+    },
+    {
+      "title": "A Case for Speculative Address Translation with Rapid Validation for GPUs",
+      "title_zh": "Avatar：面向 GPU 的推测式地址转换与快速校验",
+      "url": "MICRO/2024/Session-3A/a-case-for-speculative-address-translation-with-rapid-validation-for-gpus/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3A · Avatar：面向 GPU 的推测式地址转换与快速校验"
+    },
+    {
+      "title": "A Compiler-Like Framework for Optimizing Cryptographic Big Integer Multiplication on GPUs",
+      "title_zh": "IMCompiler：面向 GPU 大整数乘法的类编译器优化框架",
+      "url": "MICRO/2024/Session-3B/a-compiler-like-framework-for-optimizing-cryptographic-big-integer-multiplication-on-gpus/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3B · IMCompiler：面向 GPU 大整数乘法的类编译器优化框架"
+    },
+    {
+      "title": "A Framework for Fine-Grained Program Versioning",
+      "title_zh": "细粒度程序分版本框架",
+      "url": "MICRO/2024/Session-2B/a-framework-for-fine-grained-program-versioning/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2B · 细粒度程序分版本框架"
+    },
+    {
+      "title": "A Mess of Memory System Benchmarking, Simulation and Application Profiling",
+      "title_zh": "Mess：内存系统基准测试、仿真与应用性能剖析的统一框架",
+      "url": "MICRO/2024/Session-2A/a-mess-of-memory-system-benchmarking-simulation-and-application-profiling/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2A · Mess：内存系统基准测试、仿真与应用性能剖析的统一框架"
+    },
+    {
+      "title": "A Scalable, Efficient, and Robust Dynamic Memory Management Library for HLS-based FPGAs",
+      "title_zh": "GraDMM：面向 HLS FPGA 的可扩展高效鲁棒动态内存管理库",
+      "url": "MICRO/2024/Session-3C/a-scalable-efficient-and-robust-dynamic-memory-management-library-for-hls-based-fpgas/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3C · GraDMM：面向 HLS FPGA 的可扩展高效鲁棒动态内存管理库"
+    },
+    {
+      "title": "Acamar: A Dynamically Reconfigurable Scientific Computing Accelerator for Robust Convergence and Minimal Resource Underutilization",
+      "title_zh": "Acamar：面向鲁棒收敛与最小资源闲置的动态可重构科学计算加速器",
+      "url": "MICRO/2024/Session-11B/acamar-a-dynamically-reconfigurable-scientific-computing-accelerator-for-robust-convergence-and-minimal-resource-underutilization/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11B · Acamar：面向鲁棒收敛与最小资源闲置的动态可重构科学计算加速器"
+    },
+    {
+      "title": "Accelerating Zero-Knowledge Proofs Through Hardware-Algorithm Co-Design",
+      "title_zh": "NoCap：通过硬件—算法协同设计加速零知识证明",
+      "url": "MICRO/2024/Session-3B/accelerating-zero-knowledge-proofs-through-hardware-algorithm-co-design/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3B · NoCap：通过硬件—算法协同设计加速零知识证明"
+    },
+    {
+      "title": "ActiveN: A Scalable and Flexibly-programmable Event-driven Neuromorphic Processor",
+      "title_zh": "ActiveN：可扩展且灵活可编程的事件驱动神经形态处理器",
+      "url": "MICRO/2024/Session-7C/activen-a-scalable-and-flexibly-programmable-event-driven-neuromorphic-processor/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7C · ActiveN：可扩展且灵活可编程的事件驱动神经形态处理器"
+    },
+    {
+      "title": "AdapTiV: Sign-Similarity Based Image-Adaptive Token Merging for Vision Transformer Acceleration",
+      "title_zh": "AdapTiV：基于符号相似度的图像自适应令牌合并视觉 Transformer 加速器",
+      "url": "MICRO/2024/Session-1B/adaptiv-sign-similarity-based-image-adaptive-token-merging-for-vision-transformer-acceleration/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1B · AdapTiV：基于符号相似度的图像自适应令牌合并视觉 Transformer 加速器"
+    },
+    {
+      "title": "Ares-Flash: Efficient Parallel Integer Arithmetic Operations Using NAND Flash Memory",
+      "title_zh": "Ares-Flash：利用 NAND 闪存实现高效并行整数算术运算",
+      "url": "MICRO/2024/Session-10C/ares-flash-efficient-parallel-integer-arithmetic-operations-using-nand-flash-memory/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10C · Ares-Flash：利用 NAND 闪存实现高效并行整数算术运算"
+    },
+    {
+      "title": "Atomic Cache: Enabling Efficient Fine-Grained Synchronization with Relaxed Memory Consistency on GPGPUs through In-Cache Atomic Operations",
+      "title_zh": "Atomic Cache：通过缓存内原子操作在 GPGPU 上实现松弛内存一致性下的高效细粒度同步",
+      "url": "MICRO/2024/Session-5A/atomic-cache-enabling-efficient-fine-grained-synchronization-with-relaxed-memory-consistency-on-gpgpus-through-in-cache-atomic-operations/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5A · Atomic Cache：通过缓存内原子操作在 GPGPU 上实现松弛内存一致性下的高效细粒度同步"
+    },
+    {
+      "title": "Azul: An Accelerator for Sparse Iterative Solvers Leveraging Distributed On-Chip Memory",
+      "title_zh": "Azul：利用分布式片上内存的稀疏迭代求解器加速器",
+      "url": "MICRO/2024/Session-4C/azul-an-accelerator-for-sparse-iterative-solvers-leveraging-distributed-on-chip-memory/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4C · Azul：利用分布式片上内存的稀疏迭代求解器加速器"
+    },
+    {
+      "title": "BABOL: A Software-Defined NAND Flash Controller",
+      "title_zh": "BABOL：软件定义的 NAND 闪存控制器",
+      "url": "MICRO/2024/Session-10C/babol-a-software-defined-nand-flash-controller/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10C · BABOL：软件定义的 NAND 闪存控制器"
+    },
+    {
+      "title": "BBS: Bi-directional Bit-level Sparsity for Deep Learning Acceleration",
+      "title_zh": "BBS：面向深度学习加速的双向比特级稀疏",
+      "url": "MICRO/2024/Session-4B/bbs-bi-directional-bit-level-sparsity-for-deep-learning-acceleration/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4B · BBS：面向深度学习加速的双向比特级稀疏"
+    },
+    {
+      "title": "Beehive: A Flexible Network Stack for Direct-Attached Accelerators",
+      "title_zh": "Beehive：面向直连加速器的灵活网络栈",
+      "url": "MICRO/2024/Session-3C/beehive-a-flexible-network-stack-for-direct-attached-accelerators/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3C · Beehive：面向直连加速器的灵活网络栈"
+    },
+    {
+      "title": "Blenda: Dynamically-Reconfigurable Stacked DRAM",
+      "title_zh": "Blenda：动态可重构的堆叠 DRAM",
+      "url": "MICRO/2024/Session-9C/blenda-dynamically-reconfigurable-stacked-dram/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9C · Blenda：动态可重构的堆叠 DRAM"
+    },
+    {
+      "title": "BreakHammer: Enhancing RowHammer Mitigations by Carefully Throttling Suspect Threads",
+      "title_zh": "BreakHammer：通过谨慎限流可疑线程增强 RowHammer 缓解",
+      "url": "MICRO/2024/Session-6C/breakhammer-enhancing-rowhammer-mitigations-by-carefully-throttling-suspect-threads/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6C · BreakHammer：通过谨慎限流可疑线程增强 RowHammer 缓解"
+    },
+    {
+      "title": "Bridging the Gap Between LLMs and LNS with Dynamic Data Format and Architecture Codesign",
+      "title_zh": "以动态数据格式与架构协同设计弥合 LLM 与 LNS 之间的鸿沟",
+      "url": "MICRO/2024/Session-11B/bridging-the-gap-between-llms-and-lns-with-dynamic-data-format-and-architecture-codesign/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11B · 以动态数据格式与架构协同设计弥合 LLM 与 LNS 之间的鸿沟"
+    },
+    {
+      "title": "COMPASS: SRAM-Based Computing-in-Memory SNN Accelerator with Adaptive Spike Speculation",
+      "title_zh": "COMPASS：具备自适应脉冲推测的 SRAM 存内计算 SNN 加速器",
+      "url": "MICRO/2024/Session-7C/compass-sram-based-computing-in-memory-snn-accelerator-with-adaptive-spike-speculation/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7C · COMPASS：具备自适应脉冲推测的 SRAM 存内计算 SNN 加速器"
+    },
+    {
+      "title": "CPElide: Efficient Multi-Chiplet GPU Implicit Synchronization",
+      "title_zh": "CPElide：多芯粒 GPU 的高效隐式同步",
+      "url": "MICRO/2024/Session-5A/cpelide-efficient-multi-chiplet-gpu-implicit-synchronization/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5A · CPElide：多芯粒 GPU 的高效隐式同步"
+    },
+    {
+      "title": "CacheCraft: Enhancing GPU Performance under Memory Protection through Reconstructed Caching",
+      "title_zh": "CacheCraft：通过重构缓存提升内存保护下的 GPU 性能",
+      "url": "MICRO/2024/Session-3A/cachecraft-enhancing-gpu-performance-under-memory-protection-through-reconstructed-caching/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3A · CacheCraft：通过重构缓存提升内存保护下的 GPU 性能"
+    },
+    {
+      "title": "CamPU: A Multi-Camera Processing Unit for Deep Learning-based 3D Spatial Computing Systems",
+      "title_zh": "CamPU：面向深度学习三维空间计算系统的多相机处理单元",
+      "url": "MICRO/2024/Session-1B/campu-a-multi-camera-processing-unit-for-deep-learning-based-3d-spatial-computing-systems/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1B · CamPU：面向深度学习三维空间计算系统的多相机处理单元"
+    },
+    {
+      "title": "Cambricon-C: Efficient 4-bit Matrix Unit via Primitivization",
+      "title_zh": "Cambricon-C：通过原语化实现高效 4 比特矩阵单元",
+      "url": "MICRO/2024/Session-4B/cambricon-c-efficient-4-bit-matrix-unit-via-primitivization/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4B · Cambricon-C：通过原语化实现高效 4 比特矩阵单元"
+    },
+    {
+      "title": "Cambricon-LLM: A Chiplet-Based Hybrid Architecture for On-Device Inference of 70B LLM",
+      "title_zh": "Cambricon-LLM：面向 70B 大模型端侧推理的芯粒混合架构",
+      "url": "MICRO/2024/Session-10B/cambricon-llm-a-chiplet-based-hybrid-architecture-for-on-device-inference-of-70b-llm/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10B · Cambricon-LLM：面向 70B 大模型端侧推理的芯粒混合架构"
+    },
+    {
+      "title": "Cambricon-M: A Fibonacci-Coded Charge-Domain SRAM-Based CIM Accelerator for DNN Inference",
+      "title_zh": "Cambricon-M：面向 DNN 推理的斐波那契编码电荷域 SRAM 存内计算加速器",
+      "url": "MICRO/2024/Session-11C/cambricon-m-a-fibonacci-coded-charge-domain-sram-based-cim-accelerator-for-dnn-inference/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11C · Cambricon-M：面向 DNN 推理的斐波那契编码电荷域 SRAM 存内计算加速器"
+    },
+    {
+      "title": "Chaining Transactions for Effective Concurrency Management in Hardware Transactional Memory",
+      "title_zh": "CHATS：为硬件事务内存串联事务以高效管理并发",
+      "url": "MICRO/2024/Session-6A/chaining-transactions-for-effective-concurrency-management-in-hardware-transactional-memory/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6A · CHATS：为硬件事务内存串联事务以高效管理并发"
+    },
+    {
+      "title": "Concurrency-Aware Register Stacks for Efficient GPU Function Calls",
+      "title_zh": "并发感知寄存器栈：提升 GPU 函数调用效率",
+      "url": "MICRO/2024/Session-5A/concurrency-aware-register-stacks-for-efficient-gpu-function-calls/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5A · 并发感知寄存器栈：提升 GPU 函数调用效率"
+    },
+    {
+      "title": "Customizing Cache Indexing through Entropy Estimation",
+      "title_zh": "通过熵估计定制缓存索引",
+      "url": "MICRO/2024/Session-4A/customizing-cache-indexing-through-entropy-estimation/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4A · 通过熵估计定制缓存索引"
+    },
+    {
+      "title": "DRCTL: A Disorder-Resistant Computation Translation Layer Enhancing the Lifetime and Performance of Memristive CIM Architecture",
+      "title_zh": "DRCTL：兼顾寿命与性能的忆阻存内计算抗无序翻译层",
+      "url": "MICRO/2024/Session-2C/drctl-a-disorder-resistant-computation-translation-layer-enhancing-the-lifetime-and-performance-of-memristive-cim-architecture/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2C · DRCTL：兼顾寿命与性能的忆阻存内计算抗无序翻译层"
+    },
+    {
+      "title": "Defending Against EMI Attacks on Just-In-Time Checkpoint for Resilient Intermittent Systems",
+      "title_zh": "面向低功耗间歇系统的即时检查点 EMI 攻击防御",
+      "url": "MICRO/2024/Session-1C/defending-against-emi-attacks-on-just-in-time-checkpoint-for-resilient-intermittent-systems/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1C · 面向低功耗间歇系统的即时检查点 EMI 攻击防御"
+    },
+    {
+      "title": "DelayAVF: Calculating Architectural Vulnerability Factors for Delay Faults",
+      "title_zh": "DelayAVF：面向延迟故障的架构脆弱性因子计算方法",
+      "url": "MICRO/2024/Session-2C/delayavf-calculating-architectural-vulnerability-factors-for-delay-faults/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2C · DelayAVF：面向延迟故障的架构脆弱性因子计算方法"
+    },
+    {
+      "title": "Demystifying a CXL Type-2 Device: A Heterogeneous Cooperative Computing Perspective",
+      "title_zh": "揭示 CXL Type-2 器件：异构协同计算视角",
+      "url": "MICRO/2024/Session-10C/demystifying-a-cxl-type-2-device-a-heterogeneous-cooperative-computing-perspective/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10C · 揭示 CXL Type-2 器件：异构协同计算视角"
+    },
+    {
+      "title": "Distributed Page Table: Harnessing Physical Memory as an Unbounded Hashed Page Table",
+      "title_zh": "Distributed Page Table：将物理内存用作无界哈希页表",
+      "url": "MICRO/2024/Session-1A/distributed-page-table-harnessing-physical-memory-as-an-unbounded-hashed-page-table/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1A · Distributed Page Table：将物理内存用作无界哈希页表"
+    },
+    {
+      "title": "Duplex: A Device for Large Language Models with Mixture of Experts, Grouped Query Attention, and Continuous Batching",
+      "title_zh": "Duplex：面向混合专家、分组查询注意力与连续批处理大语言模型的器件",
+      "url": "MICRO/2024/Session-10B/duplex-a-device-for-large-language-models-with-mixture-of-experts-grouped-query-attention-and-continuous-batching/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10B · Duplex：面向混合专家、分组查询注意力与连续批处理大语言模型的器件"
+    },
+    {
+      "title": "Elastic Translations: Fast Virtual Memory with Multiple Translation Sizes",
+      "title_zh": "Elastic Translations：支持多种转换尺寸的快速虚拟内存",
+      "url": "MICRO/2024/Session-1A/elastic-translations-fast-virtual-memory-with-multiple-translation-sizes/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1A · Elastic Translations：支持多种转换尺寸的快速虚拟内存"
+    },
+    {
+      "title": "Extending GPU Ray-Tracing Units for Hierarchical Search Acceleration",
+      "title_zh": "将 GPU 光线追踪单元扩展至层次化搜索加速",
+      "url": "MICRO/2024/Session-7B/extending-gpu-ray-tracing-units-for-hierarchical-search-acceleration/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7B · 将 GPU 光线追踪单元扩展至层次化搜索加速"
+    },
+    {
+      "title": "Flag-Proxy Networks: Overcoming the Architectural, Scheduling and Decoding Obstacles of Quantum LDPC Codes",
+      "title_zh": "Flag-Proxy Networks：突破量子 LDPC 码在架构、调度与解码上的障碍",
+      "url": "MICRO/2024/Session-5B/flag-proxy-networks-overcoming-the-architectural-scheduling-and-decoding-obstacles-of-quantum-ldpc-codes/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5B · Flag-Proxy Networks：突破量子 LDPC 码在架构、调度与解码上的障碍"
+    },
+    {
+      "title": "FloatAP: Supporting High-Performance Floating-Point Arithmetic in Associative Processors",
+      "title_zh": "FloatAP：在关联处理器中支持高性能浮点运算",
+      "url": "MICRO/2024/Session-4C/floatap-supporting-high-performance-floating-point-arithmetic-in-associative-processors/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4C · FloatAP：在关联处理器中支持高性能浮点运算"
+    },
+    {
+      "title": "FuseMax: Leveraging Extended Einsums to Optimize Attention Accelerator Design",
+      "title_zh": "FuseMax：利用扩展 Einsum 优化注意力加速器设计",
+      "url": "MICRO/2024/Session-10B/fusemax-leveraging-extended-einsums-to-optimize-attention-accelerator-design/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10B · FuseMax：利用扩展 Einsum 优化注意力加速器设计"
+    },
+    {
+      "title": "Fusion-3D: Integrated Acceleration for Instant 3D Reconstruction and Real-Time Rendering",
+      "title_zh": "Fusion-3D：面向即时三维重建与实时渲染的集成加速",
+      "url": "MICRO/2024/Session-1B/fusion-3d-integrated-acceleration-for-instant-3d-reconstruction-and-real-time-rendering/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1B · Fusion-3D：面向即时三维重建与实时渲染的集成加速"
+    },
+    {
+      "title": "GauSPU: 3D Gaussian Splatting Processor for Real-Time SLAM Systems",
+      "title_zh": "GauSPU：面向实时 SLAM 系统的三维高斯泼溅处理器",
+      "url": "MICRO/2024/Session-11A/gauspu-3d-gaussian-splatting-processor-for-real-time-slam-systems/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11A · GauSPU：面向实时 SLAM 系统的三维高斯泼溅处理器"
+    },
+    {
+      "title": "Generalizing Ray Tracing Accelerators for Tree Traversals on GPUs",
+      "title_zh": "将光线追踪加速器推广至 GPU 上的树遍历",
+      "url": "MICRO/2024/Session-7B/generalizing-ray-tracing-accelerators-for-tree-traversals-on-gpus/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7B · 将光线追踪加速器推广至 GPU 上的树遍历"
+    },
+    {
+      "title": "Genie Cache: Non-blocking Miss Handling and Replacement in Page-Table-based DRAM Cache",
+      "title_zh": "Genie Cache：页表式 DRAM 缓存中的非阻塞缺失处理与替换",
+      "url": "MICRO/2024/Session-7A/genie-cache-non-blocking-miss-handling-and-replacement-in-page-table-based-dram-cache/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7A · Genie Cache：页表式 DRAM 缓存中的非阻塞缺失处理与替换"
+    },
+    {
+      "title": "Ghost Arbitration: Mitigating Interconnect Side-Channel Timing Attacks in GPU",
+      "title_zh": "Ghost Arbitration：缓解 GPU 互连侧信道时序攻击",
+      "url": "MICRO/2024/Session-8A/ghost-arbitration-mitigating-interconnect-side-channel-timing-attacks-in-gpu/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 8A · Ghost Arbitration：缓解 GPU 互连侧信道时序攻击"
+    },
+    {
+      "title": "Hardware-Assisted Virtualization of Neural Processing Units for Cloud Platforms",
+      "title_zh": "Neu10：面向云平台的神经处理单元硬件辅助虚拟化",
+      "url": "MICRO/2024/Session-1A/hardware-assisted-virtualization-of-neural-processing-units-for-cloud-platforms/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1A · Neu10：面向云平台的神经处理单元硬件辅助虚拟化"
+    },
+    {
+      "title": "Hestia: An Efficient Cross-level Debugger for High-level Synthesis",
+      "title_zh": "Hestia：面向高层次综合的高效跨层调试器",
+      "url": "MICRO/2024/Session-5C/hestia-an-efficient-cross-level-debugger-for-high-level-synthesis/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5C · Hestia：面向高层次综合的高效跨层调试器"
+    },
+    {
+      "title": "HgPCN: A Heterogeneous Architecture for E2E Embedded Point Cloud Inference",
+      "title_zh": "HgPCN：面向端到端嵌入式点云推理的异构架构",
+      "url": "MICRO/2024/Session-11B/hgpcn-a-heterogeneous-architecture-for-e2e-embedded-point-cloud-inference/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11B · HgPCN：面向端到端嵌入式点云推理的异构架构"
+    },
+    {
+      "title": "HyFiSS: A Hybrid Fidelity Stall-Aware Simulator for GPGPUs",
+      "title_zh": "HyFiSS：面向 GPGPU 的混合保真度停顿感知模拟器",
+      "url": "MICRO/2024/Session-2A/hyfiss-a-hybrid-fidelity-stall-aware-simulator-for-gpgpus/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2A · HyFiSS：面向 GPGPU 的混合保真度停顿感知模拟器"
+    },
+    {
+      "title": "HyperTEE: A Decoupled TEE Architecture with Secure Enclave Management",
+      "title_zh": "HyperTEE：具备安全飞地管理的解耦 TEE 架构",
+      "url": "MICRO/2024/Session-1C/hypertee-a-decoupled-tee-architecture-with-secure-enclave-management/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1C · HyperTEE：具备安全飞地管理的解耦 TEE 架构"
+    },
+    {
+      "title": "ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration",
+      "title_zh": "ICED：支持 DVFS 感知加速的集成 CGRA 框架",
+      "url": "MICRO/2024/Session-9C/iced-an-integrated-cgra-framework-enabling-dvfs-aware-acceleration/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9C · ICED：支持 DVFS 感知加速的集成 CGRA 框架"
+    },
+    {
+      "title": "ImPress: Securing DRAM Against Data-Disturbance Errors via Implicit Row-Press Mitigation",
+      "title_zh": "ImPress：通过隐式行按压缓解保护 DRAM 免受数据扰动错误",
+      "url": "MICRO/2024/Session-6C/impress-securing-dram-against-data-disturbance-errors-via-implicit-row-press-mitigation/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6C · ImPress：通过隐式行按压缓解保护 DRAM 免受数据扰动错误"
+    },
+    {
+      "title": "IvLeague: Side Channel-Resistant Secure Architectures Using Isolated Domains of Dynamic Integrity Trees",
+      "title_zh": "IvLeague：基于动态完整性树隔离域的抗侧信道安全架构",
+      "url": "MICRO/2024/Session-8A/ivleague-side-channel-resistant-secure-architectures-using-isolated-domains-of-dynamic-integrity-trees/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 8A · IvLeague：基于动态完整性树隔离域的抗侧信道安全架构"
+    },
+    {
+      "title": "LIBRA: Memory Bandwidth- and Locality-Aware Parallel Tile Rendering",
+      "title_zh": "LIBRA：带宽与局部性感知的并行瓦片渲染",
+      "url": "MICRO/2024/Session-7B/libra-memory-bandwidth-and-locality-aware-parallel-tile-rendering/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7B · LIBRA：带宽与局部性感知的并行瓦片渲染"
+    },
+    {
+      "title": "LUCIE: A Universal Chiplet-Interposer Design Framework for Plug-and-Play Integration",
+      "title_zh": "LUCIE：面向即插即用集成的通用芯粒中介层设计框架",
+      "url": "MICRO/2024/Session-3C/lucie-a-universal-chiplet-interposer-design-framework-for-plug-and-play-integration/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3C · LUCIE：面向即插即用集成的通用芯粒中介层设计框架"
+    },
+    {
+      "title": "Leveraging Cache Coherence to Detect and Repair False Sharing On-the-fly",
+      "title_zh": "利用缓存一致性在线检测与修复伪共享",
+      "url": "MICRO/2024/Session-6A/leveraging-cache-coherence-to-detect-and-repair-false-sharing-on-the-fly/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6A · 利用缓存一致性在线检测与修复伪共享"
+    },
+    {
+      "title": "Leviathan: A Unified System for General-Purpose Near-Data Computing",
+      "title_zh": "Leviathan：面向通用近数据计算的统一系统",
+      "url": "MICRO/2024/Session-9B/leviathan-a-unified-system-for-general-purpose-near-data-computing/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9B · Leviathan：面向通用近数据计算的统一系统"
+    },
+    {
+      "title": "LightWSP: Whole-System Persistence on the Cheap",
+      "title_zh": "LightWSP：低开销的全系统持久化",
+      "url": "MICRO/2024/Session-2B/lightwsp-whole-system-persistence-on-the-cheap/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2B · LightWSP：低开销的全系统持久化"
+    },
+    {
+      "title": "LoAS: Fully Temporal-Parallel Dataflow for Dual-Sparse Spiking Neural Networks",
+      "title_zh": "LoAS：面向双重稀疏 SNN 的全时间并行数据流",
+      "url": "MICRO/2024/Session-7C/loas-fully-temporal-parallel-dataflow-for-dual-sparse-spiking-neural-networks/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7C · LoAS：面向双重稀疏 SNN 的全时间并行数据流"
+    },
+    {
+      "title": "Localizing the Tag Comparisons in the Wakeup Logic to Reduce Energy Consumption of the Issue Queue",
+      "title_zh": "通过局部化唤醒逻辑中的标签比较降低发射队列能耗",
+      "url": "MICRO/2024/Session-4A/localizing-the-tag-comparisons-in-the-wakeup-logic-to-reduce-energy-consumption-of-the-issue-queue/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4A · 通过局部化唤醒逻辑中的标签比较降低发射队列能耗"
+    },
+    {
+      "title": "Looking into the Black Box: Monitoring Computer Architecture Simulations in Real-Time with AkitaRTM",
+      "title_zh": "借 AkitaRTM 实时观测计算机体系结构仿真的黑箱",
+      "url": "MICRO/2024/Session-5C/looking-into-the-black-box-monitoring-computer-architecture-simulations-in-real-time-with-akitartm/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5C · 借 AkitaRTM 实时观测计算机体系结构仿真的黑箱"
+    },
+    {
+      "title": "Low-overhead General-purpose Near-Data Processing in CXL Memory Expanders",
+      "title_zh": "CXL 内存扩展器中低开销通用近数据处理",
+      "url": "MICRO/2024/Session-4C/low-overhead-general-purpose-near-data-processing-in-cxl-memory-expanders/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4C · CXL 内存扩展器中低开销通用近数据处理"
+    },
+    {
+      "title": "MINT: Securely Mitigating Rowhammer with a Minimalist In-DRAM Tracker",
+      "title_zh": "MINT：用极简 DRAM 内跟踪器安全缓解 Rowhammer",
+      "url": "MICRO/2024/Session-6C/mint-securely-mitigating-rowhammer-with-a-minimalist-in-dram-tracker/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6C · MINT：用极简 DRAM 内跟踪器安全缓解 Rowhammer"
+    },
+    {
+      "title": "MeMCISA: Memristor-enabled Memory-Centric Instruction-Set Architecture for Database Workloads",
+      "title_zh": "MeMCISA：面向数据库工作负载的忆阻器使能内存中心指令集架构",
+      "url": "MICRO/2024/Session-11C/memcisa-memristor-enabled-memory-centric-instruction-set-architecture-for-database-workloads/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11C · MeMCISA：面向数据库工作负载的忆阻器使能内存中心指令集架构"
+    },
+    {
+      "title": "Memory Allocation Under Hardware Compression",
+      "title_zh": "硬件压缩下的内存分配",
+      "url": "MICRO/2024/Session-7A/memory-allocation-under-hardware-compression/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7A · 硬件压缩下的内存分配"
+    },
+    {
+      "title": "Mosaic: Harnessing the Micro-Architectural Resources of Servers in Serverless Environments",
+      "title_zh": "Mosaic：在无服务器环境中利用服务器的微架构资源",
+      "url": "MICRO/2024/Session-10A/mosaic-harnessing-the-micro-architectural-resources-of-servers-in-serverless-environments/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10A · Mosaic：在无服务器环境中利用服务器的微架构资源"
+    },
+    {
+      "title": "Multi-Issue Butterfly Architecture for Sparse Convex Quadratic Programming",
+      "title_zh": "面向稀疏凸二次规划的多发射蝶形架构",
+      "url": "MICRO/2024/Session-11B/multi-issue-butterfly-architecture-for-sparse-convex-quadratic-programming/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11B · 面向稀疏凸二次规划的多发射蝶形架构"
+    },
+    {
+      "title": "NeoMem: Hardware/Software Co-Design for CXL-Native Memory Tiering",
+      "title_zh": "NeoMem：面向 CXL 原生内存分层的软硬件协同设计",
+      "url": "MICRO/2024/Session-10C/neomem-hardware-software-co-design-for-cxl-native-memory-tiering/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10C · NeoMem：面向 CXL 原生内存分层的软硬件协同设计"
+    },
+    {
+      "title": "Over-Synchronization in GPU Programs",
+      "title_zh": "GPU 程序中的过度同步问题",
+      "url": "MICRO/2024/Session-5C/over-synchronization-in-gpu-programs/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5C · GPU 程序中的过度同步问题"
+    },
+    {
+      "title": "PIFS-Rec: Process-In-Fabric-Switch for Large-Scale Recommendation System Inferences",
+      "title_zh": "PIFS-Rec：面向大规模推荐系统推理的交换结构内处理",
+      "url": "MICRO/2024/Session-4C/pifs-rec-process-in-fabric-switch-for-large-scale-recommendation-system-inferences/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4C · PIFS-Rec：面向大规模推荐系统推理的交换结构内处理"
+    },
+    {
+      "title": "PIM-MMU: A Memory Management Unit for Accelerating Data Transfers in Commercial PIM Systems",
+      "title_zh": "PIM-MMU：加速商用 PIM 系统数据传输的内存管理单元",
+      "url": "MICRO/2024/Session-4C/pim-mmu-a-memory-management-unit-for-accelerating-data-transfers-in-commercial-pim-systems/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4C · PIM-MMU：加速商用 PIM 系统数据传输的内存管理单元"
+    },
+    {
+      "title": "PointCIM: A Computing-in-Memory Architecture for Accelerating Deep Point Cloud Analytics",
+      "title_zh": "PointCIM：加速深度点云分析的存内计算架构",
+      "url": "MICRO/2024/Session-9B/pointcim-a-computing-in-memory-architecture-for-accelerating-deep-point-cloud-analytics/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9B · PointCIM：加速深度点云分析的存内计算架构"
+    },
+    {
+      "title": "Polymorphic Error Correction",
+      "title_zh": "多态纠错：基于冗余多态性的内存纠错方案",
+      "url": "MICRO/2024/Session-2C/polymorphic-error-correction/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2C · 多态纠错：基于冗余多态性的内存纠错方案"
+    },
+    {
+      "title": "Pushing the Performance Envelope of DNN-based Recommendation Systems Inference on GPUs",
+      "title_zh": "突破 GPU 上 DNN 推荐系统推理的性能边界",
+      "url": "MICRO/2024/Session-8B/pushing-the-performance-envelope-of-dnn-based-recommendation-systems-inference-on-gpus/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 8B · 突破 GPU 上 DNN 推荐系统推理的性能边界"
+    },
+    {
+      "title": "PyPIM: Integrating Digital Processing-in-Memory from Microarchitectural Design to Python Tensors",
+      "title_zh": "PyPIM：从微架构设计到 Python 张量的数字存内处理一体化",
+      "url": "MICRO/2024/Session-11C/pypim-integrating-digital-processing-in-memory-from-microarchitectural-design-to-python-tensors/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11C · PyPIM：从微架构设计到 Python 张量的数字存内处理一体化"
+    },
+    {
+      "title": "Qoncord: A Multi-Device Job Scheduling Framework for Variational Quantum Algorithms",
+      "title_zh": "Qoncord：面向变分量子算法的多设备作业调度框架",
+      "url": "MICRO/2024/Session-5B/qoncord-a-multi-device-job-scheduling-framework-for-variational-quantum-algorithms/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5B · Qoncord：面向变分量子算法的多设备作业调度框架"
+    },
+    {
+      "title": "RAHP: A Redundancy-aware Accelerator for High-performance Hypergraph Neural Network",
+      "title_zh": "RAHP：面向高性能超图神经网络的红冗余感知加速器",
+      "url": "MICRO/2024/Session-9A/rahp-a-redundancy-aware-accelerator-for-high-performance-hypergraph-neural-network/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9A · RAHP：面向高性能超图神经网络的红冗余感知加速器"
+    },
+    {
+      "title": "RTL2MµPATH: Multi-µPATH Synthesis with Applications to Hardware Security Verification",
+      "title_zh": "RTL2MµPATH：面向硬件安全验证的多 µPATH 综合",
+      "url": "MICRO/2024/Session-4A/rtl2m-path-multi-path-synthesis-with-applications-to-hardware-security-verification/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4A · RTL2MµPATH：面向硬件安全验证的多 µPATH 综合"
+    },
+    {
+      "title": "Rearchitecting a Neuromorphic Processor for Spike-Driven Brain-Computer Interfacing",
+      "title_zh": "面向脉冲驱动脑机接口的神经形态处理器重构",
+      "url": "MICRO/2024/Session-7C/rearchitecting-a-neuromorphic-processor-for-spike-driven-brain-computer-interfacing/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7C · 面向脉冲驱动脑机接口的神经形态处理器重构"
+    },
+    {
+      "title": "Ring Road: A Scalable Polar-Coordinate-based 2D Network-on-Chip Architecture",
+      "title_zh": "Ring Road：基于极坐标的可扩展二维片上网络架构",
+      "url": "MICRO/2024/Session-6B/ring-road-a-scalable-polar-coordinate-based-2d-network-on-chip-architecture/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6B · Ring Road：基于极坐标的可扩展二维片上网络架构"
+    },
+    {
+      "title": "SCALE: A Structure-Centric Accelerator for Message Passing Graph Neural Networks",
+      "title_zh": "SCALE：面向消息传递图神经网络的结构中心加速器",
+      "url": "MICRO/2024/Session-4B/scale-a-structure-centric-accelerator-for-message-passing-graph-neural-networks/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4B · SCALE：面向消息传递图神经网络的结构中心加速器"
+    },
+    {
+      "title": "SCAR: Scheduling Multi-Model AI Workloads on Heterogeneous Multi-Chiplet Module Accelerators",
+      "title_zh": "SCAR：异构多芯粒模块加速器上的多模型 AI 工作负载调度",
+      "url": "MICRO/2024/Session-4B/scar-scheduling-multi-model-ai-workloads-on-heterogeneous-multi-chiplet-module-accelerators/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4B · SCAR：异构多芯粒模块加速器上的多模型 AI 工作负载调度"
+    },
+    {
+      "title": "SOFA: A Compute-Memory Optimized Sparsity Accelerator via Cross-Stage Coordinated Tiling",
+      "title_zh": "SOFA：通过跨阶段协同分块的计算—内存优化稀疏加速器",
+      "url": "MICRO/2024/Session-9A/sofa-a-compute-memory-optimized-sparsity-accelerator-via-cross-stage-coordinated-tiling/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9A · SOFA：通过跨阶段协同分块的计算—内存优化稀疏加速器"
+    },
+    {
+      "title": "SOPHGO BM1684X: A Commercial High Performance Terminal AI Processor with Large Model Support",
+      "title_zh": "SOPHGO BM1684X：支持大模型的商用高性能终端 AI 处理器",
+      "url": "MICRO/2024/Session-10A/sophgo-bm1684x-a-commercial-high-performance-terminal-ai-processor-with-large-model-support/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10A · SOPHGO BM1684X：支持大模型的商用高性能终端 AI 处理器"
+    },
+    {
+      "title": "SOPHIE: A Scalable Recurrent Ising Machine Using Optically Addressed Phase Change Memory",
+      "title_zh": "SOPHIE：基于光寻址相变存储器的可扩展循环伊辛机",
+      "url": "MICRO/2024/Session-11A/sophie-a-scalable-recurrent-ising-machine-using-optically-addressed-phase-change-memory/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11A · SOPHIE：基于光寻址相变存储器的可扩展循环伊辛机"
+    },
+    {
+      "title": "SRender: Boosting Neural Radiance Field Efficiency via Sensitivity-Aware Dynamic Precision Rendering",
+      "title_zh": "SRender：通过敏感度感知动态精度渲染提升 NeRF 效率",
+      "url": "MICRO/2024/Session-4B/srender-boosting-neural-radiance-field-efficiency-via-sensitivity-aware-dynamic-precision-rendering/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4B · SRender：通过敏感度感知动态精度渲染提升 NeRF 效率"
+    },
+    {
+      "title": "STAR: Sub-Entry Sharing-Aware TLB for Multi-Instance GPU",
+      "title_zh": "STAR：面向多实例 GPU 的子条目共享感知 TLB",
+      "url": "MICRO/2024/Session-3A/star-sub-entry-sharing-aware-tlb-for-multi-instance-gpu/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3A · STAR：面向多实例 GPU 的子条目共享感知 TLB"
+    },
+    {
+      "title": "SUV: Static Analysis Guided Unified Virtual Memory",
+      "title_zh": "SUV：静态分析引导的统一虚拟内存",
+      "url": "MICRO/2024/Session-3A/suv-static-analysis-guided-unified-virtual-memory/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3A · SUV：静态分析引导的统一虚拟内存"
+    },
+    {
+      "title": "SambaNova SN40L: Scaling the AI Memory Wall with Dataflow and Composition of Experts",
+      "title_zh": "SambaNova SN40L：以数据流与专家组合突破 AI 内存墙",
+      "url": "MICRO/2024/Session-9C/sambanova-sn40l-scaling-the-ai-memory-wall-with-dataflow-and-composition-of-experts/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9C · SambaNova SN40L：以数据流与专家组合突破 AI 内存墙"
+    },
+    {
+      "title": "Scalar Vector Runahead",
+      "title_zh": "Scalar Vector Runahead：面向有序核的标量向量前瞻执行",
+      "url": "MICRO/2024/Session-10A/scalar-vector-runahead/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10A · Scalar Vector Runahead：面向有序核的标量向量前瞻执行"
+    },
+    {
+      "title": "Secure Prefetching for Secure Cache Systems",
+      "title_zh": "面向安全缓存系统的安全预取",
+      "url": "MICRO/2024/Session-1C/secure-prefetching-for-secure-cache-systems/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 1C · 面向安全缓存系统的安全预取"
+    },
+    {
+      "title": "Self-Managing DRAM: A Low-Cost Framework for Enabling Autonomous and Efficient DRAM Maintenance Operations",
+      "title_zh": "Self-Managing DRAM：实现自主高效 DRAM 维护操作的低成本框架",
+      "url": "MICRO/2024/Session-7A/self-managing-dram-a-low-cost-framework-for-enabling-autonomous-and-efficient-dram-maintenance-operations/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7A · Self-Managing DRAM：实现自主高效 DRAM 维护操作的低成本框架"
+    },
+    {
+      "title": "Sparsepipe: Sparse Inter-operator Dataflow Architecture with Cross-Iteration Reuse",
+      "title_zh": "Sparsepipe：具备跨迭代复用的稀疏算子间数据流架构",
+      "url": "MICRO/2024/Session-8B/sparsepipe-sparse-inter-operator-dataflow-architecture-with-cross-iteration-reuse/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 8B · Sparsepipe：具备跨迭代复用的稀疏算子间数据流架构"
+    },
+    {
+      "title": "StarNUMA: Mitigating NUMA Challenges with Memory Pooling",
+      "title_zh": "StarNUMA：以内存池化缓解 NUMA 挑战",
+      "url": "MICRO/2024/Session-7A/starnuma-mitigating-numa-challenges-with-memory-pooling/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7A · StarNUMA：以内存池化缓解 NUMA 挑战"
+    },
+    {
+      "title": "Stellar: An Automated Design Framework for Dense and Sparse Spatial Accelerators",
+      "title_zh": "Stellar：面向稠密与稀疏空间加速器的自动化设计框架",
+      "url": "MICRO/2024/Session-3C/stellar-an-automated-design-framework-for-dense-and-sparse-spatial-accelerators/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3C · Stellar：面向稠密与稀疏空间加速器的自动化设计框架"
+    },
+    {
+      "title": "Stream-Based Data Placement for Near-Data Processing with Extended Memory",
+      "title_zh": "面向扩展内存近数据处理的数据流式放置",
+      "url": "MICRO/2024/Session-11C/stream-based-data-placement-for-near-data-processing-with-extended-memory/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11C · 面向扩展内存近数据处理的数据流式放置"
+    },
+    {
+      "title": "SuperCore: An Ultra-Fast Superconducting Processor for Cryogenic Applications",
+      "title_zh": "SuperCore：面向低温应用的超高速超导处理器",
+      "url": "MICRO/2024/Session-11A/supercore-an-ultra-fast-superconducting-processor-for-cryogenic-applications/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 11A · SuperCore：面向低温应用的超高速超导处理器"
+    },
+    {
+      "title": "Surf-Deformer: Mitigating Dynamic Defects on Surface Code via Adaptive Deformation",
+      "title_zh": "Surf-Deformer：通过自适应形变缓解表面码的动态缺陷",
+      "url": "MICRO/2024/Session-5B/surf-deformer-mitigating-dynamic-defects-on-surface-code-via-adaptive-deformation/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 5B · Surf-Deformer：通过自适应形变缓解表面码的动态缺陷"
+    },
+    {
+      "title": "TACOS: Topology-Aware Collective Algorithm Synthesizer for Distributed Machine Learning",
+      "title_zh": "TACOS：面向分布式机器学习的拓扑感知集合通信算法综合器",
+      "url": "MICRO/2024/Session-6B/tacos-topology-aware-collective-algorithm-synthesizer-for-distributed-machine-learning/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6B · TACOS：面向分布式机器学习的拓扑感知集合通信算法综合器"
+    },
+    {
+      "title": "TMiner: A Vertex-Based Task Scheduling Architecture for Graph Pattern Mining",
+      "title_zh": "TMiner：面向图模式挖掘的顶点任务调度架构",
+      "url": "MICRO/2024/Session-9B/tminer-a-vertex-based-task-scheduling-architecture-for-graph-pattern-mining/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9B · TMiner：面向图模式挖掘的顶点任务调度架构"
+    },
+    {
+      "title": "Temporarily Unauthorized Stores: Write First, Ask for Permission Later",
+      "title_zh": "TUS：先写入、后取权限的临时未授权存储",
+      "url": "MICRO/2024/Session-6A/temporarily-unauthorized-stores-write-first-ask-for-permission-later/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6A · TUS：先写入、后取权限的临时未授权存储"
+    },
+    {
+      "title": "Terminus: A Programmable Accelerator for Read and Update Operations on Sparse Data Structures",
+      "title_zh": "Terminus：面向稀疏数据结构读取与更新操作的可编程加速器",
+      "url": "MICRO/2024/Session-9A/terminus-a-programmable-accelerator-for-read-and-update-operations-on-sparse-data-structures/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 9A · Terminus：面向稀疏数据结构读取与更新操作的可编程加速器"
+    },
+    {
+      "title": "The Last-Level Branch Predictor",
+      "title_zh": "末级分支预测器",
+      "url": "MICRO/2024/Session-4A/the-last-level-branch-predictor/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4A · 末级分支预测器"
+    },
+    {
+      "title": "The TYR Dataflow Architecture: Improving Locality by Taming Parallelism",
+      "title_zh": "Tyr 数据流架构：以约束并行度改善局部性",
+      "url": "MICRO/2024/Session-8B/the-tyr-dataflow-architecture-improving-locality-by-taming-parallelism/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 8B · Tyr 数据流架构：以约束并行度改善局部性"
+    },
+    {
+      "title": "ThreadFuser: A SIMT Analysis Framework for MIMD Programs",
+      "title_zh": "ThreadFuser：面向 MIMD 程序的 SIMT 分析框架",
+      "url": "MICRO/2024/Session-7B/threadfuser-a-simt-analysis-framework-for-mimd-programs/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 7B · ThreadFuser：面向 MIMD 程序的 SIMT 分析框架"
+    },
+    {
+      "title": "Timely, Efficient, and Accurate Branch Precomputation",
+      "title_zh": "及时、高效且准确的分支预计算",
+      "url": "MICRO/2024/Session-4A/timely-efficient-and-accurate-branch-precomputation/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 4A · 及时、高效且准确的分支预计算"
+    },
+    {
+      "title": "Trinity: A General Purpose FHE Accelerator",
+      "title_zh": "Trinity：通用全同态加密加速器",
+      "url": "MICRO/2024/Session-3B/trinity-a-general-purpose-fhe-accelerator/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3B · Trinity：通用全同态加密加速器"
+    },
+    {
+      "title": "UFC: A Unified Accelerator for Fully Homomorphic Encryption",
+      "title_zh": "UFC：面向全同态加密的统一加速器",
+      "url": "MICRO/2024/Session-3B/ufc-a-unified-accelerator-for-fully-homomorphic-encryption/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 3B · UFC：面向全同态加密的统一加速器"
+    },
+    {
+      "title": "Uncovering Real GPU NoC Characteristics: Implications on Interconnect Architecture",
+      "title_zh": "揭示真实 GPU 片上网络特性及其对互连架构的启示",
+      "url": "MICRO/2024/Session-6B/uncovering-real-gpu-noc-characteristics-implications-on-interconnect-architecture/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 6B · 揭示真实 GPU 片上网络特性及其对互连架构的启示"
+    },
+    {
+      "title": "Unleashing CPU Potential for Executing GPU Programs through Compiler/Runtime Optimizations",
+      "title_zh": "通过编译器与运行时优化释放 CPU 执行 GPU 程序的潜力",
+      "url": "MICRO/2024/Session-2B/unleashing-cpu-potential-for-executing-gpu-programs-through-compiler-runtime-optimizations/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2B · 通过编译器与运行时优化释放 CPU 执行 GPU 程序的潜力"
+    },
+    {
+      "title": "VGA: Hardware Accelerator for Scalable Long Sequence Model Inference",
+      "title_zh": "VGA：面向可扩展长序列模型推理的硬件加速器",
+      "url": "MICRO/2024/Session-10B/vga-hardware-accelerator-for-scalable-long-sequence-model-inference/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10B · VGA：面向可扩展长序列模型推理的硬件加速器"
+    },
+    {
+      "title": "Veiled Pathways: Investigating Covert and Side Channels within GPU Uncore",
+      "title_zh": "Veiled Pathways：探究 GPU Uncore 中的隐蔽信道与侧信道",
+      "url": "MICRO/2024/Session-8A/veiled-pathways-investigating-covert-and-side-channels-within-gpu-uncore/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 8A · Veiled Pathways：探究 GPU Uncore 中的隐蔽信道与侧信道"
+    },
+    {
+      "title": "Weeding out Front-End Stalls with Uneven Block Size Instruction Cache",
+      "title_zh": "以非均匀块大小指令缓存消除前端停顿",
+      "url": "MICRO/2024/Session-10A/weeding-out-front-end-stalls-with-uneven-block-size-instruction-cache/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 10A · 以非均匀块大小指令缓存消除前端停顿"
+    },
+    {
+      "title": "vTrain: A Simulation Framework for Evaluating Cost-effective and Compute-optimal Large Language Model Training",
+      "title_zh": "vTrain：评估高性价比与计算最优大语言模型训练的仿真框架",
+      "url": "MICRO/2024/Session-2A/vtrain-a-simulation-framework-for-evaluating-cost-effective-and-compute-optimal-large-language-model-training/",
+      "conf": "MICRO 2024",
+      "summary": "MICRO 2024 · Session 2A · vTrain：评估高性价比与计算最优大语言模型训练的仿真框架"
     },
     {
       "title": "A Holistic Approach to Automatic Mixed-Precision Code Generation and Tuning for Affine Programs",

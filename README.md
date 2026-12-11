@@ -23,11 +23,15 @@ PaperHub 是一个学术文献检索与知识归档平台，聚焦中国计算�
 
 ## 🛠️ 本地测试 | Testing
 
+在仓库的虚拟环境中安装依赖项:
+```bash
+python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
+```
 
 构建静态网站并启动本地服务：
 
 ```bash
-mkdocs build
+mkdocs build  # .venv/bin/mkdocs build
 cd site
 python3 -m http.server 8124
 ```

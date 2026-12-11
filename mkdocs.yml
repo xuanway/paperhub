@@ -1173,6 +1173,8 @@ nav:
         - "AxCore: A Quantization-Aware Approximate GEMM Unit for LLM Inference": MICRO/2025/systems_for_ai_quantization/axcore_a_quantization_aware_approximate_gemm_unit_for_llm_inference.md
         - "Amove: Accelerating LLMs through Mitigating Outliers and Salient Points via Fine-Grained Grouped Vectorized Data Type": MICRO/2025/systems_for_ai_quantization/amove_accelerating_llms_through_mitigating_outliers_and_salient_points_via_fine_grained_grouped_vectorized_data_type.md
         - "MX+: Pushing the Limits of Microscaling Formats for Efficient Large Language Model Serving": MICRO/2025/systems_for_ai_quantization/mx_pushing_the_limits_of_microscaling_formats_for_efficient_large_language_model_serving.md
+    - MICRO 2024 (113):
+      - MICRO 2024: MICRO/2024/index.md
   - 🔄 ASPLOS:
     - ASPLOS 2026 (168):
       - ASPLOS 2026: ASPLOS/2026/index.md
