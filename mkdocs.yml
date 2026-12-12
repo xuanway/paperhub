@@ -4634,6 +4634,103 @@ nav:
         - "Session 10.2: Cloud and Networking": EuroSys/2025/Session-10.2/index.md
         - "Eva: Cost-Efficient Cloud-Based Cluster Scheduling": EuroSys/2025/Session-10.2/eva_cost_efficient_cloud_based_cluster_scheduling.md
         - "Byte vSwitch: A High-Performance Virtual Switch for Cloud Networking": EuroSys/2025/Session-10.2/byte_vswitch_a_high_performance_virtual_switch_for_cloud_networking.md
+    - EuroSys 2024 (71):
+      - EuroSys 2024: EuroSys/2024/index.md
+      - "Session A: Graphs (4)":
+        - "Session A: Graphs": EuroSys/2024/Session-A/index.md
+        - "WiseGraph: Optimizing GNN with Joint Workload Partition of Graph and Operations": EuroSys/2024/Session-A/wisegraph-optimizing-gnn-with-joint-workload-partition-of-graph-and-operations.md
+        - "Core Graph: Exploiting Edge Centrality to Speedup the Evaluation of Iterative Graph Queries": EuroSys/2024/Session-A/core-graph-exploiting-edge-centrality-to-speedup-the-evaluation-of-iterative-graph-queries.md
+        - "LSGraph: A Locality-centric High-performance Streaming Graph Engine": EuroSys/2024/Session-A/lsgraph-a-locality-centric-high-performance-streaming-graph-engine.md
+        - "Contigra: Graph Mining with Containment Constraints": EuroSys/2024/Session-A/contigra-graph-mining-with-containment-constraints.md
+      - "Session B: Networks (6)":
+        - "Session B: Networks": EuroSys/2024/Session-B/index.md
+        - "Halflife: An Adaptive Flowlet-based Load Balancer with Fading Timeout in DCNs": EuroSys/2024/Session-B/halflife-an-adaptive-flowlet-based-load-balancer-with-fading-timeout-in-dcns.md
+        - "Hoda: a High-performance Open vSwitch Dataplane with Multiple Specialized Data Paths": EuroSys/2024/Session-B/hoda-a-high-performance-open-vswitch-dataplane-with-multiple-specialized-data-paths.md
+        - "Astraea: Towards Fair and Efficient Learning-based Congestion Control": EuroSys/2024/Session-B/astraea-towards-fair-and-efficient-learning-based-congestion-control.md
+        - "Unison: A Parallel-Efficient and User-Transparent Network Simulation Kernel": EuroSys/2024/Session-B/unison-a-parallel-efficient-and-user-transparent-network-simulation-kernel.md
+        - "Serialization/Deserialization-free State Transfer in Serverless Workflows": EuroSys/2024/Session-B/serialization-deserialization-free-state-transfer-in-serverless-workflows.md
+        - "Occam: A Programming System for Reliable Network Management": EuroSys/2024/Session-B/occam-a-programming-system-for-reliable-network-management.md
+      - "Session C: Distributed ML (5)":
+        - "Session C: Distributed ML": EuroSys/2024/Session-C/index.md
+        - "Aceso: Efficient Parallel DNN Training through Iterative Bottleneck Alleviation": EuroSys/2024/Session-C/aceso-efficient-parallel-dnn-training-through-iterative-bottleneck-alleviation.md
+        - "Totoro: A Scalable Federated Learning Engine for the Edge": EuroSys/2024/Session-C/totoro-a-scalable-federated-learning-engine-for-the-edge.md
+        - "FLOAT: Federated Learning Optimizations with Automated Tuning": EuroSys/2024/Session-C/float-federated-learning-optimizations-with-automated-tuning.md
+        - "DeTA: Minimizing Data Leaks in Federated Learning via Decentralized and Trustworthy Aggregation": EuroSys/2024/Session-C/deta-minimizing-data-leaks-in-federated-learning-via-decentralized-and-trustworthy-aggregation.md
+        - "ScheMoE: An Extensible Mixture-of-Experts Distributed Training System with Tasks Scheduling": EuroSys/2024/Session-C/schemoe-an-extensible-mixture-of-experts-distributed-training-system-with-tasks-scheduling.md
+      - "Session D: BFT, Serverless, Cloud and Edge (7)":
+        - "Session D: BFT, Serverless, Cloud and Edge": EuroSys/2024/Session-D/index.md
+        - "Dashing and Star: Byzantine Fault Tolerance with Weak Certificates": EuroSys/2024/Session-D/dashing-and-star-byzantine-fault-tolerance-with-weak-certificates.md
+        - "Bandle: Asynchronous State Machine Replication Made Efficient": EuroSys/2024/Session-D/bandle-asynchronous-state-machine-replication-made-efficient.md
+        - "Characterization and Reclamation of Frozen Garbage in Managed FaaS Workloads": EuroSys/2024/Session-D/characterization-and-reclamation-of-frozen-garbage-in-managed-faas-workloads.md
+        - "Pronghorn: Effective Checkpoint Orchestration for Serverless Hot-Starts": EuroSys/2024/Session-D/pronghorn-effective-checkpoint-orchestration-for-serverless-hot-starts.md
+        - "Improving Resource and Energy Efficiency for Cloud 3D through Excessive Rendering Reduction": EuroSys/2024/Session-D/improving-resource-and-energy-efficiency-for-cloud-3d-through-excessive-rendering-reduction.md
+        - "Draconis: Network-Accelerated Scheduling for Microsecond-Scale Workloads": EuroSys/2024/Session-D/draconis-network-accelerated-scheduling-for-microsecond-scale-workloads.md
+        - "Snatch: Online Streaming Analytics at the Network Edge": EuroSys/2024/Session-D/snatch-online-streaming-analytics-at-the-network-edge.md
+      - "Session E: Caching, Databases, Data Processing (6)":
+        - "Session E: Caching, Databases, Data Processing": EuroSys/2024/Session-E/index.md
+        - "Blaze: Holistic Caching for Iterative Data Processing": EuroSys/2024/Session-E/blaze-holistic-caching-for-iterative-data-processing.md
+        - "TTLs Matter: Efficient Cache Sizing with TTL-Aware Miss Ratio Curves and Working Set Sizes": EuroSys/2024/Session-E/ttls-matter-efficient-cache-sizing-with-ttl-aware-miss-ratio-curves-and-working-set-sizes.md
+        - "Trinity: A Fast Compressed Multi-attribute Data Store": EuroSys/2024/Session-E/trinity-a-fast-compressed-multi-attribute-data-store.md
+        - "FLOWS: Balanced MRC Profiling for Heterogeneous Object-Size Cache": EuroSys/2024/Session-E/flows-balanced-mrc-profiling-for-heterogeneous-object-size-cache.md
+        - "CCL-BTree: A Crash-Consistent Locality-Aware B+-Tree for Reducing XPBuffer-Induced Write Amplification in Persistent Memory": EuroSys/2024/Session-E/ccl-btree-a-crash-consistent-locality-aware-b-tree-for-reducing-xpbuffer-induced-write-amplification-in-persistent-memory.md
+        - "Wormhole Filters: Caching Your Hash on Persistent Memory": EuroSys/2024/Session-E/wormhole-filters-caching-your-hash-on-persistent-memory.md
+      - "Session F: Privacy in ML + Systems for ML (6)":
+        - "Session F: Privacy in ML + Systems for ML": EuroSys/2024/Session-F/index.md
+        - "Dordis: Efficient Federated Learning with Dropout-Resilient Differential Privacy": EuroSys/2024/Session-F/dordis-efficient-federated-learning-with-dropout-resilient-differential-privacy.md
+        - "Accelerating Privacy-Preserving Machine Learning With GeniBatch": EuroSys/2024/Session-F/accelerating-privacy-preserving-machine-learning-with-genibatch.md
+        - "GMorph: Accelerating Multi-DNN Inference via Model Fusion": EuroSys/2024/Session-F/gmorph-accelerating-multi-dnn-inference-via-model-fusion.md
+        - "HAP: SPMD DNN Training on Heterogeneous GPU Clusters with Automated Program Synthesis": EuroSys/2024/Session-F/hap-spmd-dnn-training-on-heterogeneous-gpu-clusters-with-automated-program-synthesis.md
+        - "DynaPipe: Optimizing Multi-task Training through Dynamic Pipelines": EuroSys/2024/Session-F/dynapipe-optimizing-multi-task-training-through-dynamic-pipelines.md
+        - "ZKML: An Optimizing System for ML Inference in Zero-Knowledge Proofs": EuroSys/2024/Session-F/zkml-an-optimizing-system-for-ml-inference-in-zero-knowledge-proofs.md
+      - "Session G: Files and Storage (6)":
+        - "Session G: Files and Storage": EuroSys/2024/Session-G/index.md
+        - "Puddles: Application-Independent Recovery and Location-Independent Data for Persistent Memory": EuroSys/2024/Session-G/puddles-application-independent-recovery-and-location-independent-data-for-persistent-memory.md
+        - "SplitFT: Fault Tolerance for Disaggregated Datacenters via Remote Memory Logging": EuroSys/2024/Session-G/splitft-fault-tolerance-for-disaggregated-datacenters-via-remote-memory-logging.md
+        - "CSAL: the Next-Gen Local Disks for the Cloud": EuroSys/2024/Session-G/csal-the-next-gen-local-disks-for-the-cloud.md
+        - "Exploring the Asynchrony of Slow Memory Filesystem with EasyIO": EuroSys/2024/Session-G/exploring-the-asynchrony-of-slow-memory-filesystem-with-easyio.md
+        - "ScaleCache: A Scalable Page Cache for Multiple Solid-State Drives": EuroSys/2024/Session-G/scalecache-a-scalable-page-cache-for-multiple-solid-state-drives.md
+        - "Volley: Accelerating Write-Read Orders in Disaggregated Storage": EuroSys/2024/Session-G/volley-accelerating-write-read-orders-in-disaggregated-storage.md
+      - "Session H: Dealing with Bugs, Failures and Inconsistency (6)":
+        - "Session H: Dealing with Bugs, Failures and Inconsistency": EuroSys/2024/Session-H/index.md
+        - "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents": EuroSys/2024/Session-H/automatic-root-cause-analysis-via-large-language-models-for-cloud-incidents.md
+        - "Finding Correctness Bugs in eBPF Verifier with Structured and Sanitized Program": EuroSys/2024/Session-H/finding-correctness-bugs-in-ebpf-verifier-with-structured-and-sanitized-program.md
+        - "Noctua: Towards Practical and Automated Fine-grained Consistency Analysis": EuroSys/2024/Session-H/noctua-towards-practical-and-automated-fine-grained-consistency-analysis.md
+        - "Effective Bug Detection with Unused Definitions": EuroSys/2024/Session-H/effective-bug-detection-with-unused-definitions.md
+        - "SandTable: Scalable Distributed System Model Checking with Specification-Level State Exploration": EuroSys/2024/Session-H/sandtable-scalable-distributed-system-model-checking-with-specification-level-state-exploration.md
+        - "Validating Database System Isolation Level Implementations with Version Certificate Recovery": EuroSys/2024/Session-H/validating-database-system-isolation-level-implementations-with-version-certificate-recovery.md
+      - "Session I: Hardware-SW co-design (6)":
+        - "Session I: Hardware-SW co-design": EuroSys/2024/Session-I/index.md
+        - "Improving GPU Energy Efficiency through an Application-transparent Frequency Scaling Policy with Performance Assurance": EuroSys/2024/Session-I/improving-gpu-energy-efficiency-through-an-application-transparent-frequency-scaling-policy-with-performance-assurance.md
+        - "Minuet: Accelerating 3D Sparse Convolutions on GPUs": EuroSys/2024/Session-I/minuet-accelerating-3d-sparse-convolutions-on-gpus.md
+        - "MTM: Rethinking Memory Profiling and Migration for Multi-Tiered Large Memory": EuroSys/2024/Session-I/mtm-rethinking-memory-profiling-and-migration-for-multi-tiered-large-memory.md
+        - "Exploring Performance and Cost Optimization with ASIC-Based CXL Memory": EuroSys/2024/Session-I/exploring-performance-and-cost-optimization-with-asic-based-cxl-memory.md
+        - "HD-IOV: SW-HW Co-designed I/O Virtualization with Scalability and Flexibility for Hyper-Density Cloud": EuroSys/2024/Session-I/hd-iov-sw-hw-co-designed-i-o-virtualization-with-scalability-and-flexibility-for-hyper-density-cloud.md
+        - "SmartNIC Security Isolation in the Cloud with S-NIC": EuroSys/2024/Session-I/smartnic-security-isolation-in-the-cloud-with-s-nic.md
+      - "Session J: Scheduling, Shifting and Scaling Workloads (6)":
+        - "Session J: Scheduling, Shifting and Scaling Workloads": EuroSys/2024/Session-J/index.md
+        - "Atlas: Hybrid Cloud Migration Advisor for Interactive Microservices": EuroSys/2024/Session-J/atlas-hybrid-cloud-migration-advisor-for-interactive-microservices.md
+        - "Erlang: Application-Aware Autoscaling for Cloud Microservices": EuroSys/2024/Session-J/erlang-application-aware-autoscaling-for-cloud-microservices.md
+        - "On the Limitations of Carbon-Aware Temporal and Spatial Workload Shifting in the Cloud": EuroSys/2024/Session-J/on-the-limitations-of-carbon-aware-temporal-and-spatial-workload-shifting-in-the-cloud.md
+        - "TraceUpscaler: Upscaling Traces to Evaluate Systems at High Load": EuroSys/2024/Session-J/traceupscaler-upscaling-traces-to-evaluate-systems-at-high-load.md
+        - "Enoki: High Velocity Linux Kernel Scheduler Development": EuroSys/2024/Session-J/enoki-high-velocity-linux-kernel-scheduler-development.md
+        - "Concealing Compression-accelerated I/O for HPC Applications through In Situ Task Scheduling": EuroSys/2024/Session-J/concealing-compression-accelerated-i-o-for-hpc-applications-through-in-situ-task-scheduling.md
+      - "Session K: Systems for ML (7)":
+        - "Session K: Systems for ML": EuroSys/2024/Session-K/index.md
+        - "NeuroFlux: Memory-Efficient CNN Training Using Adaptive Local Learning": EuroSys/2024/Session-K/neuroflux-memory-efficient-cnn-training-using-adaptive-local-learning.md
+        - "Model Selection for Latency-Critical Inference Serving": EuroSys/2024/Session-K/model-selection-for-latency-critical-inference-serving.md
+        - "Optimus: Warming Serverless ML Inference via Inter-Function Model Transformation": EuroSys/2024/Session-K/optimus-warming-serverless-ml-inference-via-inter-function-model-transformation.md
+        - "CDMPP: A Device-Model Agnostic Framework for Latency Prediction of Tensor Programs": EuroSys/2024/Session-K/cdmpp-a-device-model-agnostic-framework-for-latency-prediction-of-tensor-programs.md
+        - "Orion: Interference-aware, Fine-grained GPU Sharing for ML Applications": EuroSys/2024/Session-K/orion-interference-aware-fine-grained-gpu-sharing-for-ml-applications.md
+        - "Blox: A Modular Toolkit for Deep Learning Schedulers": EuroSys/2024/Session-K/blox-a-modular-toolkit-for-deep-learning-schedulers.md
+        - "Just-In-Time Checkpointing: Low Cost Error Recovery from Deep Learning Training Failures": EuroSys/2024/Session-K/just-in-time-checkpointing-low-cost-error-recovery-from-deep-learning-training-failures.md
+      - "Session L: Distributed Systems + Runtime and Compilers (6)":
+        - "Session L: Distributed Systems + Runtime and Compilers": EuroSys/2024/Session-L/index.md
+        - "Polynima - Practical Hybrid Recompilation for Multithreaded Binaries": EuroSys/2024/Session-L/polynima-practical-hybrid-recompilation-for-multithreaded-binaries.md
+        - "Transparent Multicore Scaling of Single-Threaded Network Functions": EuroSys/2024/Session-L/transparent-multicore-scaling-of-single-threaded-network-functions.md
+        - "Jade: A High-throughput Concurrent Copying Garbage Collector": EuroSys/2024/Session-L/jade-a-high-throughput-concurrent-copying-garbage-collector.md
+        - "Adaptable Runtime Monitoring for Intermittent Systems": EuroSys/2024/Session-L/adaptable-runtime-monitoring-for-intermittent-systems.md
+        - "Save the Bruised Striver: A Reliable Live Patching Framework for Protecting Real-World PLCs": EuroSys/2024/Session-L/save-the-bruised-striver-a-reliable-live-patching-framework-for-protecting-real-world-plcs.md
+        - "Efficient Auditing of Event-driven Web Applications": EuroSys/2024/Session-L/efficient-auditing-of-event-driven-web-applications.md
   - ⚡ PPoPP:
     - PPoPP 2026 (51):
       - PPoPP 2026: PPoPP/2026/index.md

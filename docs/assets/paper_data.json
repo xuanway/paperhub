@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-12",
-  "content_hash": "14a3e21b477252c3",
-  "total_papers": 3917,
+  "content_hash": "f4e1966df6616327",
+  "total_papers": 3988,
   "papers": [
     {
       "title": "A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs",
@@ -24201,6 +24201,503 @@
       "url": "ATC/2024/hardware/vfpio-a-virtual-i-o-abstraction-for-fpga-accelerated-i-o-devices/",
       "conf": "ATC 2024",
       "summary": "ATC 2024 · Hardware · vFPIO：面向 FPGA 加速 I/O 设备的虚拟 I/O 抽象"
+    },
+    {
+      "title": "Accelerating Privacy-Preserving Machine Learning With GeniBatch",
+      "title_zh": "GeniBatch：加速隐私保护机器学习",
+      "url": "EuroSys/2024/Session-F/accelerating-privacy-preserving-machine-learning-with-genibatch/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session F · GeniBatch：加速隐私保护机器学习"
+    },
+    {
+      "title": "Aceso: Efficient Parallel DNN Training through Iterative Bottleneck Alleviation",
+      "title_zh": "Aceso：通过迭代式瓶颈缓解实现高效的并行 DNN 训练",
+      "url": "EuroSys/2024/Session-C/aceso-efficient-parallel-dnn-training-through-iterative-bottleneck-alleviation/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session C · Aceso：通过迭代式瓶颈缓解实现高效的并行 DNN 训练"
+    },
+    {
+      "title": "Adaptable Runtime Monitoring for Intermittent Systems",
+      "title_zh": "面向间歇系统的可适配运行时监控",
+      "url": "EuroSys/2024/Session-L/adaptable-runtime-monitoring-for-intermittent-systems/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session L · 面向间歇系统的可适配运行时监控"
+    },
+    {
+      "title": "Astraea: Towards Fair and Efficient Learning-based Congestion Control",
+      "title_zh": "Astraea：面向公平且高效的学习型拥塞控制",
+      "url": "EuroSys/2024/Session-B/astraea-towards-fair-and-efficient-learning-based-congestion-control/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session B · Astraea：面向公平且高效的学习型拥塞控制"
+    },
+    {
+      "title": "Atlas: Hybrid Cloud Migration Advisor for Interactive Microservices",
+      "title_zh": "Atlas：面向交互式微服务的混合云迁移顾问",
+      "url": "EuroSys/2024/Session-J/atlas-hybrid-cloud-migration-advisor-for-interactive-microservices/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session J · Atlas：面向交互式微服务的混合云迁移顾问"
+    },
+    {
+      "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+      "title_zh": "面向云上事故的基于大语言模型的自动根因分析",
+      "url": "EuroSys/2024/Session-H/automatic-root-cause-analysis-via-large-language-models-for-cloud-incidents/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session H · 面向云上事故的基于大语言模型的自动根因分析"
+    },
+    {
+      "title": "Bandle: Asynchronous State Machine Replication Made Efficient",
+      "title_zh": "Bandle：让异步状态机复制变得高效",
+      "url": "EuroSys/2024/Session-D/bandle-asynchronous-state-machine-replication-made-efficient/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session D · Bandle：让异步状态机复制变得高效"
+    },
+    {
+      "title": "Blaze: Holistic Caching for Iterative Data Processing",
+      "title_zh": "Blaze：面向迭代数据处理的一体化缓存",
+      "url": "EuroSys/2024/Session-E/blaze-holistic-caching-for-iterative-data-processing/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session E · Blaze：面向迭代数据处理的一体化缓存"
+    },
+    {
+      "title": "Blox: A Modular Toolkit for Deep Learning Schedulers",
+      "title_zh": "Blox：面向深度学习调度器的模块化工具包",
+      "url": "EuroSys/2024/Session-K/blox-a-modular-toolkit-for-deep-learning-schedulers/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session K · Blox：面向深度学习调度器的模块化工具包"
+    },
+    {
+      "title": "CCL-BTree: A Crash-Consistent Locality-Aware B+-Tree for Reducing XPBuffer-Induced Write Amplification in Persistent Memory",
+      "title_zh": "CCL-BTree：一种崩溃一致且局部性感知的 B+-Tree，用于减少持久内存中 XPBuffer 引发的写放大",
+      "url": "EuroSys/2024/Session-E/ccl-btree-a-crash-consistent-locality-aware-b-tree-for-reducing-xpbuffer-induced-write-amplification-in-persistent-memory/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session E · CCL-BTree：一种崩溃一致且局部性感知的 B+-Tree，用于减少持久内存中 XPBuffer 引发的写放大"
+    },
+    {
+      "title": "CDMPP: A Device-Model Agnostic Framework for Latency Prediction of Tensor Programs",
+      "title_zh": "CDMPP：面向张量程序延迟预测的设备与模型无关框架",
+      "url": "EuroSys/2024/Session-K/cdmpp-a-device-model-agnostic-framework-for-latency-prediction-of-tensor-programs/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session K · CDMPP：面向张量程序延迟预测的设备与模型无关框架"
+    },
+    {
+      "title": "CSAL: the Next-Gen Local Disks for the Cloud",
+      "title_zh": "CSAL：面向云的下一代本地盘",
+      "url": "EuroSys/2024/Session-G/csal-the-next-gen-local-disks-for-the-cloud/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session G · CSAL：面向云的下一代本地盘"
+    },
+    {
+      "title": "Characterization and Reclamation of Frozen Garbage in Managed FaaS Workloads",
+      "title_zh": "托管型 FaaS 负载中冻结垃圾的刻画与回收",
+      "url": "EuroSys/2024/Session-D/characterization-and-reclamation-of-frozen-garbage-in-managed-faas-workloads/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session D · 托管型 FaaS 负载中冻结垃圾的刻画与回收"
+    },
+    {
+      "title": "Concealing Compression-accelerated I/O for HPC Applications through In Situ Task Scheduling",
+      "title_zh": "通过原位任务调度为 HPC 应用隐藏压缩加速的 I/O",
+      "url": "EuroSys/2024/Session-J/concealing-compression-accelerated-i-o-for-hpc-applications-through-in-situ-task-scheduling/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session J · 通过原位任务调度为 HPC 应用隐藏压缩加速的 I/O"
+    },
+    {
+      "title": "Contigra: Graph Mining with Containment Constraints",
+      "title_zh": "Contigra：带包含约束的图挖掘",
+      "url": "EuroSys/2024/Session-A/contigra-graph-mining-with-containment-constraints/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session A · Contigra：带包含约束的图挖掘"
+    },
+    {
+      "title": "Core Graph: Exploiting Edge Centrality to Speedup the Evaluation of Iterative Graph Queries",
+      "title_zh": "Core Graph：利用边中心性加速迭代图查询的求值",
+      "url": "EuroSys/2024/Session-A/core-graph-exploiting-edge-centrality-to-speedup-the-evaluation-of-iterative-graph-queries/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session A · Core Graph：利用边中心性加速迭代图查询的求值"
+    },
+    {
+      "title": "Dashing and Star: Byzantine Fault Tolerance with Weak Certificates",
+      "title_zh": "Dashing 与 Star：基于弱证书的拜占庭容错",
+      "url": "EuroSys/2024/Session-D/dashing-and-star-byzantine-fault-tolerance-with-weak-certificates/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session D · Dashing 与 Star：基于弱证书的拜占庭容错"
+    },
+    {
+      "title": "DeTA: Minimizing Data Leaks in Federated Learning via Decentralized and Trustworthy Aggregation",
+      "title_zh": "DeTA：通过去中心化可信聚合最小化联邦学习中的数据泄漏",
+      "url": "EuroSys/2024/Session-C/deta-minimizing-data-leaks-in-federated-learning-via-decentralized-and-trustworthy-aggregation/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session C · DeTA：通过去中心化可信聚合最小化联邦学习中的数据泄漏"
+    },
+    {
+      "title": "Dordis: Efficient Federated Learning with Dropout-Resilient Differential Privacy",
+      "title_zh": "Dordis：具有掉线韧性的差分隐私高效联邦学习",
+      "url": "EuroSys/2024/Session-F/dordis-efficient-federated-learning-with-dropout-resilient-differential-privacy/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session F · Dordis：具有掉线韧性的差分隐私高效联邦学习"
+    },
+    {
+      "title": "Draconis: Network-Accelerated Scheduling for Microsecond-Scale Workloads",
+      "title_zh": "Draconis：面向微秒级负载的网络加速调度",
+      "url": "EuroSys/2024/Session-D/draconis-network-accelerated-scheduling-for-microsecond-scale-workloads/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session D · Draconis：面向微秒级负载的网络加速调度"
+    },
+    {
+      "title": "DynaPipe: Optimizing Multi-task Training through Dynamic Pipelines",
+      "title_zh": "DynaPipe：通过动态流水线优化多任务训练",
+      "url": "EuroSys/2024/Session-F/dynapipe-optimizing-multi-task-training-through-dynamic-pipelines/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session F · DynaPipe：通过动态流水线优化多任务训练"
+    },
+    {
+      "title": "Effective Bug Detection with Unused Definitions",
+      "title_zh": "利用未使用的定义进行有效的缺陷检测",
+      "url": "EuroSys/2024/Session-H/effective-bug-detection-with-unused-definitions/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session H · 利用未使用的定义进行有效的缺陷检测"
+    },
+    {
+      "title": "Efficient Auditing of Event-driven Web Applications",
+      "title_zh": "事件驱动 Web 应用的高效审计",
+      "url": "EuroSys/2024/Session-L/efficient-auditing-of-event-driven-web-applications/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session L · 事件驱动 Web 应用的高效审计"
+    },
+    {
+      "title": "Enoki: High Velocity Linux Kernel Scheduler Development",
+      "title_zh": "Enoki：高速的 Linux 内核调度器开发",
+      "url": "EuroSys/2024/Session-J/enoki-high-velocity-linux-kernel-scheduler-development/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session J · Enoki：高速的 Linux 内核调度器开发"
+    },
+    {
+      "title": "Erlang: Application-Aware Autoscaling for Cloud Microservices",
+      "title_zh": "Erlang：面向云微服务的应用感知自动伸缩",
+      "url": "EuroSys/2024/Session-J/erlang-application-aware-autoscaling-for-cloud-microservices/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session J · Erlang：面向云微服务的应用感知自动伸缩"
+    },
+    {
+      "title": "Exploring Performance and Cost Optimization with ASIC-Based CXL Memory",
+      "title_zh": "基于 ASIC 的 CXL 内存在性能与成本优化方面的探索",
+      "url": "EuroSys/2024/Session-I/exploring-performance-and-cost-optimization-with-asic-based-cxl-memory/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session I · 基于 ASIC 的 CXL 内存在性能与成本优化方面的探索"
+    },
+    {
+      "title": "Exploring the Asynchrony of Slow Memory Filesystem with EasyIO",
+      "title_zh": "EasyIO：探索慢速内存文件系统的异步性",
+      "url": "EuroSys/2024/Session-G/exploring-the-asynchrony-of-slow-memory-filesystem-with-easyio/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session G · EasyIO：探索慢速内存文件系统的异步性"
+    },
+    {
+      "title": "FLOAT: Federated Learning Optimizations with Automated Tuning",
+      "title_zh": "FLOAT：自动调优的联邦学习优化框架",
+      "url": "EuroSys/2024/Session-C/float-federated-learning-optimizations-with-automated-tuning/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session C · FLOAT：自动调优的联邦学习优化框架"
+    },
+    {
+      "title": "FLOWS: Balanced MRC Profiling for Heterogeneous Object-Size Cache",
+      "title_zh": "FLOWS：面向异构对象大小缓存的均衡 MRC 剖析",
+      "url": "EuroSys/2024/Session-E/flows-balanced-mrc-profiling-for-heterogeneous-object-size-cache/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session E · FLOWS：面向异构对象大小缓存的均衡 MRC 剖析"
+    },
+    {
+      "title": "Finding Correctness Bugs in eBPF Verifier with Structured and Sanitized Program",
+      "title_zh": "利用结构化且净化后的程序发现 eBPF 验证器中的正确性缺陷",
+      "url": "EuroSys/2024/Session-H/finding-correctness-bugs-in-ebpf-verifier-with-structured-and-sanitized-program/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session H · 利用结构化且净化后的程序发现 eBPF 验证器中的正确性缺陷"
+    },
+    {
+      "title": "GMorph: Accelerating Multi-DNN Inference via Model Fusion",
+      "title_zh": "GMorph：通过模型融合加速多 DNN 推理",
+      "url": "EuroSys/2024/Session-F/gmorph-accelerating-multi-dnn-inference-via-model-fusion/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session F · GMorph：通过模型融合加速多 DNN 推理"
+    },
+    {
+      "title": "HAP: SPMD DNN Training on Heterogeneous GPU Clusters with Automated Program Synthesis",
+      "title_zh": "HAP：在异构 GPU 集群上借助自动化程序合成进行 SPMD DNN 训练",
+      "url": "EuroSys/2024/Session-F/hap-spmd-dnn-training-on-heterogeneous-gpu-clusters-with-automated-program-synthesis/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session F · HAP：在异构 GPU 集群上借助自动化程序合成进行 SPMD DNN 训练"
+    },
+    {
+      "title": "HD-IOV: SW-HW Co-designed I/O Virtualization with Scalability and Flexibility for Hyper-Density Cloud",
+      "title_zh": "HD-IOV：面向超高密度云的兼具可扩展性与灵活性的软硬件协同设计 I/O 虚拟化",
+      "url": "EuroSys/2024/Session-I/hd-iov-sw-hw-co-designed-i-o-virtualization-with-scalability-and-flexibility-for-hyper-density-cloud/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session I · HD-IOV：面向超高密度云的兼具可扩展性与灵活性的软硬件协同设计 I/O 虚拟化"
+    },
+    {
+      "title": "Halflife: An Adaptive Flowlet-based Load Balancer with Fading Timeout in DCNs",
+      "title_zh": "Halflife：数据中心网络中带衰减超时的自适应 Flowlet 负载均衡器",
+      "url": "EuroSys/2024/Session-B/halflife-an-adaptive-flowlet-based-load-balancer-with-fading-timeout-in-dcns/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session B · Halflife：数据中心网络中带衰减超时的自适应 Flowlet 负载均衡器"
+    },
+    {
+      "title": "Hoda: a High-performance Open vSwitch Dataplane with Multiple Specialized Data Paths",
+      "title_zh": "Hoda：具备多条专用数据通路的高性能 Open vSwitch 数据面",
+      "url": "EuroSys/2024/Session-B/hoda-a-high-performance-open-vswitch-dataplane-with-multiple-specialized-data-paths/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session B · Hoda：具备多条专用数据通路的高性能 Open vSwitch 数据面"
+    },
+    {
+      "title": "Improving GPU Energy Efficiency through an Application-transparent Frequency Scaling Policy with Performance Assurance",
+      "title_zh": "通过应用透明的频率调节策略在保证性能的前提下提升 GPU 能效",
+      "url": "EuroSys/2024/Session-I/improving-gpu-energy-efficiency-through-an-application-transparent-frequency-scaling-policy-with-performance-assurance/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session I · 通过应用透明的频率调节策略在保证性能的前提下提升 GPU 能效"
+    },
+    {
+      "title": "Improving Resource and Energy Efficiency for Cloud 3D through Excessive Rendering Reduction",
+      "title_zh": "通过削减过度渲染提升云 3D 的资源与能效",
+      "url": "EuroSys/2024/Session-D/improving-resource-and-energy-efficiency-for-cloud-3d-through-excessive-rendering-reduction/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session D · 通过削减过度渲染提升云 3D 的资源与能效"
+    },
+    {
+      "title": "Jade: A High-throughput Concurrent Copying Garbage Collector",
+      "title_zh": "Jade：一种高吞吐的并发复制式垃圾回收器",
+      "url": "EuroSys/2024/Session-L/jade-a-high-throughput-concurrent-copying-garbage-collector/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session L · Jade：一种高吞吐的并发复制式垃圾回收器"
+    },
+    {
+      "title": "Just-In-Time Checkpointing: Low Cost Error Recovery from Deep Learning Training Failures",
+      "title_zh": "即时检查点：从深度学习训练故障中低成本地恢复",
+      "url": "EuroSys/2024/Session-K/just-in-time-checkpointing-low-cost-error-recovery-from-deep-learning-training-failures/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session K · 即时检查点：从深度学习训练故障中低成本地恢复"
+    },
+    {
+      "title": "LSGraph: A Locality-centric High-performance Streaming Graph Engine",
+      "title_zh": "LSGraph：面向局部性的高性能流式图引擎",
+      "url": "EuroSys/2024/Session-A/lsgraph-a-locality-centric-high-performance-streaming-graph-engine/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session A · LSGraph：面向局部性的高性能流式图引擎"
+    },
+    {
+      "title": "MTM: Rethinking Memory Profiling and Migration for Multi-Tiered Large Memory",
+      "title_zh": "MTM：重新思考多层级大内存的内存剖析与迁移",
+      "url": "EuroSys/2024/Session-I/mtm-rethinking-memory-profiling-and-migration-for-multi-tiered-large-memory/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session I · MTM：重新思考多层级大内存的内存剖析与迁移"
+    },
+    {
+      "title": "Minuet: Accelerating 3D Sparse Convolutions on GPUs",
+      "title_zh": "Minuet：在 GPU 上加速 3D 稀疏卷积",
+      "url": "EuroSys/2024/Session-I/minuet-accelerating-3d-sparse-convolutions-on-gpus/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session I · Minuet：在 GPU 上加速 3D 稀疏卷积"
+    },
+    {
+      "title": "Model Selection for Latency-Critical Inference Serving",
+      "title_zh": "面向延迟敏感推理服务的模型选择",
+      "url": "EuroSys/2024/Session-K/model-selection-for-latency-critical-inference-serving/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session K · 面向延迟敏感推理服务的模型选择"
+    },
+    {
+      "title": "NeuroFlux: Memory-Efficient CNN Training Using Adaptive Local Learning",
+      "title_zh": "NeuroFlux：使用自适应局部学习的内存高效 CNN 训练",
+      "url": "EuroSys/2024/Session-K/neuroflux-memory-efficient-cnn-training-using-adaptive-local-learning/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session K · NeuroFlux：使用自适应局部学习的内存高效 CNN 训练"
+    },
+    {
+      "title": "Noctua: Towards Practical and Automated Fine-grained Consistency Analysis",
+      "title_zh": "Noctua：迈向实用且自动化的细粒度一致性分析",
+      "url": "EuroSys/2024/Session-H/noctua-towards-practical-and-automated-fine-grained-consistency-analysis/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session H · Noctua：迈向实用且自动化的细粒度一致性分析"
+    },
+    {
+      "title": "Occam: A Programming System for Reliable Network Management",
+      "title_zh": "Occam：面向可靠网络管理的编程系统",
+      "url": "EuroSys/2024/Session-B/occam-a-programming-system-for-reliable-network-management/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session B · Occam：面向可靠网络管理的编程系统"
+    },
+    {
+      "title": "On the Limitations of Carbon-Aware Temporal and Spatial Workload Shifting in the Cloud",
+      "title_zh": "论云中碳感知的时间与空间工作负载迁移的局限性",
+      "url": "EuroSys/2024/Session-J/on-the-limitations-of-carbon-aware-temporal-and-spatial-workload-shifting-in-the-cloud/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session J · 论云中碳感知的时间与空间工作负载迁移的局限性"
+    },
+    {
+      "title": "Optimus: Warming Serverless ML Inference via Inter-Function Model Transformation",
+      "title_zh": "Optimus：通过函数间模型变换预热无服务器 ML 推理",
+      "url": "EuroSys/2024/Session-K/optimus-warming-serverless-ml-inference-via-inter-function-model-transformation/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session K · Optimus：通过函数间模型变换预热无服务器 ML 推理"
+    },
+    {
+      "title": "Orion: Interference-aware, Fine-grained GPU Sharing for ML Applications",
+      "title_zh": "Orion：面向 ML 应用的干扰感知细粒度 GPU 共享",
+      "url": "EuroSys/2024/Session-K/orion-interference-aware-fine-grained-gpu-sharing-for-ml-applications/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session K · Orion：面向 ML 应用的干扰感知细粒度 GPU 共享"
+    },
+    {
+      "title": "Polynima - Practical Hybrid Recompilation for Multithreaded Binaries",
+      "title_zh": "Polynima：面向多线程二进制的实用混合重编译",
+      "url": "EuroSys/2024/Session-L/polynima-practical-hybrid-recompilation-for-multithreaded-binaries/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session L · Polynima：面向多线程二进制的实用混合重编译"
+    },
+    {
+      "title": "Pronghorn: Effective Checkpoint Orchestration for Serverless Hot-Starts",
+      "title_zh": "Pronghorn：面向 Serverless 热启动的高效检查点编排",
+      "url": "EuroSys/2024/Session-D/pronghorn-effective-checkpoint-orchestration-for-serverless-hot-starts/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session D · Pronghorn：面向 Serverless 热启动的高效检查点编排"
+    },
+    {
+      "title": "Puddles: Application-Independent Recovery and Location-Independent Data for Persistent Memory",
+      "title_zh": "Puddles：面向持久内存的应用无关恢复与位置无关数据",
+      "url": "EuroSys/2024/Session-G/puddles-application-independent-recovery-and-location-independent-data-for-persistent-memory/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session G · Puddles：面向持久内存的应用无关恢复与位置无关数据"
+    },
+    {
+      "title": "SandTable: Scalable Distributed System Model Checking with Specification-Level State Exploration",
+      "title_zh": "SandTable：以规范层状态探索实现可扩展的分布式系统模型检验",
+      "url": "EuroSys/2024/Session-H/sandtable-scalable-distributed-system-model-checking-with-specification-level-state-exploration/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session H · SandTable：以规范层状态探索实现可扩展的分布式系统模型检验"
+    },
+    {
+      "title": "Save the Bruised Striver: A Reliable Live Patching Framework for Protecting Real-World PLCs",
+      "title_zh": "拯救受伤的奋斗者：一个用于保护真实世界 PLC 的可靠在线补丁框架",
+      "url": "EuroSys/2024/Session-L/save-the-bruised-striver-a-reliable-live-patching-framework-for-protecting-real-world-plcs/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session L · 拯救受伤的奋斗者：一个用于保护真实世界 PLC 的可靠在线补丁框架"
+    },
+    {
+      "title": "ScaleCache: A Scalable Page Cache for Multiple Solid-State Drives",
+      "title_zh": "ScaleCache：面向多块固态盘的可扩展页缓存",
+      "url": "EuroSys/2024/Session-G/scalecache-a-scalable-page-cache-for-multiple-solid-state-drives/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session G · ScaleCache：面向多块固态盘的可扩展页缓存"
+    },
+    {
+      "title": "ScheMoE: An Extensible Mixture-of-Experts Distributed Training System with Tasks Scheduling",
+      "title_zh": "ScheMoE：具备任务调度的可扩展混合专家分布式训练系统",
+      "url": "EuroSys/2024/Session-C/schemoe-an-extensible-mixture-of-experts-distributed-training-system-with-tasks-scheduling/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session C · ScheMoE：具备任务调度的可扩展混合专家分布式训练系统"
+    },
+    {
+      "title": "Serialization/Deserialization-free State Transfer in Serverless Workflows",
+      "title_zh": "无序列化与反序列化的 Serverless 工作流状态传输",
+      "url": "EuroSys/2024/Session-B/serialization-deserialization-free-state-transfer-in-serverless-workflows/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session B · 无序列化与反序列化的 Serverless 工作流状态传输"
+    },
+    {
+      "title": "SmartNIC Security Isolation in the Cloud with S-NIC",
+      "title_zh": "使用 S-NIC 在云中实现智能网卡的安全隔离",
+      "url": "EuroSys/2024/Session-I/smartnic-security-isolation-in-the-cloud-with-s-nic/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session I · 使用 S-NIC 在云中实现智能网卡的安全隔离"
+    },
+    {
+      "title": "Snatch: Online Streaming Analytics at the Network Edge",
+      "title_zh": "Snatch：网络边缘的在线流式分析",
+      "url": "EuroSys/2024/Session-D/snatch-online-streaming-analytics-at-the-network-edge/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session D · Snatch：网络边缘的在线流式分析"
+    },
+    {
+      "title": "SplitFT: Fault Tolerance for Disaggregated Datacenters via Remote Memory Logging",
+      "title_zh": "SplitFT：通过远程内存日志为分离式数据中心提供容错",
+      "url": "EuroSys/2024/Session-G/splitft-fault-tolerance-for-disaggregated-datacenters-via-remote-memory-logging/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session G · SplitFT：通过远程内存日志为分离式数据中心提供容错"
+    },
+    {
+      "title": "TTLs Matter: Efficient Cache Sizing with TTL-Aware Miss Ratio Curves and Working Set Sizes",
+      "title_zh": "TTLs Matter：借助 TTL 感知的缺失率曲线与工作集大小实现高效的缓存容量规划",
+      "url": "EuroSys/2024/Session-E/ttls-matter-efficient-cache-sizing-with-ttl-aware-miss-ratio-curves-and-working-set-sizes/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session E · TTLs Matter：借助 TTL 感知的缺失率曲线与工作集大小实现高效的缓存容量规划"
+    },
+    {
+      "title": "Totoro: A Scalable Federated Learning Engine for the Edge",
+      "title_zh": "Totoro：面向边缘的可扩展联邦学习引擎",
+      "url": "EuroSys/2024/Session-C/totoro-a-scalable-federated-learning-engine-for-the-edge/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session C · Totoro：面向边缘的可扩展联邦学习引擎"
+    },
+    {
+      "title": "TraceUpscaler: Upscaling Traces to Evaluate Systems at High Load",
+      "title_zh": "TraceUpscaler：放大轨迹以在高负载下评估系统",
+      "url": "EuroSys/2024/Session-J/traceupscaler-upscaling-traces-to-evaluate-systems-at-high-load/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session J · TraceUpscaler：放大轨迹以在高负载下评估系统"
+    },
+    {
+      "title": "Transparent Multicore Scaling of Single-Threaded Network Functions",
+      "title_zh": "单线程网络函数的透明多核扩展",
+      "url": "EuroSys/2024/Session-L/transparent-multicore-scaling-of-single-threaded-network-functions/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session L · 单线程网络函数的透明多核扩展"
+    },
+    {
+      "title": "Trinity: A Fast Compressed Multi-attribute Data Store",
+      "title_zh": "Trinity：一种快速压缩的多属性数据存储",
+      "url": "EuroSys/2024/Session-E/trinity-a-fast-compressed-multi-attribute-data-store/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session E · Trinity：一种快速压缩的多属性数据存储"
+    },
+    {
+      "title": "Unison: A Parallel-Efficient and User-Transparent Network Simulation Kernel",
+      "title_zh": "Unison：并行高效且对用户透明的网络仿真内核",
+      "url": "EuroSys/2024/Session-B/unison-a-parallel-efficient-and-user-transparent-network-simulation-kernel/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session B · Unison：并行高效且对用户透明的网络仿真内核"
+    },
+    {
+      "title": "Validating Database System Isolation Level Implementations with Version Certificate Recovery",
+      "title_zh": "通过版本证书恢复验证数据库系统隔离级别的实现",
+      "url": "EuroSys/2024/Session-H/validating-database-system-isolation-level-implementations-with-version-certificate-recovery/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session H · 通过版本证书恢复验证数据库系统隔离级别的实现"
+    },
+    {
+      "title": "Volley: Accelerating Write-Read Orders in Disaggregated Storage",
+      "title_zh": "Volley：加速分离式存储中的写-读顺序",
+      "url": "EuroSys/2024/Session-G/volley-accelerating-write-read-orders-in-disaggregated-storage/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session G · Volley：加速分离式存储中的写-读顺序"
+    },
+    {
+      "title": "WiseGraph: Optimizing GNN with Joint Workload Partition of Graph and Operations",
+      "title_zh": "WiseGraph：联合划分图数据与算子以优化 GNN",
+      "url": "EuroSys/2024/Session-A/wisegraph-optimizing-gnn-with-joint-workload-partition-of-graph-and-operations/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session A · WiseGraph：联合划分图数据与算子以优化 GNN"
+    },
+    {
+      "title": "Wormhole Filters: Caching Your Hash on Persistent Memory",
+      "title_zh": "Wormhole Filters：把哈希缓存在持久内存上",
+      "url": "EuroSys/2024/Session-E/wormhole-filters-caching-your-hash-on-persistent-memory/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session E · Wormhole Filters：把哈希缓存在持久内存上"
+    },
+    {
+      "title": "ZKML: An Optimizing System for ML Inference in Zero-Knowledge Proofs",
+      "title_zh": "ZKML：面向零知识证明中机器学习推理的优化系统",
+      "url": "EuroSys/2024/Session-F/zkml-an-optimizing-system-for-ml-inference-in-zero-knowledge-proofs/",
+      "conf": "EUROSYS 2024",
+      "summary": "EuroSys 2024 · Session F · ZKML：面向零知识证明中机器学习推理的优化系统"
     },
     {
       "title": "Baleen: ML Admission & Prefetching for Flash Caches",
