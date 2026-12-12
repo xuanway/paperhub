@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-12",
-  "content_hash": "f4e1966df6616327",
-  "total_papers": 3988,
+  "content_hash": "0b06853f1db77638",
+  "total_papers": 4325,
   "papers": [
     {
       "title": "A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs",
@@ -24201,6 +24201,2365 @@
       "url": "ATC/2024/hardware/vfpio-a-virtual-i-o-abstraction-for-fpga-accelerated-i-o-devices/",
       "conf": "ATC 2024",
       "summary": "ATC 2024 · Hardware · vFPIO：面向 FPGA 加速 I/O 设备的虚拟 I/O 抽象"
+    },
+    {
+      "title": "3D-Carbon: An Analytical Carbon Modeling Tool for 3D and 2.5D Integrated Circuits",
+      "title_zh": "3D-Carbon：面向 3D 与 2.5D 集成电路的解析式碳建模工具",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/3d-carbon-an-analytical-carbon-modeling-tool-for-3d-and-2-5d-integrated-circuits/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · 3D-Carbon：面向 3D 与 2.5D 集成电路的解析式碳建模工具"
+    },
+    {
+      "title": "4-Transistor Ternary Content Addressable Memory Cell Design using Stacked Hybrid IGZO/Si Transistors",
+      "title_zh": "采用堆叠混合 IGZO/Si 晶体管的 4 晶体管三态内容寻址存储器单元设计",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/4-transistor-ternary-content-addressable-memory-cell-design-using-stacked-hybrid-igzo-si-transistors/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · 采用堆叠混合 IGZO/Si 晶体管的 4 晶体管三态内容寻址存储器单元设计"
+    },
+    {
+      "title": "A Cache/Algorithm Co-design for Parallel Real-Time Systems with Data Dependency on Multi/Many-core System-on-Chips",
+      "title_zh": "面向多核/众核片上系统中具有数据依赖的并行实时系统的缓存/算法协同设计",
+      "url": "DAC/2024/getting-real-in-real-time/a-cache-algorithm-co-design-for-parallel-real-time-systems-with-data-dependency-on-multi-many-core-system-on-chips/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Getting Real in Real-Time · 面向多核/众核片上系统中具有数据依赖的并行实时系统的缓存/算法协同设计"
+    },
+    {
+      "title": "A Combined Content Addressable Memory and In-Memory Processing Approach for k-Clique Counting Acceleration",
+      "title_zh": "面向 k-Clique 计数加速的内容可寻址存储器与存内处理联合方法",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/a-combined-content-addressable-memory-and-in-memory-processing-approach-for-k-clique-counting-acceleration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · 面向 k-Clique 计数加速的内容可寻址存储器与存内处理联合方法"
+    },
+    {
+      "title": "A HW/SW Co-Design of Video Dehazing Accelerator Using Decoupled Local Atmospheric Light Prior",
+      "title_zh": "基于解耦局部大气光先验的视频去雾加速器软硬件协同设计",
+      "url": "DAC/2024/challenging-the-autonomy-challenges/a-hw-sw-co-design-of-video-dehazing-accelerator-using-decoupled-local-atmospheric-light-prior/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Challenging the Autonomy Challenges · 基于解耦局部大气光先验的视频去雾加速器软硬件协同设计"
+    },
+    {
+      "title": "A High Level Approach to Co-Designing 3D ICs",
+      "title_zh": "一种协同设计 3D IC 的高层次方法",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/a-high-level-approach-to-co-designing-3d-ics/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · 一种协同设计 3D IC 的高层次方法"
+    },
+    {
+      "title": "A High-Performance Stochastic Simulated Bifurcation Ising Machine",
+      "title_zh": "一种高性能随机模拟分岔伊辛机",
+      "url": "DAC/2024/quantum-real-problem-solver/a-high-performance-stochastic-simulated-bifurcation-ising-machine/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Quantum Real Problem Solver · 一种高性能随机模拟分岔伊辛机"
+    },
+    {
+      "title": "A High-Throughput Private Inference Engine Based on 3D Stacked Memory",
+      "title_zh": "一种基于 3D 堆叠存储的高吞吐隐私推理引擎",
+      "url": "DAC/2024/hardware-security-primitives/a-high-throughput-private-inference-engine-based-on-3d-stacked-memory/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · 一种基于 3D 堆叠存储的高吞吐隐私推理引擎"
+    },
+    {
+      "title": "A Holistic Functionalization Approach to Optimizing Imperative Tensor Programs in Deep Learning",
+      "title_zh": "一种面向深度学习命令式张量程序优化的整体函数化方法",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/a-holistic-functionalization-approach-to-optimizing-imperative-tensor-programs-in-deep-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · 一种面向深度学习命令式张量程序优化的整体函数化方法"
+    },
+    {
+      "title": "A RRAM-based High Energy-efficient Accelerator Supporting Multi-modal Tasks for Virtual Reality Wearable Devices",
+      "title_zh": "面向虚拟现实可穿戴设备的基于 RRAM 的多模态任务高能效加速器",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/a-rram-based-high-energy-efficient-accelerator-supporting-multimodal-tasks-for-virtual-reality-wearable-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · 面向虚拟现实可穿戴设备的基于 RRAM 的多模态任务高能效加速器"
+    },
+    {
+      "title": "A Real-time Execution System of Multimodal Transformer through PIM-GPU Collaboration",
+      "title_zh": "PIM-GPU 协同的多模态 Transformer 实时执行系统",
+      "url": "DAC/2024/getting-real-in-real-time/a-real-time-execution-system-of-multimodal-transformer-through-pim-gpu-collaboration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Getting Real in Real-Time · PIM-GPU 协同的多模态 Transformer 实时执行系统"
+    },
+    {
+      "title": "A Software-Hardware Co-design Solution for 3D Inner Structure Reconstruction",
+      "title_zh": "面向 3D 内部结构重建的软硬件协同设计方案",
+      "url": "DAC/2024/complexity-matters-scheduling-and-accelerating-data-structures-in-dnns/a-software-hardware-co-design-solution-for-3d-inner-structure-reconstruction/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Complexity Matters: Scheduling and Accelerating Data Structures in DNNs · 面向 3D 内部结构重建的软硬件协同设计方案"
+    },
+    {
+      "title": "AIG-CIM: A Scalable Chiplet Module with Tri-Gear Heterogeneous Compute-in-Memory for Diffusion Acceleration",
+      "title_zh": "AIG-CIM：面向扩散模型加速的三档异构存内计算可扩展芯粒模块",
+      "url": "DAC/2024/memories-have-a-mind-of-their-own/aig-cim-a-scalable-chiplet-module-with-tri-gear-heterogeneous-compute-in-memory-for-diffusion-acceleration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Have a Mind of Their Own · AIG-CIM：面向扩散模型加速的三档异构存内计算可扩展芯粒模块"
+    },
+    {
+      "title": "ALVEARE: a Domain-Specific Framework for Regular Expressions",
+      "title_zh": "ALVEARE：面向正则表达式的领域特定框架",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/alveare-a-domain-specific-framework-for-regular-expressions/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · ALVEARE：面向正则表达式的领域特定框架"
+    },
+    {
+      "title": "APTQ: Attention-aware Post-Training Mixed-Precision Quantization for Large Language Models",
+      "title_zh": "APTQ：面向大语言模型的注意力感知训练后混合精度量化",
+      "url": "DAC/2024/the-next-step-to-efficient-ai-number-formats-quantization-and-beyond/aptq-attention-aware-post-training-mixed-precision-quantization-for-large-language-models/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · The Next Step to Efficient AI: Number Formats, Quantization and Beyond · APTQ：面向大语言模型的注意力感知训练后混合精度量化"
+    },
+    {
+      "title": "AccMoS: Accelerating Model Simulation for Simulink via Code Generation",
+      "title_zh": "AccMoS：通过代码生成加速 Simulink 的模型仿真",
+      "url": "DAC/2024/edgevolution-transforming-edge-computing-paradigms/accmos-accelerating-model-simulation-for-simulink-via-code-generation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Edgevolution: Transforming Edge Computing Paradigms · AccMoS：通过代码生成加速 Simulink 的模型仿真"
+    },
+    {
+      "title": "Accel-NASBench: Sustainable Benchmarking for Accelerator-Aware NAS",
+      "title_zh": "Accel-NASBench：面向加速器感知 NAS 的可持续基准",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/accel-nasbench-sustainable-benchmarking-for-accelerator-aware-nas/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · Accel-NASBench：面向加速器感知 NAS 的可持续基准"
+    },
+    {
+      "title": "Accelerating DTCO with a Sample-Efficient Active Learning Framework for TCAD Device Modeling",
+      "title_zh": "面向 TCAD 器件建模的样本高效主动学习框架加速 DTCO",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/accelerating-dtco-with-a-sample-efficient-active-learning-framework-for-tcad-device-modeling/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · 面向 TCAD 器件建模的样本高效主动学习框架加速 DTCO"
+    },
+    {
+      "title": "Accelerating Regular Path Queries over Graph Database with Processing-in-Memory",
+      "title_zh": "利用存内处理加速图数据库上的正则路径查询",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/accelerating-regular-path-queries-over-graph-database-with-processing-in-memory/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · 利用存内处理加速图数据库上的正则路径查询"
+    },
+    {
+      "title": "AdaptiveFL: Adaptive Heterogeneous Federated Learning for Resource-Constrained AIoT Systems",
+      "title_zh": "AdaptiveFL：面向资源受限 AIoT 系统的自适应异构联邦学习",
+      "url": "DAC/2024/optimizing-both-directions-better-ai-algorithm-for-systems-and-better-systems-for-ai/adaptivefl-adaptive-heterogeneous-federated-learning-for-resource-constrained-aiot-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Optimizing Both Directions: Better AI Algorithm for Systems and Better Systems for AI · AdaptiveFL：面向资源受限 AIoT 系统的自适应异构联邦学习"
+    },
+    {
+      "title": "AdderNet 2.0: Optimal FPGA Acceleration of AdderNet with Activation-Oriented Quantization and Fused Bias Removal based Memory Optimization",
+      "title_zh": "AdderNet 2.0：基于面向激活量化与融合偏置消除内存优化的 AdderNet 最优 FPGA 加速",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/addernet-2-0-optimal-fpga-acceleration-of-addernet-with-activation-oriented-quantization-and-fused-bias-removal-based-memory-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · AdderNet 2.0：基于面向激活量化与融合偏置消除内存优化的 AdderNet 最优 FPGA 加速"
+    },
+    {
+      "title": "Addition is Most You Need: Efficient Floating-Point SRAM Compute-in-Memory by Harnessing Mantissa Addition",
+      "title_zh": "加法才是你最需要的：利用尾数加法的能效浮点 SRAM 存内计算",
+      "url": "DAC/2024/memories-have-a-mind-of-their-own/addition-is-most-you-need-efficient-floating-point-sram-compute-in-memory-by-harnessing-mantissa-addition/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Have a Mind of Their Own · 加法才是你最需要的：利用尾数加法的能效浮点 SRAM 存内计算"
+    },
+    {
+      "title": "AdvHunter: Detecting Adversarial Perturbations in Black-Box Neural Networks through Hardware Performance Counters",
+      "title_zh": "AdvHunter：通过硬件性能计数器检测黑盒神经网络中的对抗扰动",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/advhunter-detecting-adversarial-perturbations-in-black-box-neural-networks-through-hardware-performance-counters/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · AdvHunter：通过硬件性能计数器检测黑盒神经网络中的对抗扰动"
+    },
+    {
+      "title": "Advanced Reinforcement Learning Algorithms to Optimize Design Verification",
+      "title_zh": "利用先进强化学习算法优化设计验证",
+      "url": "DAC/2024/learn-and-fuzz/advanced-reinforcement-learning-algorithms-to-optimize-design-verification/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Learn and Fuzz! · 利用先进强化学习算法优化设计验证"
+    },
+    {
+      "title": "Advanced gate-level glitch modeling using ANNs",
+      "title_zh": "使用人工神经网络的高级门级毛刺建模",
+      "url": "DAC/2024/powering-the-future-from-modeling-simulation-to-prediction/advanced-gate-level-glitch-modeling-using-anns/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Powering the Future: From Modeling, Simulation to Prediction · 使用人工神经网络的高级门级毛刺建模"
+    },
+    {
+      "title": "Alchemist: A Unified Accelerator Architecture for Cross-Scheme Fully Homomorphic Encryption",
+      "title_zh": "Alchemist：面向跨方案全同态加密的统一加速器架构",
+      "url": "DAC/2024/hardware-security-primitives/alchemist-a-unified-accelerator-architecture-for-cross-scheme-fully-homomorphic-encryption/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · Alchemist：面向跨方案全同态加密的统一加速器架构"
+    },
+    {
+      "title": "Algorithm-Hardware Co-Design of Distribution-Aware Logarithmic-Posit Encodings for Efficient DNN Inference",
+      "title_zh": "面向高效 DNN 推理的分布感知对数-Posit 编码的算法-硬件协同设计",
+      "url": "DAC/2024/the-next-step-to-efficient-ai-number-formats-quantization-and-beyond/algorithm-hardware-co-design-of-distribution-aware-logarithmic-posit-encodings-for-efficient-dnn-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · The Next Step to Efficient AI: Number Formats, Quantization and Beyond · 面向高效 DNN 推理的分布感知对数-Posit 编码的算法-硬件协同设计"
+    },
+    {
+      "title": "An IP-Agnostic Foundational Cell Array Offering Supply Chain Security",
+      "title_zh": "一种提供供应链安全的 IP 无关基础单元阵列",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/an-ip-agnostic-foundational-cell-array-offering-supply-chain-security/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · 一种提供供应链安全的 IP 无关基础单元阵列"
+    },
+    {
+      "title": "An In-Memory Computing Accelerator with Reconfigurable Dataflow for Multi-Scale Vision Transformer with Hybrid Topology",
+      "title_zh": "面向混合拓扑多尺度视觉 Transformer 的可重构数据流存内计算加速器",
+      "url": "DAC/2024/memories-are-smarter-than-ever-before/an-in-memory-computing-accelerator-with-reconfigurable-dataflow-for-multi-scale-vision-transformer-with-hybrid-topology/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Are Smarter than Ever Before · 面向混合拓扑多尺度视觉 Transformer 的可重构数据流存内计算加速器"
+    },
+    {
+      "title": "An NTT/INTT Accelerator with Ultra-High Throughput and Area Efficiency for FHE",
+      "title_zh": "一种面向 FHE 的超高吞吐与面积高效的 NTT/INTT 加速器",
+      "url": "DAC/2024/hardware-security-primitives/an-ntt-intt-accelerator-with-ultra-high-throughput-and-area-efficiency-for-fhe/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · 一种面向 FHE 的超高吞吐与面积高效的 NTT/INTT 加速器"
+    },
+    {
+      "title": "Annotating Slack Directly on Your Verilog: Fine-Grained RTL Timing Evaluation for Early Optimization",
+      "title_zh": "直接在 Verilog 上标注裕量：面向早期优化的细粒度 RTL 时序评估",
+      "url": "DAC/2024/racing-against-time-innovations-in-timing/annotating-slack-directly-on-your-verilog-fine-grained-rtl-timing-evaluation-for-early-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Racing Against Time: Innovations in Timing · 直接在 Verilog 上标注裕量：面向早期优化的细粒度 RTL 时序评估"
+    },
+    {
+      "title": "Arbitrary-size Multi-layer OARSMT RL Router Trained with Combinatorial Monte-Carlo Tree Search",
+      "title_zh": "以组合蒙特卡洛树搜索训练的任意尺寸多层 OARSMT 强化学习布线器",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/arbitrary-size-multi-layer-oarsmt-rl-router-trained-with-combinatorial-monte-carlo-tree-search/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · 以组合蒙特卡洛树搜索训练的任意尺寸多层 OARSMT 强化学习布线器"
+    },
+    {
+      "title": "Architectural Whispers: Robust Machine Learning Models Fingerprinting via Frequency Throttling Side-Channels",
+      "title_zh": "Architectural Whispers：利用频率降频侧信道指纹识别揭示机器学习模型",
+      "url": "DAC/2024/what-s-your-best-side/architectural-whispers-robust-machine-learning-models-fingerprinting-via-frequency-throttling-side-channels/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · What's Your Best Side? · Architectural Whispers：利用频率降频侧信道指纹识别揭示机器学习模型"
+    },
+    {
+      "title": "Artisan: Automated Operational Amplifier Design via Domain-specific Large Language Model",
+      "title_zh": "Artisan：通过领域专用大语言模型实现运算放大器自动化设计",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/artisan-automated-operational-amplifier-design-via-domain-specific-large-language-model/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · Artisan：通过领域专用大语言模型实现运算放大器自动化设计"
+    },
+    {
+      "title": "Auto-ISP: An Efficient Real-Time Automatic Hyperparameter Optimization Framework for ISP Hardware System",
+      "title_zh": "Auto-ISP：面向 ISP 硬件系统的高效实时自动超参数优化框架",
+      "url": "DAC/2024/optimizing-both-directions-better-ai-algorithm-for-systems-and-better-systems-for-ai/auto-isp-an-efficient-real-time-automatic-hyperparameter-optimization-framework-for-isp-hardware-system/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Optimizing Both Directions: Better AI Algorithm for Systems and Better Systems for AI · Auto-ISP：面向 ISP 硬件系统的高效实时自动超参数优化框架"
+    },
+    {
+      "title": "Automatically Fixing RTL Syntax Errors with Large Language Model",
+      "title_zh": "RTLFixer：利用大语言模型自动修复 RTL 语法错误",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/automatically-fixing-rtl-syntax-errors-with-large-language-model/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · RTLFixer：利用大语言模型自动修复 RTL 语法错误"
+    },
+    {
+      "title": "BNN-YEO: an efficient Bayesian Neural Network for yield estimation and optimization",
+      "title_zh": "BNN-YEO：一种用于良率估计与优化的高效贝叶斯神经网络",
+      "url": "DAC/2024/predict-and-optimize-from-yield-estimation-to-natural-language-layout-customization/bnn-yeo-an-efficient-bayesian-neural-network-for-yield-estimation-and-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Predict and Optimize: From Yield Estimation to Natural Language Layout Customization · BNN-YEO：一种用于良率估计与优化的高效贝叶斯神经网络"
+    },
+    {
+      "title": "Balloon-ZNS: Constructing High-Capacity and Low-Cost ZNS SSDs with Built-in Compression",
+      "title_zh": "Balloon-ZNS：构建内置压缩的高容量低成本 ZNS SSD",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/balloon-zns-constructing-high-capacity-and-low-cost-zns-ssds-with-built-in-compression/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · Balloon-ZNS：构建内置压缩的高容量低成本 ZNS SSD"
+    },
+    {
+      "title": "Beyond Conventional Defenses: Proactive and Adversarial-Resilient Hardware Malware Detection using Deep Reinforcement Learning",
+      "title_zh": "超越传统防御：基于深度强化学习的主动式且抗对抗攻击的硬件恶意软件检测",
+      "url": "DAC/2024/new-frontiers-in-hardware-security/beyond-conventional-defenses-proactive-and-adversarial-resilient-hardware-malware-detection-using-deep-reinforcement-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · New Frontiers in Hardware Security · 超越传统防御：基于深度强化学习的主动式且抗对抗攻击的硬件恶意软件检测"
+    },
+    {
+      "title": "Beyond Inference: Performance Analysis of DNN Server Overheads for Computer Vision",
+      "title_zh": "超越推理：面向计算机视觉的 DNN 服务器开销性能分析",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/beyond-inference-performance-analysis-of-dnn-server-overheads-for-computer-vision/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · 超越推理：面向计算机视觉的 DNN 服务器开销性能分析"
+    },
+    {
+      "title": "Binding Multi-bit Flip-flop Cells through Design and Technology Co-optimization",
+      "title_zh": "通过设计与工艺协同优化绑定多位触发器单元",
+      "url": "DAC/2024/powering-the-future-from-modeling-simulation-to-prediction/binding-multi-bit-flip-flop-cells-through-design-and-technology-co-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Powering the Future: From Modeling, Simulation to Prediction · 通过设计与工艺协同优化绑定多位触发器单元"
+    },
+    {
+      "title": "Bitwise Adaptive Early Termination in Hyperdimensional Computing Inference",
+      "title_zh": "超维计算推理中的按位自适应提前终止",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/bitwise-adaptive-early-termination-in-hyperdimensional-computing-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · 超维计算推理中的按位自适应提前终止"
+    },
+    {
+      "title": "Boolean Matching Reversible Circuits: Algorithm and Complexity",
+      "title_zh": "可逆电路的布尔匹配：算法与复杂度",
+      "url": "DAC/2024/quantum-real-problem-solver/boolean-matching-reversible-circuits-algorithm-and-complexity/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Quantum Real Problem Solver · 可逆电路的布尔匹配：算法与复杂度"
+    },
+    {
+      "title": "C-Nash: A Novel Ferroelectric Computing-in-Memory Architecture for Solving Mixed Strategy Nash Equilibrium",
+      "title_zh": "C-Nash：一种用于求解混合策略纳什均衡的新型铁电存内计算架构",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/c-nash-a-novel-ferroelectric-computing-in-memory-architecture-for-solving-mixed-strategy-nash-equilibrium/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · C-Nash：一种用于求解混合策略纳什均衡的新型铁电存内计算架构"
+    },
+    {
+      "title": "CAMO: Correlation-Aware Mask Optimization with Modulated Reinforcement Learning",
+      "title_zh": "CAMO：具有调制强化学习的相关性感知掩模优化",
+      "url": "DAC/2024/unveiling-precision-mastering-the-art-of-mask-manufacturing-and-hotspot-detection/camo-correlation-aware-mask-optimization-with-modulated-reinforcement-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Unveiling Precision: Mastering the Art of Mask Manufacturing and Hotspot Detection · CAMO：具有调制强化学习的相关性感知掩模优化"
+    },
+    {
+      "title": "CAMPER: Exploring the Potential of Content Addressable Memory for 3D Point Cloud Efficient Range Search",
+      "title_zh": "CAMPER：探索内容可寻址存储器在 3D 点云高效范围搜索中的潜力",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/camper-exploring-the-potential-of-content-addressable-memory-for-3d-point-cloud-efficient-range-search/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · CAMPER：探索内容可寻址存储器在 3D 点云高效范围搜索中的潜力"
+    },
+    {
+      "title": "CAP: A General Purpose Computation-in-memory with Content Addressable Processing Paradigm",
+      "title_zh": "CAP：一种采用内容可寻址处理范式的通用存内计算架构",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/cap-a-general-purpose-computation-in-memory-with-content-addressable-processing-paradigm/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · CAP：一种采用内容可寻址处理范式的通用存内计算架构"
+    },
+    {
+      "title": "CDA-GNN: A Chain-driven Accelerator for Efficient Asynchronous Graph Neural Network",
+      "title_zh": "CDA-GNN：一种面向高效异步图神经网络的链驱动加速器",
+      "url": "DAC/2024/charting-a-course-to-navigate-irregular-data-access-in-graph-neural-networks-and-beyond/cda-gnn-a-chain-driven-accelerator-for-efficient-asynchronous-graph-neural-network/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Charting a Course to Navigate Irregular Data Access in Graph Neural Networks and Beyond! · CDA-GNN：一种面向高效异步图神经网络的链驱动加速器"
+    },
+    {
+      "title": "CDLS: Constraint Driven Generative AI Framework for Analog Layout Synthesis",
+      "title_zh": "CDLS：面向模拟版图综合的约束驱动生成式 AI 框架",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/cdls-constraint-driven-generative-ai-framework-for-analog-layout-synthesis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · CDLS：面向模拟版图综合的约束驱动生成式 AI 框架"
+    },
+    {
+      "title": "CDS: An Anti-Aging Calibratable Digital Sensor for Detecting Multiple Types of Fault Injection Attacks",
+      "title_zh": "CDS：用于检测多种类型故障注入攻击的抗老化可校准数字传感器",
+      "url": "DAC/2024/new-frontiers-in-hardware-security/cds-an-anti-aging-calibratable-digital-sensor-for-detecting-multiple-types-of-fault-injection-attacks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · New Frontiers in Hardware Security · CDS：用于检测多种类型故障注入攻击的抗老化可校准数字传感器"
+    },
+    {
+      "title": "CEDAR: Computing-in-pixel Edge-aware Detection and Reconstruction Architecture for High-resolution 3D Imaging",
+      "title_zh": "CEDAR：面向高分辨率 3D 成像的像素内计算边缘感知检测与重建架构",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/cedar-computing-in-pixel-edge-aware-detection-and-reconstruction-architecture-for-high-resolution-3d-imaging/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · CEDAR：面向高分辨率 3D 成像的像素内计算边缘感知检测与重建架构"
+    },
+    {
+      "title": "CFTCG: Test Case Generation for Simulink Model through Code Based Fuzzing",
+      "title_zh": "CFTCG：通过基于代码的模糊测试为 Simulink 模型生成测试用例",
+      "url": "DAC/2024/learn-and-fuzz/cftcg-test-case-generation-for-simulink-model-through-code-based-fuzzing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Learn and Fuzz! · CFTCG：通过基于代码的模糊测试为 Simulink 模型生成测试用例"
+    },
+    {
+      "title": "CLUMAP: Clustered Mapper for CGRAs with Predication",
+      "title_zh": "CLUMAP：面向支持谓词执行的 CGRA 的簇化映射器",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/clumap-clustered-mapper-for-cgras-with-predication/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · CLUMAP：面向支持谓词执行的 CGRA 的簇化映射器"
+    },
+    {
+      "title": "CSTrans-OPU: An FPGA-based Overlay Processor with Full Compilation for Transformer Networks via Sparsity Exploration",
+      "title_zh": "CSTrans-OPU：一种基于 FPGA 的、通过稀疏性探索为 Transformer 网络提供完整编译的覆盖处理器",
+      "url": "DAC/2024/efficient-acceleration-strategies-for-transformers-from-token-similarity-to-weight-sparsity/cstrans-opu-an-fpga-based-overlay-processor-with-full-compilation-for-transformer-networks-via-sparsity-exploration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Efficient Acceleration Strategies for Transformers: From Token Similarity to Weight Sparsity · CSTrans-OPU：一种基于 FPGA 的、通过稀疏性探索为 Transformer 网络提供完整编译的覆盖处理器"
+    },
+    {
+      "title": "Cache-aware Task Decomposition for Efficient Intermittent Computing Systems",
+      "title_zh": "面向高效间歇计算系统的缓存感知任务分解",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/cache-aware-task-decomposition-for-efficient-intermittent-computing-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · 面向高效间歇计算系统的缓存感知任务分解"
+    },
+    {
+      "title": "ChatCPU: An Agile CPU Design and Verification Platform with LLM",
+      "title_zh": "ChatCPU：一个基于 LLM 的敏捷 CPU 设计与验证平台",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/chatcpu-an-agile-cpu-design-and-verification-platform-with-llm/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · ChatCPU：一个基于 LLM 的敏捷 CPU 设计与验证平台"
+    },
+    {
+      "title": "ChatPattern: Layout Pattern Customization via Natural Language",
+      "title_zh": "ChatPattern：通过自然语言实现版图图形定制",
+      "url": "DAC/2024/predict-and-optimize-from-yield-estimation-to-natural-language-layout-customization/chatpattern-layout-pattern-customization-via-natural-language/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Predict and Optimize: From Yield Estimation to Natural Language Layout Customization · ChatPattern：通过自然语言实现版图图形定制"
+    },
+    {
+      "title": "Chiplever: Towards Effortless Extension of Chiplet-based System for Fully Homomorphic Encryption",
+      "title_zh": "Chiplever：面向全同态加密的芯粒系统便捷扩展",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/chiplever-towards-effortless-extension-of-chiplet-based-system-for-fhe/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · Chiplever：面向全同态加密的芯粒系统便捷扩展"
+    },
+    {
+      "title": "CircuitVAE: Efficient and Scalable Latent Circuit Optimization",
+      "title_zh": "CircuitVAE：高效且可扩展的隐空间电路优化",
+      "url": "DAC/2024/hls-emerging-techniques-for-synthesis/circuitvae-efficient-and-scalable-latent-circuit-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · HLS & Emerging Techniques for Synthesis · CircuitVAE：高效且可扩展的隐空间电路优化"
+    },
+    {
+      "title": "Co-Via: A Video Frame Interpolation Accelerator Exploiting Codec Information Reuse",
+      "title_zh": "Co-Via：一种复用编解码器信息的视频帧插值加速器",
+      "url": "DAC/2024/charting-a-course-to-navigate-irregular-data-access-in-graph-neural-networks-and-beyond/co-via-a-video-frame-interpolation-accelerator-exploiting-codec-information-reuse/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Charting a Course to Navigate Irregular Data Access in Graph Neural Networks and Beyond! · Co-Via：一种复用编解码器信息的视频帧插值加速器"
+    },
+    {
+      "title": "Combining Parameterized Pulses and Contextual Subspace for More Practical VQE",
+      "title_zh": "结合参数化脉冲与上下文子空间以实现更实用的 VQE",
+      "url": "DAC/2024/quantum-real-problem-solver/combining-parameterized-pulses-and-contextual-subspace-for-more-practical-vqe/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Quantum Real Problem Solver · 结合参数化脉冲与上下文子空间以实现更实用的 VQE"
+    },
+    {
+      "title": "Compact and Efficient CAM Architecture through Combinatorial Encoding and Self- Terminating Searching for In-Memory-Searching Accelerator",
+      "title_zh": "通过组合编码与自终止搜索实现面向存内搜索加速器的紧凑高效 CAM 架构",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/compact-and-efficient-cam-architecture-through-combinatorial-encoding-and-self-terminating-searching-for-in-memory-searching-accelerator/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · 通过组合编码与自终止搜索实现面向存内搜索加速器的紧凑高效 CAM 架构"
+    },
+    {
+      "title": "Conclave - Secure and Robust Cooperative Perception for Connected Autonomous Vehicle Using Authenticated Consensus and Trust Scoring",
+      "title_zh": "CONClave：面向 CAV 的安全鲁棒协同感知——基于认证共识与信任评分",
+      "url": "DAC/2024/challenging-the-autonomy-challenges/conclave-secure-and-robust-cooperative-perception-for-connected-autonomous-vehicle-using-authenticated-consensus-and-trust-scoring/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Challenging the Autonomy Challenges · CONClave：面向 CAV 的安全鲁棒协同感知——基于认证共识与信任评分"
+    },
+    {
+      "title": "Concurrent Detailed Routing with Pin Pattern Re-generation for Ultimate Pin Access Optimization",
+      "title_zh": "面向极致引脚接入优化的引脚图案再生成并发详细布线",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/concurrent-detailed-routing-with-pin-pattern-re-generation-for-ultimate-pin-access-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · 面向极致引脚接入优化的引脚图案再生成并发详细布线"
+    },
+    {
+      "title": "Conjuring: Leaking Control Flow via Speculative Fetch Attacks",
+      "title_zh": "Conjuring：通过推测取指攻击泄露控制流",
+      "url": "DAC/2024/what-s-your-best-side/conjuring-leaking-control-flow-via-speculative-fetch-attacks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · What's Your Best Side? · Conjuring：通过推测取指攻击泄露控制流"
+    },
+    {
+      "title": "Control Flow Divergence Optimization by Exploiting Tensor Cores",
+      "title_zh": "利用 Tensor Core 优化控制流发散",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/control-flow-divergence-optimization-by-exploiting-tensor-cores/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · 利用 Tensor Core 优化控制流发散"
+    },
+    {
+      "title": "Crop: An Analytical Cost Model for Cross-Platform Performance Prediction of Tensor Programs",
+      "title_zh": "Crop：面向张量程序跨平台性能预测的解析代价模型",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/crop-an-analytical-cost-model-for-cross-platform-performance-prediction-of-tensor-programs/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · Crop：面向张量程序跨平台性能预测的解析代价模型"
+    },
+    {
+      "title": "Cross-Layer Exploration and Chip Demonstration of In-Sensor Computing for Large-Area Applications with Differential-Frame ROM-Based Compute-In-Memory",
+      "title_zh": "面向大面积应用的在传感器内计算：基于差分帧 ROM 存内计算的跨层探索与芯片验证",
+      "url": "DAC/2024/memories-are-smarter-than-ever-before/cross-layer-exploration-and-chip-demonstration-of-in-sensor-computing-for-large-area-applications-with-differential-frame-rom-based-compute-in-memory/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Are Smarter than Ever Before · 面向大面积应用的在传感器内计算：基于差分帧 ROM 存内计算的跨层探索与芯片验证"
+    },
+    {
+      "title": "Cross-Layer Reliability Evaluation and Efficient Hardening of Large Vision Transformers Models",
+      "title_zh": "大规模视觉 Transformer 模型的跨层可靠性评估与高效加固",
+      "url": "DAC/2024/challenging-the-autonomy-challenges/cross-layer-reliability-evaluation-and-efficient-hardening-of-large-vision-transformers-models/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Challenging the Autonomy Challenges · 大规模视觉 Transformer 模型的跨层可靠性评估与高效加固"
+    },
+    {
+      "title": "DACPara: A Divide-and-Conquer Parallel Approach for High-Quality Logic Rewriting in Large-Scale Circuits",
+      "title_zh": "DACPara：面向大规模电路高质量逻辑重写的分治并行方法",
+      "url": "DAC/2024/advanced-logic-synthesis-improving-runtime-and-quality/dacpara-a-divide-and-conquer-parallel-approach-for-high-quality-logic-rewriting-in-large-scale-circuits/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced Logic Synthesis - Improving Runtime and Quality · DACPara：面向大规模电路高质量逻辑重写的分治并行方法"
+    },
+    {
+      "title": "DEFA: Efficient Deformable Attention Acceleration via Pruning-Assisted Grid-Sampling and Multi-Scale Parallel Processing",
+      "title_zh": "DEFA：通过剪枝辅助的网格采样与多尺度并行处理实现高效可变形注意力加速",
+      "url": "DAC/2024/charting-a-course-to-navigate-irregular-data-access-in-graph-neural-networks-and-beyond/defa-efficient-deformable-attention-acceleration-via-pruning-assisted-grid-sampling-and-multi-scale-parallel-processing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Charting a Course to Navigate Irregular Data Access in Graph Neural Networks and Beyond! · DEFA：通过剪枝辅助的网格采样与多尺度并行处理实现高效可变形注意力加速"
+    },
+    {
+      "title": "DGR: Differentiable Global Router",
+      "title_zh": "DGR：可微全局布线器",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/dgr-differentiable-global-router/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · DGR：可微全局布线器"
+    },
+    {
+      "title": "DH-TRNG: A Dynamic Hybrid TRNG with Ultra-High Throughput and Area-Energy Efficiency",
+      "title_zh": "DH-TRNG：一种兼具超高吞吐与面积-能效的动态混合 TRNG",
+      "url": "DAC/2024/hardware-security-primitives/dh-trng-a-dynamic-hybrid-trng-with-ultra-high-throughput-and-area-energy-efficiency/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · DH-TRNG：一种兼具超高吞吐与面积-能效的动态混合 TRNG"
+    },
+    {
+      "title": "DL2Fence: Integrating Deep Learning and Frame Fusion for Enhanced Detection and Localization of Refined Denial-of-Service in Large-Scale NoCs",
+      "title_zh": "DL2Fence：融合深度学习与帧融合，增强大规模 NoC 中精细化拒绝服务攻击的检测与定位",
+      "url": "DAC/2024/attacks-and-defenses-at-microarchitecture-level-and-beyond/dl2fence-integrating-deep-learning-and-frame-fusion-for-enhanced-detection-and-localization-of-refined-denial-of-service-in-large-scale-nocs/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Attacks and Defenses at Microarchitecture Level and Beyond · DL2Fence：融合深度学习与帧融合，增强大规模 NoC 中精细化拒绝服务攻击的检测与定位"
+    },
+    {
+      "title": "DNN-Defender: A Victim-Focused In-DRAM Defense Mechanism for Taming Adversarial Weight Attack on DNNs",
+      "title_zh": "DNN-Defender：一种面向受害者的 DRAM 内防御机制，用于抑制针对 DNN 的对抗性权重攻击",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/dnn-defender-a-victim-focused-in-dram-defense-mechanism-for-taming-adversarial-weight-attack-on-dnns/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · DNN-Defender：一种面向受害者的 DRAM 内防御机制，用于抑制针对 DNN 的对抗性权重攻击"
+    },
+    {
+      "title": "Data is all you need: Finetuning LLMs for chip design via an automated design-data augmentation framework",
+      "title_zh": "数据即所需：通过自动化设计数据增强框架微调 LLM 以实现芯片设计",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/data-is-all-you-need-finetuning-llms-for-chip-design-via-an-automated-design-data-augmentation-framework/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · 数据即所需：通过自动化设计数据增强框架微调 LLM 以实现芯片设计"
+    },
+    {
+      "title": "Data-Efficient Conformalized Interval Prediction of Minimum Operating Voltage Capturing Process Variations",
+      "title_zh": "面向工艺变化、数据高效的最小工作电压共形化区间预测",
+      "url": "DAC/2024/advanced-in-silicon-lifecycle-management-test/data-efficient-conformalized-interval-prediction-of-minimum-operating-voltage-capturing-process-variations/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced in Silicon Lifecycle Management & Test · 面向工艺变化、数据高效的最小工作电压共形化区间预测"
+    },
+    {
+      "title": "Data-driven HLS optimization for reconfigurable accelerators",
+      "title_zh": "面向可重构加速器的数据驱动 HLS 优化",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/data-driven-hls-optimization-for-reconfigurable-accelerators/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · 面向可重构加速器的数据驱动 HLS 优化"
+    },
+    {
+      "title": "Deep Harmonic Finesse: Signal Separation in Wearable Systems with Limited Data",
+      "title_zh": "Deep Harmonic Finesse：有限数据下可穿戴系统中的信号分离",
+      "url": "DAC/2024/empowering-edge-intelligence-when-iot-devices-meet-ai/deep-harmonic-finesse-signal-separation-in-wearable-systems-with-limited-data/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Empowering Edge Intelligence: When IoT Devices Meet AI · Deep Harmonic Finesse：有限数据下可穿戴系统中的信号分离"
+    },
+    {
+      "title": "Deep Reinforcement Learning based Online Scheduling Policy for Deep Neural Network Multi-Tenant Multi-Accelerator Systems",
+      "title_zh": "面向深度神经网络多租户多加速器系统的基于深度强化学习的在线调度策略",
+      "url": "DAC/2024/complexity-matters-scheduling-and-accelerating-data-structures-in-dnns/a-deep-reinforcement-learning-based-online-scheduling-policy-for-deep-neural-network-multi-tenant-multi-accelerator-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Complexity Matters: Scheduling and Accelerating Data Structures in DNNs · 面向深度神经网络多租户多加速器系统的基于深度强化学习的在线调度策略"
+    },
+    {
+      "title": "Deep Reorganization: Retaining Residuals in TinyML",
+      "title_zh": "深度重组：在 TinyML 中保留残差连接",
+      "url": "DAC/2024/do-more-with-less-optimizing-ai-models-for-inference-efficiencies/deep-reorganization-retaining-residuals-in-tinyml/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Do-More-with-Less: Optimizing AI Models for Inference Efficiencies · 深度重组：在 TinyML 中保留残差连接"
+    },
+    {
+      "title": "DeepRIoT: Continuous Integration and Deployment Of Robotic-IoT Applications",
+      "title_zh": "DeepRIoT：机器人 IoT 应用的持续集成与持续部署",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/deepriot-continuous-integration-and-deployment-of-robotic-iot-applications/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · DeepRIoT：机器人 IoT 应用的持续集成与持续部署"
+    },
+    {
+      "title": "Defending against Adversarial Patches using Dimensionality Reduction",
+      "title_zh": "利用降维防御对抗补丁攻击",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/defending-against-adversarial-patches-using-dimensionality-reduction/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · 利用降维防御对抗补丁攻击"
+    },
+    {
+      "title": "Design of a Quantum Walk Circuit to Solve the Subset-sum Problem",
+      "title_zh": "求解子集和问题的量子行走电路设计",
+      "url": "DAC/2024/quantum-real-problem-solver/design-of-a-quantum-walk-circuit-to-solve-the-subset-sum-problem/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Quantum Real Problem Solver · 求解子集和问题的量子行走电路设计"
+    },
+    {
+      "title": "Digital CIM with Noisy SRAM Bit: A Compact Clustered Annealer for Large-Scale Combinatorial Optimization",
+      "title_zh": "采用含噪 SRAM 位的数字存内计算：面向大规模组合优化的紧凑型聚类退火器",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/digital-cim-with-noisy-sram-bit-a-compact-clustered-annealer-for-large-scale-combinatorial-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · 采用含噪 SRAM 位的数字存内计算：面向大规模组合优化的紧凑型聚类退火器"
+    },
+    {
+      "title": "Disentangle, Align and Generalize: Learning A Timing Predictor from Different Technology Nodes",
+      "title_zh": "解耦、对齐与泛化：从不同工艺节点学习时序预测器",
+      "url": "DAC/2024/racing-against-time-innovations-in-timing/disentangle-align-and-generalize-learning-a-timing-predictor-from-different-technology-nodes/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Racing Against Time: Innovations in Timing · 解耦、对齐与泛化：从不同工艺节点学习时序预测器"
+    },
+    {
+      "title": "Double-Win NAS: Towards Deep-to-Shallow Transformable Neural Architecture Search for Intelligent Embedded Systems",
+      "title_zh": "Double-Win NAS：面向智能嵌入式系统的深度到浅层可变换神经架构搜索",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/double-win-nas-towards-deep-to-shallow-transformable-neural-architecture-search-for-intelligent-embedded-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · Double-Win NAS：面向智能嵌入式系统的深度到浅层可变换神经架构搜索"
+    },
+    {
+      "title": "Drift: Leveraging Distribution-based Dynamic Precision Quantization for Efficient Deep Neural Network Acceleration",
+      "title_zh": "Drift：利用基于分布的动态精度量化实现高效深度神经网络加速",
+      "url": "DAC/2024/it-s-not-8b-retro-gaming-it-s-state-of-the-art-architectures-using-quantization-sparsity-and-compression/drift-leveraging-distribution-based-dynamic-precision-quantization-for-efficient-deep-neural-network-acceleration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · It's Not 8b Retro-Gaming, It's State-Of-The-Art Architectures Using Quantization, Sparsity, and Compression! · Drift：利用基于分布的动态精度量化实现高效深度神经网络加速"
+    },
+    {
+      "title": "Duet: A Collaborative User Driven Recommendation System for Edge Devices",
+      "title_zh": "Duet：一种面向边缘设备的协同用户驱动推荐系统",
+      "url": "DAC/2024/edgevolution-transforming-edge-computing-paradigms/duet-a-collaborative-user-driven-recommendation-system-for-edge-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Edgevolution: Transforming Edge Computing Paradigms · Duet：一种面向边缘设备的协同用户驱动推荐系统"
+    },
+    {
+      "title": "DySpMM: From Fix to Dynamic for Sparse Matrix-Matrix Multiplication Accelerators",
+      "title_zh": "DySpMM：稀疏矩阵乘法加速器从固定配置走向动态设计",
+      "url": "DAC/2024/it-s-not-8b-retro-gaming-it-s-state-of-the-art-architectures-using-quantization-sparsity-and-compression/dyspmm-from-fix-to-dynamic-for-sparse-matrix-matrix-multiplication-accelerators/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · It's Not 8b Retro-Gaming, It's State-Of-The-Art Architectures Using Quantization, Sparsity, and Compression! · DySpMM：稀疏矩阵乘法加速器从固定配置走向动态设计"
+    },
+    {
+      "title": "Dyn-Bitpool: A Two-sided Sparse CIM Accelerator Featuring a Balanced Workload Scheme and High CIM Macro Utilization",
+      "title_zh": "Dyn-Bitpool：一种具备均衡负载方案与高 CIM 宏利用率的双侧稀疏 CIM 加速器",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/dyn-bitpool-a-two-sided-sparse-cim-accelerator-featuring-a-balanced-workload-scheme-and-high-cim-macro-utilization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · Dyn-Bitpool：一种具备均衡负载方案与高 CIM 宏利用率的双侧稀疏 CIM 加速器"
+    },
+    {
+      "title": "E-DGCN: An Efficient Architecture Design for Accelerating Dynamic Graph Convolutional Network (DGCN) Inference",
+      "title_zh": "E-DGCN：一种面向动态图卷积网络（DGCN）推理的高效硬件加速器设计",
+      "url": "DAC/2024/complexity-matters-scheduling-and-accelerating-data-structures-in-dnns/e-dgcn-an-efficient-architecture-design-for-accelerating-dynamic-graph-convolutional-network-dgcn-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Complexity Matters: Scheduling and Accelerating Data Structures in DNNs · E-DGCN：一种面向动态图卷积网络（DGCN）推理的高效硬件加速器设计"
+    },
+    {
+      "title": "E-Syn: E-Graph Rewriting with Technology-Aware Cost Functions for Logic Synthesis",
+      "title_zh": "E-Syn：面向逻辑综合的带工艺感知代价函数的 E-图重写",
+      "url": "DAC/2024/advanced-logic-synthesis-improving-runtime-and-quality/e-syn-e-graph-rewriting-with-technology-aware-cost-functions-for-logic-synthesis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced Logic Synthesis - Improving Runtime and Quality · E-Syn：面向逻辑综合的带工艺感知代价函数的 E-图重写"
+    },
+    {
+      "title": "EDGE-LLM: Enabling Efficient Large Language Model Adaptation on Edge Devices via Layerwise Unified Compression and Adaptive Layer Tuning & Voting",
+      "title_zh": "EDGE-LLM：通过逐层统一压缩与自适应层调优及投票实现边缘设备上高效的大语言模型适配",
+      "url": "DAC/2024/the-next-step-to-efficient-ai-number-formats-quantization-and-beyond/edge-llm-enabling-efficient-large-language-model-adaptation-on-edge-devices-via-unified-compression-and-adaptive-layer-voting/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · The Next Step to Efficient AI: Number Formats, Quantization and Beyond · EDGE-LLM：通过逐层统一压缩与自适应层调优及投票实现边缘设备上高效的大语言模型适配"
+    },
+    {
+      "title": "EGMA: Enhancing Data Reuse and Workload Balancing in Message Passing GNN Acceleration via Gram Matrix Optimization",
+      "title_zh": "EGMA：通过 Gram 矩阵优化提升消息传递式 GNN 加速中的数据复用与负载均衡",
+      "url": "DAC/2024/complexity-matters-scheduling-and-accelerating-data-structures-in-dnns/egma-enhancing-data-reuse-and-workload-balancing-in-message-passing-gnn-acceleration-via-gram-matrix-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Complexity Matters: Scheduling and Accelerating Data Structures in DNNs · EGMA：通过 Gram 矩阵优化提升消息传递式 GNN 加速中的数据复用与负载均衡"
+    },
+    {
+      "title": "EMOGen: Enhancing Mask Optimization via Pattern Generation",
+      "title_zh": "EMOGen：通过图样生成增强掩模优化",
+      "url": "DAC/2024/unveiling-precision-mastering-the-art-of-mask-manufacturing-and-hotspot-detection/emogen-enhancing-mask-optimization-via-pattern-generation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Unveiling Precision: Mastering the Art of Mask Manufacturing and Hotspot Detection · EMOGen：通过图样生成增强掩模优化"
+    },
+    {
+      "title": "EOS: An Energy-Oriented Attack Framework for Spiking Neural Networks",
+      "title_zh": "EOS：面向脉冲神经网络的能耗导向攻击框架",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/eos-an-energy-oriented-attack-framework-for-spiking-neural-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · EOS：面向脉冲神经网络的能耗导向攻击框架"
+    },
+    {
+      "title": "EPIM: Efficient Processing-In-Memory Accelerators based on Epitome",
+      "title_zh": "EPIM：基于 Epitome 的高效存内计算（PIM）加速器",
+      "url": "DAC/2024/empowering-edge-intelligence-when-iot-devices-meet-ai/epim-efficient-processing-in-memory-accelerators-based-on-epitome/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Empowering Edge Intelligence: When IoT Devices Meet AI · EPIM：基于 Epitome 的高效存内计算（PIM）加速器"
+    },
+    {
+      "title": "EVDMARL: Efficient Value Decomposition-based Multi-Agent Reinforcement Learning with Domain-Randomization for Complex Analog Circuit Design Migration",
+      "title_zh": "EVDMARL：面向复杂模拟电路设计迁移的、基于值分解的高效多智能体强化学习与领域随机化",
+      "url": "DAC/2024/ai-for-analog-synthesis/evdmarl-efficient-value-decomposition-based-multi-agent-reinforcement-learning-with-domain-randomization-for-complex-analog-circuit-design-migration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI for Analog Synthesis · EVDMARL：面向复杂模拟电路设计迁移的、基于值分解的高效多智能体强化学习与领域随机化"
+    },
+    {
+      "title": "EasyACIM: An End-to-End Automated Analog CIM with Synthesizable Architecture and Agile Design Space Exploration",
+      "title_zh": "EasyACIM：可综合架构与敏捷设计空间探索的端到端自动模拟 CIM",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/easyacim-an-end-to-end-automated-analog-cim-with-synthesizable-architecture-and-agile-design-space-exploration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · EasyACIM：可综合架构与敏捷设计空间探索的端到端自动模拟 CIM"
+    },
+    {
+      "title": "EdGeo: A Physics-guided Generative AI Toolkit for Geophysical Monitoring on Edge Devices",
+      "title_zh": "EdGeo：一种面向边缘设备地球物理监测的物理引导生成式 AI 工具包",
+      "url": "DAC/2024/edgevolution-transforming-edge-computing-paradigms/edgeo-a-physics-guided-generative-ai-toolkit-for-geophysical-monitoring-on-edge-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Edgevolution: Transforming Edge Computing Paradigms · EdGeo：一种面向边缘设备地球物理监测的物理引导生成式 AI 工具包"
+    },
+    {
+      "title": "Effective Quantum Resource Optimization via Circuit Resizing in BQSKit",
+      "title_zh": "通过 BQSKit 中的电路重定尺寸实现有效的量子资源优化",
+      "url": "DAC/2024/fix-quantum-errors-to-win-bqskits/effective-quantum-resource-optimization-via-circuit-resizing-in-bqskit/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Fix Quantum Errors to Win BQSKits · 通过 BQSKit 中的电路重定尺寸实现有效的量子资源优化"
+    },
+    {
+      "title": "Effectively Sanitizing Embedded Operating Systems",
+      "title_zh": "有效地对嵌入式操作系统进行净化检测",
+      "url": "DAC/2024/look-both-ways-before-you-cross/effectively-sanitizing-embedded-operating-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Look Both Ways Before You Cross\" · 有效地对嵌入式操作系统进行净化检测"
+    },
+    {
+      "title": "Efficient Approximate Decomposition Solver using Ising Model",
+      "title_zh": "基于 Ising 模型的高效近似分解求解器",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/efficient-approximate-decomposition-solver-using-ising-model/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · 基于 Ising 模型的高效近似分解求解器"
+    },
+    {
+      "title": "Efficient Bilevel Source Mask Optimization",
+      "title_zh": "高效的双层源掩模优化",
+      "url": "DAC/2024/unveiling-precision-mastering-the-art-of-mask-manufacturing-and-hotspot-detection/efficient-bilevel-source-mask-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Unveiling Precision: Mastering the Art of Mask Manufacturing and Hotspot Detection · 高效的双层源掩模优化"
+    },
+    {
+      "title": "Efficient Code Generation for Data-Intensive Simulink Models via Redundancy Elimination",
+      "title_zh": "通过冗余消除实现数据密集型 Simulink 模型的高效代码生成",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/efficient-code-generation-for-data-intensive-simulink-models-via-redundancy-elimination/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · 通过冗余消除实现数据密集型 Simulink 模型的高效代码生成"
+    },
+    {
+      "title": "Efficient Equivalence Checking of Nonlinear Analog Circuits using Gradient Ascent",
+      "title_zh": "利用梯度上升的非线性模拟电路高效等价性检查",
+      "url": "DAC/2024/analog-design-verification-and-layout-synthesis-rethought/efficient-equivalence-checking-of-nonlinear-analog-circuits-using-gradient-ascent/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Analog Design Verification and Layout Synthesis Rethought · 利用梯度上升的非线性模拟电路高效等价性检查"
+    },
+    {
+      "title": "Efficient ILT via Multigrid-Schwartz Method",
+      "title_zh": "通过多重网格-Schwartz 方法实现高效 ILT",
+      "url": "DAC/2024/unveiling-precision-mastering-the-art-of-mask-manufacturing-and-hotspot-detection/efficient-ilt-via-multigrid-schwartz-method/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Unveiling Precision: Mastering the Art of Mask Manufacturing and Hotspot Detection · 通过多重网格-Schwartz 方法实现高效 ILT"
+    },
+    {
+      "title": "Efficient Memory Integration: MRAM-SRAM Hybrid Accelerator for Sparse On-Device Learning",
+      "title_zh": "高效内存集成：面向稀疏端侧学习的 MRAM-SRAM 混合加速器",
+      "url": "DAC/2024/where-processing-in-memory-fits-best-in-the-system/efficient-memory-integration-mram-sram-hybrid-accelerator-for-sparse-on-device-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Processing-in-Memory Fits Best in the System · 高效内存集成：面向稀疏端侧学习的 MRAM-SRAM 混合加速器"
+    },
+    {
+      "title": "Efficient Open Modification Spectral Library Searching in High-Dimensional Space with Multi-Level-Cell Memory",
+      "title_zh": "基于多值单元存储器的高维空间高效开放式修饰谱库检索",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/efficient-open-modification-spectral-library-searching-in-high-dimensional-space-with-multi-level-cell-memory/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · 基于多值单元存储器的高维空间高效开放式修饰谱库检索"
+    },
+    {
+      "title": "ElasticZRAM: Revisiting ZRAM for Swapping on Mobile Devices",
+      "title_zh": "ElasticZRAM：面向移动设备交换的 ZRAM 再探索",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/elasticzram-revisiting-zram-for-swapping-on-mobile-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · ElasticZRAM：面向移动设备交换的 ZRAM 再探索"
+    },
+    {
+      "title": "EnTurbo: Accelerate Confidential Serverless Computing via Parallelizing Enclave Startup Procedure",
+      "title_zh": "EnTurbo：通过并行化飞地启动流程加速机密无服务器计算",
+      "url": "DAC/2024/attacks-and-defenses-at-microarchitecture-level-and-beyond/enturbo-accelerate-confidential-serverless-computing-via-parallelizing-enclave-startup-procedure/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Attacks and Defenses at Microarchitecture Level and Beyond · EnTurbo：通过并行化飞地启动流程加速机密无服务器计算"
+    },
+    {
+      "title": "Enabling Low Latency for ECQF based Flow Aggregation Scheduling in Time-Sensitive Networking",
+      "title_zh": "在时间敏感网络中实现基于 ECQF 的流聚合调度的低延迟",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/enabling-low-latency-for-ecqf-based-flow-aggregation-scheduling-in-time-sensitive-networking/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · 在时间敏感网络中实现基于 ECQF 的流聚合调度的低延迟"
+    },
+    {
+      "title": "Enabling Multi-Tensor Fused Dataflow for Transformer Models on Spatial Accelerators",
+      "title_zh": "实现空间加速器上 Transformer 模型的多张量算子融合",
+      "url": "DAC/2024/optimizing-both-directions-better-ai-algorithm-for-systems-and-better-systems-for-ai/enabling-multi-tensor-fused-dataflow-for-transformer-models-on-spatial-accelerators/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Optimizing Both Directions: Better AI Algorithm for Systems and Better Systems for AI · 实现空间加速器上 Transformer 模型的多张量算子融合"
+    },
+    {
+      "title": "Enabling On-Device Self-Supervised LLM Personalization with Selective Synthetic Data",
+      "title_zh": "以自监督数据选择与合成实现端侧大语言模型（LLM）个性化",
+      "url": "DAC/2024/edgevolution-transforming-edge-computing-paradigms/enabling-on-device-self-supervised-llm-personalization-with-selective-synthetic-data/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Edgevolution: Transforming Edge Computing Paradigms · 以自监督数据选择与合成实现端侧大语言模型（LLM）个性化"
+    },
+    {
+      "title": "Energy Efficient Dual Designs of FeFET-Based Analog In-Memory Computing with Inherent Shift-Add Capability",
+      "title_zh": "具有固有移位累加能力的 FeFET 模拟存内计算的高能效双设计",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/energy-efficient-dual-designs-of-fefet-based-analog-in-memory-computing-with-inherent-shift-add-capability/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · 具有固有移位累加能力的 FeFET 模拟存内计算的高能效双设计"
+    },
+    {
+      "title": "Energy-efficient SNN Architecture using 3nm FinFET Multiport SRAM-based CIM with Online Learning",
+      "title_zh": "ESAM：采用 3nm FinFET 多端口 SRAM 存内计算并支持在线学习的高能效 SNN 架构",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/energy-efficient-snn-architecture-using-3nm-finfet-multiport-sram-based-cim-with-online-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · ESAM：采用 3nm FinFET 多端口 SRAM 存内计算并支持在线学习的高能效 SNN 架构"
+    },
+    {
+      "title": "Engineering an Efficient Preprocessor for Model Counting",
+      "title_zh": "面向模型计数的工程化高效预处理器",
+      "url": "DAC/2024/verified-visions-new-frontiers-in-formal-assurance/engineering-an-efficient-preprocessor-for-model-counting/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Verified Visions: New Frontiers in Formal Assurance · 面向模型计数的工程化高效预处理器"
+    },
+    {
+      "title": "Enhancing 3-D Random Walk Capacitance Solver with Analytic Surface Green’s Functions of Transition Cubes",
+      "title_zh": "利用过渡立方体的解析表面格林函数增强三维随机游走电容求解器",
+      "url": "DAC/2024/analog-design-verification-and-layout-synthesis-rethought/enhancing-3-d-random-walk-capacitance-solver-with-analytic-surface-green-s-functions-of-transition-cubes/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Analog Design Verification and Layout Synthesis Rethought · 利用过渡立方体的解析表面格林函数增强三维随机游走电容求解器"
+    },
+    {
+      "title": "Ev-Edge: Efficient Execution of Event-based Vision Algorithms on Commodity Edge Platforms",
+      "title_zh": "Ev-Edge：在商用边缘平台上高效执行基于事件的视觉算法",
+      "url": "DAC/2024/challenging-the-autonomy-challenges/ev-edge-efficient-execution-of-event-based-vision-algorithms-on-commodity-edge-platforms/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Challenging the Autonomy Challenges · Ev-Edge：在商用边缘平台上高效执行基于事件的视觉算法"
+    },
+    {
+      "title": "Evaluating the Security of Logic Locking on Deep Neural Networks",
+      "title_zh": "评估深度神经网络上逻辑锁定的安全性",
+      "url": "DAC/2024/new-frontiers-in-hardware-security/evaluating-the-security-of-logic-locking-on-deep-neural-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · New Frontiers in Hardware Security · 评估深度神经网络上逻辑锁定的安全性"
+    },
+    {
+      "title": "Every Failure Is A Lesson: Utilizing All Failure Samples To Deliver Tuning-Free Efficient Yield Evaluation",
+      "title_zh": "每一次失败都是一课：利用全部失败样本实现免调优的高效良率评估",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/every-failure-is-a-lesson-utilizing-all-failure-samples-to-deliver-tuning-free-efficient-yield-evaluation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · 每一次失败都是一课：利用全部失败样本实现免调优的高效良率评估"
+    },
+    {
+      "title": "Execution Sequence Optimization for Processing In-Memory using Parallel Data Preparation",
+      "title_zh": "利用并行数据准备的存内处理执行序列优化",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/execution-sequence-optimization-for-processing-in-memory-using-parallel-data-preparation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · 利用并行数据准备的存内处理执行序列优化"
+    },
+    {
+      "title": "Explainable Fuzzy Neural Network with Multi-Fidelity Reinforcement Learning for Micro-Architecture Design Space Exploration",
+      "title_zh": "面向微架构设计空间探索的可解释模糊神经网络与多保真度强化学习",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/explainable-fuzzy-neural-network-with-multi-fidelity-reinforcement-learning-for-micro-architecture-design-space-exploration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · 面向微架构设计空间探索的可解释模糊神经网络与多保真度强化学习"
+    },
+    {
+      "title": "FCM: Wire Cutting For Fusion Reduction in Measurement-based Quantum Computing",
+      "title_zh": "FCM：面向基于测量的量子计算的融合感知线路切割方法",
+      "url": "DAC/2024/fix-quantum-errors-to-win-bqskits/fcm-wire-cutting-for-fusion-reduction-in-measurement-based-quantum-computing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Fix Quantum Errors to Win BQSKits · FCM：面向基于测量的量子计算的融合感知线路切割方法"
+    },
+    {
+      "title": "FDCA: Fine-grained Digital-CIM based CNN Accelerator with Hybrid Quantization and Weight-Stationary Dataflow",
+      "title_zh": "FDCA：基于细粒度数字 CIM 的混合量化与权重驻留数据流 CNN 加速器",
+      "url": "DAC/2024/memories-have-a-mind-of-their-own/fdca-fine-grained-digital-cim-based-cnn-accelerator-with-hybrid-quantization-and-weight-stationary-dataflow/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Have a Mind of Their Own · FDCA：基于细粒度数字 CIM 的混合量化与权重驻留数据流 CNN 加速器"
+    },
+    {
+      "title": "FHE-CGRA: Enable Efficient Acceleration of Fully Homomorphic Encryption on CGRAs",
+      "title_zh": "FHE-CGRA：在 CGRA 上实现全同态加密的高效加速",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/fhe-cgra-enable-efficient-acceleration-of-fully-homomorphic-encryption-on-cgras/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · FHE-CGRA：在 CGRA 上实现全同态加密的高效加速"
+    },
+    {
+      "title": "FLAME: Fully Leveraging MoE Sparsity for Transformer on FPGA",
+      "title_zh": "FLAME：在 FPGA 上充分挖掘 MoE 稀疏性",
+      "url": "DAC/2024/efficient-acceleration-strategies-for-transformers-from-token-similarity-to-weight-sparsity/flame-fully-leveraging-moe-sparsity-for-transformer-on-fpga/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Efficient Acceleration Strategies for Transformers: From Token Similarity to Weight Sparsity · FLAME：在 FPGA 上充分挖掘 MoE 稀疏性"
+    },
+    {
+      "title": "FNM-Trans: Efficient FPGA-based Transformer Architecture with Full N:M Sparsity",
+      "title_zh": "FNM-Trans：面向完全 N:M 稀疏性的高效 FPGA Transformer 架构",
+      "url": "DAC/2024/efficient-acceleration-strategies-for-transformers-from-token-similarity-to-weight-sparsity/fnm-trans-efficient-fpga-based-transformer-architecture-with-full-n-m-sparsity/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Efficient Acceleration Strategies for Transformers: From Token Similarity to Weight Sparsity · FNM-Trans：面向完全 N:M 稀疏性的高效 FPGA Transformer 架构"
+    },
+    {
+      "title": "FQP: A Fibonacci Quantization Processor with Multiplication-Free Computing and Topological-Order Routing",
+      "title_zh": "FQP：一种采用无乘法计算与拓扑序路由的斐波那契量化处理器",
+      "url": "DAC/2024/complexity-matters-scheduling-and-accelerating-data-structures-in-dnns/fqp-a-fibonacci-quantization-processor-with-multiplication-free-computing-and-topological-order-routing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Complexity Matters: Scheduling and Accelerating Data Structures in DNNs · FQP：一种采用无乘法计算与拓扑序路由的斐波那契量化处理器"
+    },
+    {
+      "title": "FRM-CIM: Full-Digital Recursive MAC Computing in Memory System Based on MRAM for Neural Network Applications",
+      "title_zh": "FRM-CIM：基于 MRAM 的全数字递归 MAC 存内计算系统及其神经网络应用",
+      "url": "DAC/2024/memories-are-smarter-than-ever-before/frm-cim-full-digital-recursive-mac-computing-in-memory-system-based-on-mram-for-neural-network-applications/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Are Smarter than Ever Before · FRM-CIM：基于 MRAM 的全数字递归 MAC 存内计算系统及其神经网络应用"
+    },
+    {
+      "title": "Fake Node-Based Perception Poisoning Attacks against Federated Object Detection Learning in Mobile Computing Networks",
+      "title_zh": "移动计算网络中针对联邦目标检测学习的基于虚假节点的感知投毒攻击",
+      "url": "DAC/2024/challenging-the-autonomy-challenges/fake-node-based-perception-poisoning-attacks-against-federated-object-detection-learning-in-mobile-computing-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Challenging the Autonomy Challenges · 移动计算网络中针对联邦目标检测学习的基于虚假节点的感知投毒攻击"
+    },
+    {
+      "title": "Fast Virtual Gate Extraction for Silicon Quantum Dot Array Characterization",
+      "title_zh": "面向硅量子点器件的快速虚拟栅极提取",
+      "url": "DAC/2024/trapped-ions-neutral-atoms-flying-ancillas/fast-virtual-gate-extraction-for-silicon-quantum-dot-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Trapped Ions Neutral Atoms Flying Ancillas! · 面向硅量子点器件的快速虚拟栅极提取"
+    },
+    {
+      "title": "FastQuery: Communication-efficient Embedding Table Query for Private LLMs inference",
+      "title_zh": "FastQuery：面向隐私保护 LLM 推理的通信高效嵌入表查询",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/fastquery-communication-efficient-embedding-table-query-for-private-llms-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · FastQuery：面向隐私保护 LLM 推理的通信高效嵌入表查询"
+    },
+    {
+      "title": "FeBiM: Efficient and Compact Bayesian Inference Engine Empowered with Ferroelectric In-Memory Computing",
+      "title_zh": "FeBiM：由铁电存内计算赋能的高效紧凑贝叶斯推断引擎",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/febim-efficient-and-compact-bayesian-inference-engine-empowered-with-ferroelectric-in-memory-computing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · FeBiM：由铁电存内计算赋能的高效紧凑贝叶斯推断引擎"
+    },
+    {
+      "title": "Field Programmable Quantum Array Compilation with Flying Ancillas",
+      "title_zh": "Q-Pilot：借助飞行辅助比特的现场可编程量子比特阵列编译",
+      "url": "DAC/2024/trapped-ions-neutral-atoms-flying-ancillas/field-programmable-quantum-array-compilation-with-flying-ancillas/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Trapped Ions Neutral Atoms Flying Ancillas! · Q-Pilot：借助飞行辅助比特的现场可编程量子比特阵列编译"
+    },
+    {
+      "title": "Finding Bugs in RTL Descriptions: High-Level Synthesis to the Rescue",
+      "title_zh": "在 RTL 描述中查找缺陷：高层次综合来相助",
+      "url": "DAC/2024/hls-emerging-techniques-for-synthesis/finding-bugs-in-rtl-descriptions-high-level-synthesis-to-the-rescue/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · HLS & Emerging Techniques for Synthesis · 在 RTL 描述中查找缺陷：高层次综合来相助"
+    },
+    {
+      "title": "FinerDedup: Sifting Fingerprints for Efficient Data Deduplication on Mobile Devices",
+      "title_zh": "FinerDedup：筛选指纹以实现移动设备上的高效数据去重",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/finerdedup-sifting-fingerprints-for-efficient-data-deduplication-on-mobile-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · FinerDedup：筛选指纹以实现移动设备上的高效数据去重"
+    },
+    {
+      "title": "Formally Verifying Arithmetic Chisel Designs for All Bit Widths at Once",
+      "title_zh": "一次性形式化验证适用于所有位宽的算术 Chisel 设计",
+      "url": "DAC/2024/verified-visions-new-frontiers-in-formal-assurance/formally-verifying-arithmetic-chisel-designs-for-all-bit-widths-at-once/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Verified Visions: New Frontiers in Formal Assurance · 一次性形式化验证适用于所有位宽的算术 Chisel 设计"
+    },
+    {
+      "title": "Fracturing-aware Curvilinear ILT via Circular E-beam Mask Writer",
+      "title_zh": "通过圆形电子束掩模写入器实现破裂感知的曲线 ILT",
+      "url": "DAC/2024/unveiling-precision-mastering-the-art-of-mask-manufacturing-and-hotspot-detection/fracturing-aware-curvilinear-ilt-via-circular-e-beam-mask-writer/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Unveiling Precision: Mastering the Art of Mask Manufacturing and Hotspot Detection · 通过圆形电子束掩模写入器实现破裂感知的曲线 ILT"
+    },
+    {
+      "title": "Fused Sampling and Grouping with Search Space Reduction for Efficient Point Cloud Acceleration",
+      "title_zh": "面向高效点云加速的融合采样与分组及搜索空间缩减",
+      "url": "DAC/2024/complexity-matters-scheduling-and-accelerating-data-structures-in-dnns/fused-sampling-and-grouping-with-search-space-reduction-for-efficient-point-cloud-acceleration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Complexity Matters: Scheduling and Accelerating Data Structures in DNNs · 面向高效点云加速的融合采样与分组及搜索空间缩减"
+    },
+    {
+      "title": "G-PASTA: GPU-Accelerated Partitioning Algorithm for Static Timing Analysis",
+      "title_zh": "G-PASTA：面向静态时序分析的 GPU 加速划分算法",
+      "url": "DAC/2024/racing-against-time-innovations-in-timing/g-pasta-gpu-accelerated-partitioning-algorithm-for-static-timing-analysis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Racing Against Time: Innovations in Timing · G-PASTA：面向静态时序分析的 GPU 加速划分算法"
+    },
+    {
+      "title": "G-kway: Multilevel GPU-Accelerated k-way Graph Partitioner",
+      "title_zh": "G-kway：多层级 GPU 加速的 k 路图划分器",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/g-kway-multilevel-gpu-accelerated-k-way-graph-partitioner/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · G-kway：多层级 GPU 加速的 k 路图划分器"
+    },
+    {
+      "title": "GATE-SiP: Enabling Authenticated Encryption Testing in Systems-in-Package",
+      "title_zh": "GATE-SiP：在系统级封装中实现认证加密测试",
+      "url": "DAC/2024/hardware-security-primitives/gate-sip-enabling-authenticated-encryption-testing-in-systems-in-package/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · GATE-SiP：在系统级封装中实现认证加密测试"
+    },
+    {
+      "title": "GCS-Timer: GPU-Accelerated Current Source Model Based Static Timing Analysis",
+      "title_zh": "GCS-Timer：基于电流源模型的 GPU 加速静态时序分析",
+      "url": "DAC/2024/racing-against-time-innovations-in-timing/gcs-timer-gpu-accelerated-current-source-model-based-static-timing-analysis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Racing Against Time: Innovations in Timing · GCS-Timer：基于电流源模型的 GPU 加速静态时序分析"
+    },
+    {
+      "title": "GDR-HGNN: A Heterogeneous Graph Neural Networks Accelerator Frontend with Graph Decoupling and Recoupling",
+      "title_zh": "GDR-HGNN：一种采用图解耦与重耦合的异构图神经网络加速器前端",
+      "url": "DAC/2024/charting-a-course-to-navigate-irregular-data-access-in-graph-neural-networks-and-beyond/gdr-hgnn-a-heterogeneous-graph-neural-networks-accelerator-frontend-with-graph-decoupling-and-recoupling/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Charting a Course to Navigate Irregular Data Access in Graph Neural Networks and Beyond! · GDR-HGNN：一种采用图解耦与重耦合的异构图神经网络加速器前端"
+    },
+    {
+      "title": "GNN-assisted Back-side Clock Routing Methodology for Advance Technologies",
+      "title_zh": "面向先进工艺的 GNN 辅助背面时钟布线方法",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/gnn-assisted-back-side-clock-routing-methodology-for-advance-technologies/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · 面向先进工艺的 GNN 辅助背面时钟布线方法"
+    },
+    {
+      "title": "GNNavigator: Towards Adaptive Training of Graph Neural Networks via Automatic Guideline Exploration",
+      "title_zh": "GNNavigator：通过自动准则探索实现图神经网络的自适应训练",
+      "url": "DAC/2024/ai-paradigms-beyond-deep-neural-networks/gnnavigator-towards-adaptive-training-of-graph-neural-networks-via-automatic-guideline-exploration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Paradigms beyond Deep Neural Networks · GNNavigator：通过自动准则探索实现图神经网络的自适应训练"
+    },
+    {
+      "title": "GPM: Performance Modeling for ACAP Architecture with Dual-Tiered Graph Representation Learning",
+      "title_zh": "G2PM：基于双层图表示学习的 ACAP 架构性能建模",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/g2pm-performance-modeling-for-acap-architecture-with-dual-tiered-graph-representation-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · G2PM：基于双层图表示学习的 ACAP 架构性能建模"
+    },
+    {
+      "title": "GSPO: A Graph Substitution and Parallelization Joint Optimization Framework for DNN Inference",
+      "title_zh": "GSPO：面向 DNN 推理的图替换与并行化联合优化框架",
+      "url": "DAC/2024/do-more-with-less-optimizing-ai-models-for-inference-efficiencies/gspo-a-graph-substitution-and-parallelization-joint-optimization-framework-for-dnn-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Do-More-with-Less: Optimizing AI Models for Inference Efficiencies · GSPO：面向 DNN 推理的图替换与并行化联合优化框架"
+    },
+    {
+      "title": "Garrison: A High-Performance GPU-Accelerated Inference System for Adversarial Ensemble Defense",
+      "title_zh": "Garrison：面向对抗集成防御的高性能 GPU 加速推理系统",
+      "url": "DAC/2024/optimizing-both-directions-better-ai-algorithm-for-systems-and-better-systems-for-ai/garrison-a-high-performance-gpu-accelerated-inference-system-for-adversarial-ensemble-defense/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Optimizing Both Directions: Better AI Algorithm for Systems and Better Systems for AI · Garrison：面向对抗集成防御的高性能 GPU 加速推理系统"
+    },
+    {
+      "title": "Genetic Quantization-Aware Approximation for Non-Linear Operations in Transformers",
+      "title_zh": "面向 Transformer 中非线性运算的遗传量化感知近似",
+      "url": "DAC/2024/the-next-step-to-efficient-ai-number-formats-quantization-and-beyond/genetic-quantization-aware-approximation-for-non-linear-operations-in-transformers/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · The Next Step to Efficient AI: Number Formats, Quantization and Beyond · 面向 Transformer 中非线性运算的遗传量化感知近似"
+    },
+    {
+      "title": "Geneva: A Dynamic Confluence of Speculative Execution and In-Order Commitment Windows",
+      "title_zh": "Geneva：推测执行与顺序提交窗口的动态融合",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/geneva-a-dynamic-confluence-of-speculative-execution-and-in-order-commitment-windows/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · Geneva：推测执行与顺序提交窗口的动态融合"
+    },
+    {
+      "title": "Go Beyond Black-box Policies: Rethinking the Design of Learning Agent for Interpretable and Verifiable HVAC Control",
+      "title_zh": "超越黑盒策略：重新思考面向可解释、可验证 HVAC 控制的学习智能体设计",
+      "url": "DAC/2024/empowering-edge-intelligence-when-iot-devices-meet-ai/go-beyond-black-box-policies-rethinking-the-design-of-learning-agent-for-interpretable-and-verifiable-hvac-control/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Empowering Edge Intelligence: When IoT Devices Meet AI · 超越黑盒策略：重新思考面向可解释、可验证 HVAC 控制的学习智能体设计"
+    },
+    {
+      "title": "Graph Learning-based Fault Criticality Analysis for Enhancing Functional Safety of E/E Systems",
+      "title_zh": "基于图学习的故障关键性分析以增强 E/E 系统的功能安全",
+      "url": "DAC/2024/advanced-in-silicon-lifecycle-management-test/graph-learning-based-fault-criticality-analysis-for-enhancing-functional-safety-of-e-e-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced in Silicon Lifecycle Management & Test · 基于图学习的故障关键性分析以增强 E/E 系统的功能安全"
+    },
+    {
+      "title": "Graph Neural Networks Automated Design and Deployment on Device-Edge Co-Inference Systems",
+      "title_zh": "图神经网络在端-边协同推理系统上的自动化设计与部署",
+      "url": "DAC/2024/empowering-edge-intelligence-when-iot-devices-meet-ai/graph-neural-networks-automated-design-and-deployment-on-device-edge-co-inference-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Empowering Edge Intelligence: When IoT Devices Meet AI · 图神经网络在端-边协同推理系统上的自动化设计与部署"
+    },
+    {
+      "title": "Graph-Transformer-based Surrogate Model for Accelerated Converter Circuit Topology Design",
+      "title_zh": "面向加速变换器电路拓扑设计的基于 Graph-Transformer 的代理模型",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/graph-transformer-based-surrogate-model-for-accelerated-converter-circuit-topology-design/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · 面向加速变换器电路拓扑设计的基于 Graph-Transformer 的代理模型"
+    },
+    {
+      "title": "GreenFPGA: Evaluating FPGAs as Environmentally Sustainable Computing Solutions",
+      "title_zh": "GreenFPGA：评估 FPGA 作为环境可持续计算方案的可行性",
+      "url": "DAC/2024/advanced-in-silicon-lifecycle-management-test/greenfpga-evaluating-fpgas-as-environmentally-sustainable-computing-solutions/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced in Silicon Lifecycle Management & Test · GreenFPGA：评估 FPGA 作为环境可持续计算方案的可行性"
+    },
+    {
+      "title": "Gypsophila: A Scalable and Bandwidth-Optimized Multi-Scalar Multiplication Architecture",
+      "title_zh": "Gypsophila：一种可扩展且带宽优化的多标量乘法架构",
+      "url": "DAC/2024/hardware-security-primitives/gypsophila-a-scalable-and-bandwidth-optimized-multi-scalar-multiplication-architecture/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · Gypsophila：一种可扩展且带宽优化的多标量乘法架构"
+    },
+    {
+      "title": "HAIL-DIMM: Host Access Interleaved with Near-Data Processing on DIMM-based Memory System",
+      "title_zh": "HAIL-DIMM：基于 DIMM 的内存系统上主机访问与近数据处理交织",
+      "url": "DAC/2024/memories-have-a-mind-of-their-own/hail-dimm-host-access-interleaved-with-near-data-processing-on-dimm-based-memory-system/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Have a Mind of Their Own · HAIL-DIMM：基于 DIMM 的内存系统上主机访问与近数据处理交织"
+    },
+    {
+      "title": "HEIRS: Hybrid Three-Dimension RRAM-and-SRAM-CIM Architecture for Multi-task Transformer Acceleration",
+      "title_zh": "HEIRS：面向多任务 Transformer 加速的 RRAM 与 SRAM 混合三维 CIM 架构",
+      "url": "DAC/2024/where-processing-in-memory-fits-best-in-the-system/heirs-hybrid-three-dimension-rram-and-sram-cim-architecture-for-multi-task-transformer-acceleration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Processing-in-Memory Fits Best in the System · HEIRS：面向多任务 Transformer 加速的 RRAM 与 SRAM 混合三维 CIM 架构"
+    },
+    {
+      "title": "HTAG-eNN: Hardening Technique with AND Gates for Embedded Neural Networks",
+      "title_zh": "HTAG-eNN：面向嵌入式神经网络的基于 AND 门的加固技术",
+      "url": "DAC/2024/getting-real-in-real-time/htag-enn-hardening-technique-with-and-gates-for-embedded-neural-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Getting Real in Real-Time · HTAG-eNN：面向嵌入式神经网络的基于 AND 门的加固技术"
+    },
+    {
+      "title": "Hardware-Aware Neural Dropout Search for Reliable Uncertainty Prediction on FPGA",
+      "title_zh": "面向 FPGA 上可靠不确定性预测的硬件感知神经 Dropout 搜索",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/hardware-aware-neural-dropout-search-for-reliable-uncertainty-prediction-on-fpga/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · 面向 FPGA 上可靠不确定性预测的硬件感知神经 Dropout 搜索"
+    },
+    {
+      "title": "HiLight: A Comprehensive Framework for High-Performance and Lightweight Scalability in Surface Code Communication",
+      "title_zh": "HiLight：面向表面码通信中高性能与轻量级可扩展性的综合框架",
+      "url": "DAC/2024/fix-quantum-errors-to-win-bqskits/hilight-a-comprehensive-framework-for-high-performance-and-light-weight-scalability-in-surface-code-communication/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Fix Quantum Errors to Win BQSKits · HiLight：面向表面码通信中高性能与轻量级可扩展性的综合框架"
+    },
+    {
+      "title": "HiMOSS: A Novel High-Dimensional Multi-Objective Optimization Method via Adaptive Gradient-Based Subspace Sampling for Analog Circuit Sizing",
+      "title_zh": "HiMOSS：一种通过自适应梯度子空间采样、面向模拟电路尺寸设计的新型高维多目标优化方法",
+      "url": "DAC/2024/ai-for-analog-synthesis/himoss-a-novel-high-dimensional-multi-objective-optimization-method-via-adaptive-gradient-based-subspace-sampling-for-analog-circuit-sizing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI for Analog Synthesis · HiMOSS：一种通过自适应梯度子空间采样、面向模拟电路尺寸设计的新型高维多目标优化方法"
+    },
+    {
+      "title": "HiRISE: High-Resolution Image Scaling for Edge ML via In-Sensor Compression and Selective ROI",
+      "title_zh": "HiRISE：通过传感器内压缩与选择性 ROI 为边缘机器学习实现高分辨率图像缩放",
+      "url": "DAC/2024/optimizing-both-directions-better-ai-algorithm-for-systems-and-better-systems-for-ai/hirise-high-resolution-image-scaling-for-edge-ml-via-in-sensor-compression-and-selective-roi/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Optimizing Both Directions: Better AI Algorithm for Systems and Better Systems for AI · HiRISE：通过传感器内压缩与选择性 ROI 为边缘机器学习实现高分辨率图像缩放"
+    },
+    {
+      "title": "High-Performance and Resource-Efficient Dynamic Memory Management in High-Level Synthesis",
+      "title_zh": "高层次综合中高性能且资源高效的动态内存管理",
+      "url": "DAC/2024/hls-emerging-techniques-for-synthesis/high-performance-and-resource-efficient-dynamic-memory-management-in-high-level-synthesis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · HLS & Emerging Techniques for Synthesis · 高层次综合中高性能且资源高效的动态内存管理"
+    },
+    {
+      "title": "How Accurately Can Soft Error Impact Be Estimated in Black-box/White-box Cases? – A Case Study with an Edge AI SoC –",
+      "title_zh": "黑盒/白盒情形下软错误影响能被多准确地估计？——以边缘 AI SoC 为案例的研究——",
+      "url": "DAC/2024/predict-and-optimize-from-yield-estimation-to-natural-language-layout-customization/how-accurately-can-soft-error-impact-be-estimated-in-black-box-white-box-cases-a-case-study-with-an-edge-ai-soc/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Predict and Optimize: From Yield Estimation to Natural Language Layout Customization · 黑盒/白盒情形下软错误影响能被多准确地估计？——以边缘 AI SoC 为案例的研究——"
+    },
+    {
+      "title": "How to Steal CPU Idle Time When Synchronous I/O Mode Becomes Promising",
+      "title_zh": "当同步 I/O 模式变得有前景时如何窃取 CPU 空闲时间",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/how-to-steal-cpu-idle-time-when-synchronous-i-o-mode-becomes-promising/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · 当同步 I/O 模式变得有前景时如何窃取 CPU 空闲时间"
+    },
+    {
+      "title": "HyCaMi: High-Level Synthesis for Cache Side Mitigation",
+      "title_zh": "HyCaMi：面向缓存侧信道缓解的高层次综合",
+      "url": "DAC/2024/new-frontiers-in-hardware-security/hycami-high-level-synthesis-for-cache-side-mitigation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · New Frontiers in Hardware Security · HyCaMi：面向缓存侧信道缓解的高层次综合"
+    },
+    {
+      "title": "HyCiM: A Hybrid Computing-in-Memory QUBO Solver for General Combinatorial Optimization Problems with Inequality Constraints",
+      "title_zh": "HyCiM：面向带不等式约束的通用组合优化问题的混合存内计算 QUBO 求解器",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/hycim-a-hybrid-computing-in-memory-qubo-solver-for-general-combinatorial-optimization-problems-with-inequality-constraints/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · HyCiM：面向带不等式约束的通用组合优化问题的混合存内计算 QUBO 求解器"
+    },
+    {
+      "title": "Hyb-Learn: A Framework for On-Device Self-Supervised Continual Learning with Hybrid RRAM/SRAM Memory",
+      "title_zh": "Hyb-Learn：基于混合 RRAM/SRAM 存储的端侧自监督持续学习框架",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/hyb-learn-a-framework-for-on-device-self-supervised-continual-learning-with-hybrid-rram-sram-memory/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · Hyb-Learn：基于混合 RRAM/SRAM 存储的端侧自监督持续学习框架"
+    },
+    {
+      "title": "Hybrid Circuit Mapping: Leveraging the Full Spectrum of Computational Capabilities of Neutral Atom Quantum Computers",
+      "title_zh": "混合电路映射：充分利用中性原子量子计算机的全谱计算能力",
+      "url": "DAC/2024/trapped-ions-neutral-atoms-flying-ancillas/hybrid-circuit-mapping-leveraging-the-full-spectrum-of-computational-capabilities-of-neutral-atom-quantum-computers/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Trapped Ions Neutral Atoms Flying Ancillas! · 混合电路映射：充分利用中性原子量子计算机的全谱计算能力"
+    },
+    {
+      "title": "Hynify: A High-throughput and Unified Accelerator for Multi-Mode Nonparametric Statistics",
+      "title_zh": "Hynify：面向多模式非参数统计的高吞吐统一加速器",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/hynify-a-high-throughput-and-unified-accelerator-for-multi-mode-nonparametric-statistics/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · Hynify：面向多模式非参数统计的高吞吐统一加速器"
+    },
+    {
+      "title": "ICGMM: CXL-enabled Memory Expansion with Intelligent Caching Using Gaussian Mixture Model",
+      "title_zh": "ICGMM：利用高斯混合模型实现智能缓存的 CXL 内存扩展",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/icgmm-cxl-enabled-memory-expansion-with-intelligent-caching-using-gaussian-mixture-model/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · ICGMM：利用高斯混合模型实现智能缓存的 CXL 内存扩展"
+    },
+    {
+      "title": "IG-CRM: Area/Energy-Efficient IGZO-Based Circuits and Architecture Design for Reconfigurable CIM/CAM Applications",
+      "title_zh": "IG-CRM：面向可重构 CIM/CAM 应用的高面积/能效 IGZO 基电路与架构设计",
+      "url": "DAC/2024/memories-have-a-mind-of-their-own/ig-crm-area-energy-efficient-igzo-based-circuits-and-architecture-design-for-reconfigurable-cim-cam-applications/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Have a Mind of Their Own · IG-CRM：面向可重构 CIM/CAM 应用的高面积/能效 IGZO 基电路与架构设计"
+    },
+    {
+      "title": "INSPIRE: Accelerating Deep Neural Networks via Hardware-friendly Index-Pair Encoding",
+      "title_zh": "INSPIRE：通过硬件友好的索引对编码加速深度神经网络",
+      "url": "DAC/2024/do-more-with-less-optimizing-ai-models-for-inference-efficiencies/inspire-accelerating-deep-neural-networks-via-hardware-friendly-index-pair-encoding/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Do-More-with-Less: Optimizing AI Models for Inference Efficiencies · INSPIRE：通过硬件友好的索引对编码加速深度神经网络"
+    },
+    {
+      "title": "Improving the Efficiency of In-Memory-Computing Macro with a Hybrid Analog-Digital Computing Mode for Lossless Neural Network Inference",
+      "title_zh": "以混合模数计算模式提升存内计算宏单元效率以实现无损神经网络推理",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/improving-the-efficiency-of-in-memory-computing-macro-with-a-hybrid-analog-digital-computing-mode-for-lossless-neural-network-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · 以混合模数计算模式提升存内计算宏单元效率以实现无损神经网络推理"
+    },
+    {
+      "title": "Ink: Efficient Incremental k-Critical Path Generation",
+      "title_zh": "Ink：高效的增量式 k 关键路径生成",
+      "url": "DAC/2024/racing-against-time-innovations-in-timing/ink-efficient-incremental-k-critical-path-generation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Racing Against Time: Innovations in Timing · Ink：高效的增量式 k 关键路径生成"
+    },
+    {
+      "title": "InterArch: Video Transformer Acceleration via Inter-Feature Deduplication with Cube-based Dataflow",
+      "title_zh": "InterArch：通过基于立方体数据流的特征间去重实现视频 Transformer 加速",
+      "url": "DAC/2024/transforming-transformers-accelerating-transformer-models-for-vit-and-llms/interarch-video-transformer-acceleration-via-inter-feature-deduplication-with-cube-based-dataflow/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Transforming Transformers: Accelerating Transformer Models for ViT and LLMs · InterArch：通过基于立方体数据流的特征间去重实现视频 Transformer 加速"
+    },
+    {
+      "title": "KATO: Knowledge Alignment And Transfer for Transistor Sizing Of Different Design and Technology",
+      "title_zh": "KATO：面向不同设计与工艺的晶体管尺寸设计的知识对齐与迁移",
+      "url": "DAC/2024/ai-for-analog-synthesis/kato-knowledge-alignment-and-transfer-for-transistor-sizing-of-different-design-and-technology/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI for Analog Synthesis · KATO：面向不同设计与工艺的晶体管尺寸设计的知识对齐与迁移"
+    },
+    {
+      "title": "Knowing The Spec to Explore The Design via Transformed Bayesian Optimization",
+      "title_zh": "知规格以探设计：基于变换贝叶斯优化的方法",
+      "url": "DAC/2024/hls-emerging-techniques-for-synthesis/knowing-the-spec-to-explore-the-design-via-transformed-bayesian-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · HLS & Emerging Techniques for Synthesis · 知规格以探设计：基于变换贝叶斯优化的方法"
+    },
+    {
+      "title": "LEAF: An Adaptation Framework against Noisy Data on Edge through Ultra Low-Cost Training",
+      "title_zh": "LEAF：一种通过超低成本训练在边缘侧对抗噪声数据的自适应框架",
+      "url": "DAC/2024/empowering-edge-intelligence-when-iot-devices-meet-ai/leaf-an-adaptation-framework-against-noisy-data-on-edge-through-ultra-low-cost-training/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Empowering Edge Intelligence: When IoT Devices Meet AI · LEAF：一种通过超低成本训练在边缘侧对抗噪声数据的自适应框架"
+    },
+    {
+      "title": "LIVAK: A High-Performance In-Memory Learned Index for Variable-Length Keys",
+      "title_zh": "LIVAK：面向变长键的高性能内存学习索引",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/livak-a-high-performance-in-memory-learned-index-for-variable-length-keys/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · LIVAK：面向变长键的高性能内存学习索引"
+    },
+    {
+      "title": "LLM-HD: Layout Language Model for Hotspot Detection with GDS Semantic Encodingwith Info Loss",
+      "title_zh": "LLM-HD：面向带信息损失的 GDS 语义编码的热点检测版图语言模型",
+      "url": "DAC/2024/unveiling-precision-mastering-the-art-of-mask-manufacturing-and-hotspot-detection/llm-hd-layout-language-model-for-hotspot-detection-with-gds-semantic-encoding/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Unveiling Precision: Mastering the Art of Mask Manufacturing and Hotspot Detection · LLM-HD：面向带信息损失的 GDS 语义编码的热点检测版图语言模型"
+    },
+    {
+      "title": "LLM-MARK: A Computing Framework on Efficient Watermarking of Large Language Models for Authentic Use of Generative AI at Local Devices",
+      "title_zh": "LLM-Mark：面向本地设备上生成式 AI 可信使用的大语言模型高效水印计算框架",
+      "url": "DAC/2024/transforming-transformers-accelerating-transformer-models-for-vit-and-llms/llm-mark-a-computing-framework-on-efficient-watermarking-of-large-language-models-for-authentic-use-of-generative-ai-at-local-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Transforming Transformers: Accelerating Transformer Models for ViT and LLMs · LLM-Mark：面向本地设备上生成式 AI 可信使用的大语言模型高效水印计算框架"
+    },
+    {
+      "title": "LVF2: A Statistical Timing Model based on Gaussian Mixture for Yield Estimation and Speed Binning",
+      "title_zh": "LVF2：一种基于高斯混合的统计时序模型，用于良率估计与速度分档",
+      "url": "DAC/2024/racing-against-time-innovations-in-timing/lvf2-a-statistical-timing-model-based-on-gaussian-mixture-for-yield-estimation-and-speed-binning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Racing Against Time: Innovations in Timing · LVF2：一种基于高斯混合的统计时序模型，用于良率估计与速度分档"
+    },
+    {
+      "title": "LaMUX: Optimized Logic-Gate-Enabled High-Performance Microfluidic Multiplexer Design",
+      "title_zh": "LaMUX：基于优化逻辑门的高性能微流控多路复用器设计",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/lamux-optimized-logic-gate-enabled-high-performance-microfluidic-multiplexer-design/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · LaMUX：基于优化逻辑门的高性能微流控多路复用器设计"
+    },
+    {
+      "title": "Laser Shield: a Physical Defense with Polarizer against Laser Attack",
+      "title_zh": "Laser Shield：面向自动驾驶系统激光攻击的偏振片物理防御方案",
+      "url": "DAC/2024/look-both-ways-before-you-cross/laser-shield-a-physical-defense-with-polarizer-against-laser-attack/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Look Both Ways Before You Cross\" · Laser Shield：面向自动驾驶系统激光攻击的偏振片物理防御方案"
+    },
+    {
+      "title": "Leanor: A Learning-Based Accelerator for Efficient Approximate Nearest Neighbor Search via Reduced Memory Access",
+      "title_zh": "Leanor：一种通过减少内存访问实现高效近似最近邻搜索的基于学习的加速器",
+      "url": "DAC/2024/ai-paradigms-beyond-deep-neural-networks/leanor-a-learning-based-accelerator-for-efficient-approximate-nearest-neighbor-search-via-reduced-memory-access/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Paradigms beyond Deep Neural Networks · Leanor：一种通过减少内存访问实现高效近似最近邻搜索的基于学习的加速器"
+    },
+    {
+      "title": "Learn-by-Compare: Analog Performance Prediction using Contrastive Regression with Design Knowledge",
+      "title_zh": "Learn-by-Compare：基于设计知识对比回归的模拟性能预测",
+      "url": "DAC/2024/ai-for-analog-synthesis/learn-by-compare-analog-performance-prediction-using-contrastive-regression-with-design-knowledge/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI for Analog Synthesis · Learn-by-Compare：基于设计知识对比回归的模拟性能预测"
+    },
+    {
+      "title": "Less is More: Hop-Wise Graph Attention for Scalable and Generalizable Learning on Circuits",
+      "title_zh": "少即是多：面向电路上可扩展且可泛化学习的逐跳图注意力",
+      "url": "DAC/2024/ai-paradigms-beyond-deep-neural-networks/less-is-more-hop-wise-graph-attention-for-scalable-and-generalizable-learning-on-circuits/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Paradigms beyond Deep Neural Networks · 少即是多：面向电路上可扩展且可泛化学习的逐跳图注意力"
+    },
+    {
+      "title": "Lesyn: Placement-Aware Logic Resynthesis for Non-Integer Multiple-Cell-Height Designs",
+      "title_zh": "Lesyn：面向非整数倍单元高度设计的布局感知逻辑重综合",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/lesyn-placement-aware-logic-resynthesis-for-non-integer-multiple-cell-height-designs/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · Lesyn：面向非整数倍单元高度设计的布局感知逻辑重综合"
+    },
+    {
+      "title": "Levioso: Efficient Compiler-Informed Secure Speculation",
+      "title_zh": "Levioso：高效的编译器信息辅助安全推测",
+      "url": "DAC/2024/what-s-your-best-side/levioso-efficient-compiler-informed-secure-speculation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · What's Your Best Side? · Levioso：高效的编译器信息辅助安全推测"
+    },
+    {
+      "title": "Lightator: An Optical Near-Sensor Accelerator with Compressive Acquisition Enabling Versatile Image Processing",
+      "title_zh": "Lightator：一种具备压缩采集能力、支持通用图像处理的光学近传感器加速器",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/lightator-an-optical-near-sensor-accelerator-with-compressive-acquisition-enabling-versatile-image-processing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · Lightator：一种具备压缩采集能力、支持通用图像处理的光学近传感器加速器"
+    },
+    {
+      "title": "Look Before You Access: Efficient Heap Memory Safety for Embedded Systems on ARMv8-M",
+      "title_zh": "先检查再访问：ARMv8-M 上嵌入式系统的高效堆内存安全",
+      "url": "DAC/2024/look-both-ways-before-you-cross/look-before-you-access-efficient-heap-memory-safety-for-embedded-systems-on-armv8-m/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Look Both Ways Before You Cross\" · 先检查再访问：ARMv8-M 上嵌入式系统的高效堆内存安全"
+    },
+    {
+      "title": "Lost and Found in Speculation: Hybrid Speculative Vulnerability Detection",
+      "title_zh": "推测执行中的得与失：混合式推测执行漏洞检测",
+      "url": "DAC/2024/attacks-and-defenses-at-microarchitecture-level-and-beyond/lost-and-found-in-speculation-hybrid-speculative-vulnerability-detection/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Attacks and Defenses at Microarchitecture Level and Beyond · 推测执行中的得与失：混合式推测执行漏洞检测"
+    },
+    {
+      "title": "Lotus: learning-based online thermal and latency variation management for two-stage detectors on edge devices",
+      "title_zh": "Lotus：面向边缘设备两阶段检测器的基于学习的在线温度与延迟波动管理",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/lotus-learning-based-online-thermal-and-latency-variation-management-for-two-stage-detectors-on-edge-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · Lotus：面向边缘设备两阶段检测器的基于学习的在线温度与延迟波动管理"
+    },
+    {
+      "title": "Low-Complexity Algorithmic Test Generation for Neuromorphic Chips",
+      "title_zh": "面向神经形态芯片的低复杂度算法化测试生成",
+      "url": "DAC/2024/advanced-in-silicon-lifecycle-management-test/low-complexity-algorithmic-test-generation-for-neuromorphic-chips/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced in Silicon Lifecycle Management & Test · 面向神经形态芯片的低复杂度算法化测试生成"
+    },
+    {
+      "title": "MAFin: Maximizing Accuracy in FinFET based Approximated Real-Time Computing",
+      "title_zh": "MAFin：在基于 FinFET 的近似实时计算中最大化精度",
+      "url": "DAC/2024/edgevolution-transforming-edge-computing-paradigms/mafin-maximizing-accuracy-in-finfet-based-approximated-real-time-computing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Edgevolution: Transforming Edge Computing Paradigms · MAFin：在基于 FinFET 的近似实时计算中最大化精度"
+    },
+    {
+      "title": "MASC: A Memory-Efficient Adjoint Sensitivity Analysis through Compression Using Novel Spatiotemporal Prediction",
+      "title_zh": "MASC：一种利用新颖时空预测进行压缩的内存高效伴随灵敏度分析",
+      "url": "DAC/2024/analog-design-verification-and-layout-synthesis-rethought/masc-a-memory-efficient-adjoint-sensitivity-analysis-through-compression-using-novel-spatiotemporal-prediction/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Analog Design Verification and Layout Synthesis Rethought · MASC：一种利用新颖时空预测进行压缩的内存高效伴随灵敏度分析"
+    },
+    {
+      "title": "MAUnet: Multiscale Attention U-Net for Effective IR Drop Prediction",
+      "title_zh": "MAUnet：用于高效 IR Drop 预测的多尺度注意力 U-Net",
+      "url": "DAC/2024/powering-the-future-from-modeling-simulation-to-prediction/maunet-multiscale-attention-u-net-for-effective-ir-drop-prediction/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Powering the Future: From Modeling, Simulation to Prediction · MAUnet：用于高效 IR Drop 预测的多尺度注意力 U-Net"
+    },
+    {
+      "title": "MCU-Wide Timing Side Channels and Their Detection",
+      "title_zh": "MCU 范围的时序侧信道及其检测",
+      "url": "DAC/2024/attacks-and-defenses-at-microarchitecture-level-and-beyond/mcu-wide-timing-side-channels-and-their-detection/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Attacks and Defenses at Microarchitecture Level and Beyond · MCU 范围的时序侧信道及其检测"
+    },
+    {
+      "title": "MENDNet: Just-in-time Fault Detection and Mitigation in AI Systems with Uncertainty Quantification and Multi-Exit Networks",
+      "title_zh": "MENDNet：基于不确定性量化与多出口网络的 AI 系统即时故障检测与缓解",
+      "url": "DAC/2024/advanced-in-silicon-lifecycle-management-test/mendnet-just-in-time-fault-detection-and-mitigation-in-ai-systems-with-uncertainty-quantification-and-multi-exit-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced in Silicon Lifecycle Management & Test · MENDNet：基于不确定性量化与多出口网络的 AI 系统即时故障检测与缓解"
+    },
+    {
+      "title": "MERSIT: A Hardware-Efficient 8-bit Data Format with Enhanced Post-Training Quantization DNN Accuracy",
+      "title_zh": "MERSIT：一种提升训练后量化 DNN 精度的硬件高效 8 位数据格式",
+      "url": "DAC/2024/it-s-not-8b-retro-gaming-it-s-state-of-the-art-architectures-using-quantization-sparsity-and-compression/mersit-a-hardware-efficient-8-bit-data-format-with-enhanced-post-training-quantization-dnn-accuracy/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · It's Not 8b Retro-Gaming, It's State-Of-The-Art Architectures Using Quantization, Sparsity, and Compression! · MERSIT：一种提升训练后量化 DNN 精度的硬件高效 8 位数据格式"
+    },
+    {
+      "title": "ML-based Physical Design Parameter Optimization for 3D ICs: From Parameter Selection to Optimization",
+      "title_zh": "面向 3D IC 的基于机器学习的物理设计参数优化：从参数选择到优化",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/ml-based-physical-design-parameter-optimization-for-3d-ics-from-parameter-selection-to-optimization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · 面向 3D IC 的基于机器学习的物理设计参数优化：从参数选择到优化"
+    },
+    {
+      "title": "MSMAC: Accelerating Multi-Scalar Multiplication for Zero-Knowledge Proof",
+      "title_zh": "MSMAC：面向零知识证明的多标量乘法加速",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/msmac-accelerating-multi-scalar-multiplication-for-zero-knowledge-proof/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · MSMAC：面向零知识证明的多标量乘法加速"
+    },
+    {
+      "title": "MTL-Split: Multi-Task Learning for Edge Devices using Split Computing",
+      "title_zh": "MTL-Split：使用拆分计算实现边缘设备上的多任务学习",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/mtl-split-multi-task-learning-for-edge-devices-using-split-computing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · MTL-Split：使用拆分计算实现边缘设备上的多任务学习"
+    },
+    {
+      "title": "Maintaining Sanity: Algorithm-based Comprehensive Fault Tolerance for CNNs",
+      "title_zh": "Maintaining Sanity：面向 CNN 的基于算法的全面容错",
+      "url": "DAC/2024/getting-real-in-real-time/maintaining-sanity-algorithm-based-comprehensive-fault-tolerance-for-cnns/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Getting Real in Real-Time · Maintaining Sanity：面向 CNN 的基于算法的全面容错"
+    },
+    {
+      "title": "Massively Parallel AIG Resubstitution",
+      "title_zh": "大规模并行 AIG 重替换",
+      "url": "DAC/2024/advanced-logic-synthesis-improving-runtime-and-quality/massively-parallel-aig-resubstitution/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced Logic Synthesis - Improving Runtime and Quality · 大规模并行 AIG 重替换"
+    },
+    {
+      "title": "Minimizing Labeling, Maximizing Performance: A Novel Approach to Nanoscale Scanning Electron Microscope (SEM) Defect Segmentation",
+      "title_zh": "最小化标注，最大化性能：面向纳米级扫描电子显微镜（SEM）缺陷分割的新方法",
+      "url": "DAC/2024/predict-and-optimize-from-yield-estimation-to-natural-language-layout-customization/minimizing-labeling-maximizing-performance-a-novel-approach-to-nanoscale-scanning-electron-microscope-sem-defect-segmentation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Predict and Optimize: From Yield Estimation to Natural Language Layout Customization · 最小化标注，最大化性能：面向纳米级扫描电子显微镜（SEM）缺陷分割的新方法"
+    },
+    {
+      "title": "Mixed-Dimensional Qudit State Preparation Using Edge-Weighted Decision Diagrams",
+      "title_zh": "使用边加权决策图进行混合维度 qudit 态制备",
+      "url": "DAC/2024/fix-quantum-errors-to-win-bqskits/mixed-dimensional-qudit-state-preparation-using-edge-weighted-decision-diagrams/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Fix Quantum Errors to Win BQSKits · 使用边加权决策图进行混合维度 qudit 态制备"
+    },
+    {
+      "title": "Mixed-Size 3D Analytical Placement with Heterogeneous Technology Nodes",
+      "title_zh": "面向异质技术节点的混合尺寸 3D 解析式布局",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/mixed-size-3d-analytical-placement-with-heterogeneous-technology-nodes/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · 面向异质技术节点的混合尺寸 3D 解析式布局"
+    },
+    {
+      "title": "MoC: A Morton-Code-Based Fine-Grained Quantization for Accelerating Point Cloud Neural Networks",
+      "title_zh": "MoC：一种基于 Morton 码的细粒度量化，用于加速点云神经网络",
+      "url": "DAC/2024/do-more-with-less-optimizing-ai-models-for-inference-efficiencies/moc-a-morton-code-based-fine-grained-quantization-for-accelerating-point-cloud-neural-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Do-More-with-Less: Optimizing AI Models for Inference Efficiencies · MoC：一种基于 Morton 码的细粒度量化，用于加速点云神经网络"
+    },
+    {
+      "title": "MoNDE: Mixture of Near-Data Experts for Large-Scale Sparse Models",
+      "title_zh": "MoNDE：面向大规模稀疏模型的近数据专家混合架构",
+      "url": "DAC/2024/where-processing-in-memory-fits-best-in-the-system/monde-mixture-of-near-data-experts-for-large-scale-sparse-models/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Processing-in-Memory Fits Best in the System · MoNDE：面向大规模稀疏模型的近数据专家混合架构"
+    },
+    {
+      "title": "ModSRAM: Algorithm-Hardware Co-Design for Large Number Modular Multiplication in SRAM",
+      "title_zh": "ModSRAM：SRAM 中大数模乘的算法-硬件协同设计",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/modsram-algorithm-hardware-co-design-for-large-number-modular-multiplication-in-sram/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · ModSRAM：SRAM 中大数模乘的算法-硬件协同设计"
+    },
+    {
+      "title": "MoteNN: Memory Optimization via Fine-grained Scheduling for Deep Neural Networks on Tiny Devices",
+      "title_zh": "MoteNN：面向微型设备上深度神经网络的细粒度调度内存优化",
+      "url": "DAC/2024/optimizing-both-directions-better-ai-algorithm-for-systems-and-better-systems-for-ai/motenn-memory-optimization-via-fine-grained-scheduling-for-deep-neural-networks-on-tiny-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Optimizing Both Directions: Better AI Algorithm for Systems and Better Systems for AI · MoteNN：面向微型设备上深度神经网络的细粒度调度内存优化"
+    },
+    {
+      "title": "Multi-Resonance Mesh-Based Wavelength-Routed Optical Networks-on-Chip",
+      "title_zh": "基于多谐振网格结构的波长路由片上光网络",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/multi-resonance-mesh-based-wavelength-routed-optical-networks-on-chip/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · 基于多谐振网格结构的波长路由片上光网络"
+    },
+    {
+      "title": "Multi-order Differential Neural Network for TCAD Simulation of the Semiconductor Devices",
+      "title_zh": "用于半导体器件 TCAD 仿真的多阶微分神经网络",
+      "url": "DAC/2024/predict-and-optimize-from-yield-estimation-to-natural-language-layout-customization/multi-order-differential-neural-network-for-tcad-simulation-of-the-semiconductor-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Predict and Optimize: From Yield Estimation to Natural Language Layout Customization · 用于半导体器件 TCAD 仿真的多阶微分神经网络"
+    },
+    {
+      "title": "NOFIS: Normalizing Flow for Rare Circuit Failure Analysis",
+      "title_zh": "NOFIS：用于稀有电路失效分析的归一化流",
+      "url": "DAC/2024/predict-and-optimize-from-yield-estimation-to-natural-language-layout-customization/nofis-normalizing-flow-for-rare-circuit-failure-analysis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Predict and Optimize: From Yield Estimation to Natural Language Layout Customization · NOFIS：用于稀有电路失效分析的归一化流"
+    },
+    {
+      "title": "NSPG: Natural language Processing-based Security Property Generator for Hardware Security Assurance",
+      "title_zh": "NSPG：面向硬件安全保障的基于自然语言处理的安全属性生成器",
+      "url": "DAC/2024/learn-and-fuzz/nspg-natural-language-processing-based-security-property-generator-for-hardware-security-assurance/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Learn and Fuzz! · NSPG：面向硬件安全保障的基于自然语言处理的安全属性生成器"
+    },
+    {
+      "title": "Net Resource Allocation: A Desirable Initial Routing Step",
+      "title_zh": "线网资源分配：一个理想的初始布线步骤",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/net-resource-allocation-a-desirable-initial-routing-step/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · 线网资源分配：一个理想的初始布线步骤"
+    },
+    {
+      "title": "Neural Barrier Certificates Synthesis of NN-Controlled Continuous Systems via Counterexample-Guided Learning",
+      "title_zh": "基于反例引导学习的神经网络控制连续系统神经屏障证书综合",
+      "url": "DAC/2024/learn-and-fuzz/neural-barrier-certificates-synthesis-of-nn-controlled-continuous-systems-via-counterexample-guided-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Learn and Fuzz! · 基于反例引导学习的神经网络控制连续系统神经屏障证书综合"
+    },
+    {
+      "title": "NeuroSelect: Learning to Select Clauses in SAT Solvers",
+      "title_zh": "NeuroSelect：学习在 SAT 求解器中选择子句",
+      "url": "DAC/2024/verified-visions-new-frontiers-in-formal-assurance/neuroselect-learning-to-select-clauses-in-sat-solvers/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Verified Visions: New Frontiers in Formal Assurance · NeuroSelect：学习在 SAT 求解器中选择子句"
+    },
+    {
+      "title": "Nona: Accurate Power Prediction Model Using Neural Networks",
+      "title_zh": "Nona：使用神经网络的精确功耗预测模型",
+      "url": "DAC/2024/powering-the-future-from-modeling-simulation-to-prediction/nona-accurate-power-prediction-model-using-neural-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Powering the Future: From Modeling, Simulation to Prediction · Nona：使用神经网络的精确功耗预测模型"
+    },
+    {
+      "title": "OPAL : Outlier-Preserved Microscaling Quantization Accelerator for Generative Large Language Models",
+      "title_zh": "OPAL：面向生成式大语言模型的离群值保留微缩放量化加速器",
+      "url": "DAC/2024/transforming-transformers-accelerating-transformer-models-for-vit-and-llms/opal-outlier-preserved-microscaling-quantization-accelerator-for-generative-large-language-models/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Transforming Transformers: Accelerating Transformer Models for ViT and LLMs · OPAL：面向生成式大语言模型的离群值保留微缩放量化加速器"
+    },
+    {
+      "title": "OPTIMA: Design-Space Exploration of Discharge-Based In-SRAM Computing: Quantifying Energy-Accuracy Trade-offs",
+      "title_zh": "OPTIMA：基于放电的 In-SRAM 计算的设计空间探索——量化能耗与精度的权衡",
+      "url": "DAC/2024/memories-are-smarter-than-ever-before/optima-design-space-exploration-of-discharge-based-in-sram-computing-quantifying-energy-accuracy-trade-offs/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Are Smarter than Ever Before · OPTIMA：基于放电的 In-SRAM 计算的设计空间探索——量化能耗与精度的权衡"
+    },
+    {
+      "title": "OTPlace-Vias: A Novel Optimal Transport Based Method for High Density Vias Placement in 3D Circuits",
+      "title_zh": "OTPlace-Vias：一种基于最优传输的 3D 电路高密度过孔布局新方法",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/otplace-vias-a-novel-optimal-transport-based-method-for-high-density-vias-placement-in-3d-circuits/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · OTPlace-Vias：一种基于最优传输的 3D 电路高密度过孔布局新方法"
+    },
+    {
+      "title": "Obstacle-Aware Length-Matching Routing for Any-Direction Traces in Printed Circuit Board",
+      "title_zh": "面向印刷电路板中任意方向走线的避障长度匹配布线",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/obstacle-aware-length-matching-routing-for-any-direction-traces-in-printed-circuit-board/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · 面向印刷电路板中任意方向走线的避障长度匹配布线"
+    },
+    {
+      "title": "Older and Wise: The Marriage of Device Aging and Intellectual Property Protection of DNNs",
+      "title_zh": "越老越智慧：器件老化与深度神经网络知识产权保护的结合",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/older-and-wise-the-marriage-of-device-aging-and-intellectual-property-protection-of-dnns/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · 越老越智慧：器件老化与深度神经网络知识产权保护的结合"
+    },
+    {
+      "title": "Oltron: Algorithm-Hardware Co-design for Outlier-Aware Quantization of LLMs with Inter- /Intra-Layer Adaptation",
+      "title_zh": "Oltron：面向 LLM 离群值感知量化并具备层间/层内自适应的软硬件协同设计",
+      "url": "DAC/2024/it-s-not-8b-retro-gaming-it-s-state-of-the-art-architectures-using-quantization-sparsity-and-compression/oltron-algorithm-hardware-co-design-for-outlier-aware-quantization-of-llms-with-inter-intra-layer-adaptation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · It's Not 8b Retro-Gaming, It's State-Of-The-Art Architectures Using Quantization, Sparsity, and Compression! · Oltron：面向 LLM 离群值感知量化并具备层间/层内自适应的软硬件协同设计"
+    },
+    {
+      "title": "On the Design of Novel Attention Mechanism for Enhanced Efficiency of Transformers",
+      "title_zh": "面向提升 Transformer 效率的新型基于 XOR 的注意力机制设计",
+      "url": "DAC/2024/do-more-with-less-optimizing-ai-models-for-inference-efficiencies/on-the-design-of-novel-attention-mechanism-for-enhanced-efficiency-of-transformers/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Do-More-with-Less: Optimizing AI Models for Inference Efficiencies · 面向提升 Transformer 效率的新型基于 XOR 的注意力机制设计"
+    },
+    {
+      "title": "Optimal Transistor Folding and Placement for Synthesizing Standard Cells of Complementary FET Technology",
+      "title_zh": "面向互补 FET 技术标准单元综合的最优晶体管折叠与布局",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/optimal-transistor-folding-and-placement-for-synthesizing-standard-cells-of-complementary-fet-technology/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · 面向互补 FET 技术标准单元综合的最优晶体管折叠与布局"
+    },
+    {
+      "title": "Order-Preserving Encryption for the Confidential Inference in Random Forests: FPGA Design and Implementation",
+      "title_zh": "面向随机森林中机密推理的保序加密：FPGA 设计与实现",
+      "url": "DAC/2024/ai-paradigms-beyond-deep-neural-networks/order-preserving-cryptography-for-the-confidential-inference-in-random-forests-fpga-design-and-implementation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Paradigms beyond Deep Neural Networks · 面向随机森林中机密推理的保序加密：FPGA 设计与实现"
+    },
+    {
+      "title": "PDRC: Package Design Rule Checking via GPU-Accelerated Geometric Intersection Algorithms for Non-Manhattan Geometry",
+      "title_zh": "PDRC：面向非曼哈顿几何的 GPU 加速几何相交算法封装设计规则检查",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/pdrc-package-design-rule-checking-via-gpu-accelerated-geometric-intersection-algorithms-for-non-manhattan-geometry/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · PDRC：面向非曼哈顿几何的 GPU 加速几何相交算法封装设计规则检查"
+    },
+    {
+      "title": "PHD: Parallel Huffman Decoder on FPGA for Extreme Performance and Energy Efficiency",
+      "title_zh": "PHD：面向极致性能与能效的 FPGA 并行 Huffman 解码器",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/phd-parallel-huffman-decoder-on-fpga-for-extreme-performance-and-energy-efficiency/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · PHD：面向极致性能与能效的 FPGA 并行 Huffman 解码器"
+    },
+    {
+      "title": "PIVOT- Input-aware Path Selection for Energy-efficient ViT Inference",
+      "title_zh": "PIVOT：面向高能效 ViT 推理的输入感知路径选择",
+      "url": "DAC/2024/do-more-with-less-optimizing-ai-models-for-inference-efficiencies/pivot-input-aware-path-selection-for-energy-efficient-vit-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Do-More-with-Less: Optimizing AI Models for Inference Efficiencies · PIVOT：面向高能效 ViT 推理的输入感知路径选择"
+    },
+    {
+      "title": "PMP: Pattern Morphing-based Memory Partitioning in High-Level Synthesis",
+      "title_zh": "PMP：高层次综合中基于模式变形的内存划分",
+      "url": "DAC/2024/hls-emerging-techniques-for-synthesis/pmp-pattern-morphing-based-memory-partitioning-in-high-level-synthesis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · HLS & Emerging Techniques for Synthesis · PMP：高层次综合中基于模式变形的内存划分"
+    },
+    {
+      "title": "PONO: Power Optimization with Near Optimal SMT-based Sub-circuit Generation",
+      "title_zh": "PONO：基于近最优 SMT 子电路生成的功耗优化",
+      "url": "DAC/2024/advanced-logic-synthesis-improving-runtime-and-quality/pono-power-optimization-with-near-optimal-smt-based-sub-circuit-generation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced Logic Synthesis - Improving Runtime and Quality · PONO：基于近最优 SMT 子电路生成的功耗优化"
+    },
+    {
+      "title": "PPA-Relevant Clustering-Driven Placement for Large-Scale VLSI Designs",
+      "title_zh": "面向大规模 VLSI 设计的 PPA 相关聚类驱动布局",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/ppa-relevant-clustering-driven-placement-for-large-scale-vlsi-designs/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · 面向大规模 VLSI 设计的 PPA 相关聚类驱动布局"
+    },
+    {
+      "title": "PPGNN: Fast and Accurate Privacy-Preserving Graph Neural Network Inference via Parallel and Pipelined Arithmetic-and-Logic FHE Accelerator",
+      "title_zh": "PPGNN：经由并行流水化算术与逻辑 FHE 加速器实现快速准确的隐私保护图神经网络推理",
+      "url": "DAC/2024/hardware-security-primitives/ppgnn-fast-and-accurate-privacy-preserving-graph-neural-network-inference-via-parallel-and-pipelined-arithmetic-and-logic-fhe-accelerator/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · PPGNN：经由并行流水化算术与逻辑 FHE 加速器实现快速准确的隐私保护图神经网络推理"
+    },
+    {
+      "title": "PT-Map: Efficient Program Transformation Optimization for CGRA Mapping",
+      "title_zh": "PT-Map：面向 CGRA 映射的高效程序变换优化",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/pt-map-efficient-program-transformation-optimization-for-cgra-mapping/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · PT-Map：面向 CGRA 映射的高效程序变换优化"
+    },
+    {
+      "title": "PVTSizing: A TuRBO-RL-Based Batch-Sampling Optimization Framework for PVT-Robust Analog Circuit Synthesis",
+      "title_zh": "PVTSizing：面向 PVT 鲁棒模拟电路综合的 TuRBO-RL 批量采样优化框架",
+      "url": "DAC/2024/ai-for-analog-synthesis/pvtsizing-a-turbo-rl-based-batch-sampling-optimization-framework-for-pvt-robust-analog-circuit-synthesis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI for Analog Synthesis · PVTSizing：面向 PVT 鲁棒模拟电路综合的 TuRBO-RL 批量采样优化框架"
+    },
+    {
+      "title": "Partially-Structured Transformer Pruning with Patch-Limited XOR-Gate Compression for Stall-Free Sparse-Model Access",
+      "title_zh": "面向无停顿稀疏模型访问的补丁数受限 XOR 门压缩部分结构化 Transformer 剪枝",
+      "url": "DAC/2024/it-s-not-8b-retro-gaming-it-s-state-of-the-art-architectures-using-quantization-sparsity-and-compression/partially-structured-transformer-pruning-with-patch-limited-xor-gate-compression-for-stall-free-sparse-model-access/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · It's Not 8b Retro-Gaming, It's State-Of-The-Art Architectures Using Quantization, Sparsity, and Compression! · 面向无停顿稀疏模型访问的补丁数受限 XOR 门压缩部分结构化 Transformer 剪枝"
+    },
+    {
+      "title": "Partitioned Scheduling and Parallelism Assignment for Real-Time DNN Inference Tasks on Multi-TPU",
+      "title_zh": "多 TPU 上实时 DNN 推理任务的划分式调度与并行度分配",
+      "url": "DAC/2024/getting-real-in-real-time/partitioned-scheduling-and-parallelism-assignment-for-real-time-dnn-inference-tasks-on-multi-tpu/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Getting Real in Real-Time · 多 TPU 上实时 DNN 推理任务的划分式调度与并行度分配"
+    },
+    {
+      "title": "PathFuzz: Broadening Fuzzing Horizons with Footprint Memory for CPUs",
+      "title_zh": "PathFuzz：借助足迹内存拓展面向 CPU 的模糊测试视野",
+      "url": "DAC/2024/learn-and-fuzz/pathfuzz-broadening-fuzzing-horizons-with-footprint-memory-for-cpus/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Learn and Fuzz! · PathFuzz：借助足迹内存拓展面向 CPU 的模糊测试视野"
+    },
+    {
+      "title": "Performance-driven Analog Routing via Heterogeneous 3DGNN and Potential Relaxation",
+      "title_zh": "通过异构 3DGNN 与势松弛实现性能驱动的模拟布线",
+      "url": "DAC/2024/analog-design-verification-and-layout-synthesis-rethought/performance-driven-analog-routing-via-heterogeneous-3dgnn-and-potential-relaxation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Analog Design Verification and Layout Synthesis Rethought · 通过异构 3DGNN 与势松弛实现性能驱动的模拟布线"
+    },
+    {
+      "title": "PipeSSD: A Lock-free Pipelined SSD Firmware Design for Multi-core Architecture",
+      "title_zh": "PipeSSD：面向多核架构的无锁流水化 SSD 固件设计",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/pipessd-a-lock-free-pipelined-ssd-firmware-design-for-multi-core-architecture/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · PipeSSD：面向多核架构的无锁流水化 SSD 固件设计"
+    },
+    {
+      "title": "Planaria: Full Pattern Directed Heterogeneous Hardware Prefetcher with Efficient Bypass",
+      "title_zh": "Planaria：模式引导的跨页组合预取器",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/planaria-full-pattern-directed-heterogeneous-hardware-prefetcher-with-efficient-bypass/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · Planaria：模式引导的跨页组合预取器"
+    },
+    {
+      "title": "Plug Your Volt: Protecting Intel Processors against Dynamic Voltage Frequency Scaling based Fault Attacks",
+      "title_zh": "Plug Your Volt：保护 Intel 处理器抵御基于动态电压频率调节的故障攻击",
+      "url": "DAC/2024/new-frontiers-in-hardware-security/plug-your-volt-protecting-intel-processors-against-dynamic-voltage-frequency-scaling-based-fault-attacks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · New Frontiers in Hardware Security · Plug Your Volt：保护 Intel 处理器抵御基于动态电压频率调节的故障攻击"
+    },
+    {
+      "title": "PowPrediCT: Cross-Stage Power Prediction with Circuit-Transformation-Aware Learning",
+      "title_zh": "PowPrediCT：具有电路变换感知学习的跨阶段功耗预测",
+      "url": "DAC/2024/powering-the-future-from-modeling-simulation-to-prediction/powpredict-cross-stage-power-prediction-with-circuit-transformation-aware-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Powering the Future: From Modeling, Simulation to Prediction · PowPrediCT：具有电路变换感知学习的跨阶段功耗预测"
+    },
+    {
+      "title": "PowerLens: An Adaptive DVFS Framework for Optimizing Energy Efficiency in Deep Neural Networks",
+      "title_zh": "PowerLens：面向深度神经网络能效优化的自适应 DVFS 框架",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/powerlens-an-adaptive-dvfs-framework-for-optimizing-energy-efficiency-in-deep-neural-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · PowerLens：面向深度神经网络能效优化的自适应 DVFS 框架"
+    },
+    {
+      "title": "PowerRChol: Efficient Power Grid Analysis Based on Fast Randomized Cholesky Factorization",
+      "title_zh": "PowerRChol：基于快速随机化 Cholesky 分解的高效电源网格分析",
+      "url": "DAC/2024/powering-the-future-from-modeling-simulation-to-prediction/powerrchol-efficient-power-grid-analysis-based-on-fast-randomized-cholesky-factorization/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Powering the Future: From Modeling, Simulation to Prediction · PowerRChol：基于快速随机化 Cholesky 分解的高效电源网格分析"
+    },
+    {
+      "title": "Predicting Lemmas in Generalization of IC3",
+      "title_zh": "IC3 泛化过程中的引理预测",
+      "url": "DAC/2024/verified-visions-new-frontiers-in-formal-assurance/predicting-lemmas-in-generalization-of-ic3/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Verified Visions: New Frontiers in Formal Assurance · IC3 泛化过程中的引理预测"
+    },
+    {
+      "title": "QMark: Robust Watermarks for IP Protection of Quantized Large Language Models",
+      "title_zh": "EmMark：面向嵌入式量化大语言模型知识产权保护的鲁棒水印",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/qmark-robust-watermarks-for-ip-protection-of-quantized-large-language-models/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · EmMark：面向嵌入式量化大语言模型知识产权保护的鲁棒水印"
+    },
+    {
+      "title": "QUQ: Quadruplet Uniform Quantization for Efficient Vision Transformer Inference",
+      "title_zh": "QUQ：面向高效视觉 Transformer 推理的四元均匀量化",
+      "url": "DAC/2024/transforming-transformers-accelerating-transformer-models-for-vit-and-llms/quq-quadruplet-uniform-quantization-for-efficient-vision-transformer-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Transforming Transformers: Accelerating Transformer Models for ViT and LLMs · QUQ：面向高效视觉 Transformer 推理的四元均匀量化"
+    },
+    {
+      "title": "QuGeo: An End-to-end Quantum Learning Framework for Geoscience — A Case Study on Full-Waveform Inversion",
+      "title_zh": "QuGeo：面向地球科学的端到端量子学习框架——全波形反演案例研究",
+      "url": "DAC/2024/quantum-real-problem-solver/qugeo-an-end-to-end-quantum-learning-framework-for-geoscience-a-case-study-on-full-waveform-inversion/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Quantum Real Problem Solver · QuGeo：面向地球科学的端到端量子学习框架——全波形反演案例研究"
+    },
+    {
+      "title": "RCGP: An Automatic Synthesis Framework for Reversible Quantum-Flux-Parametron Logic Circuits based on Efficient Cartesian Genetic Programming",
+      "title_zh": "RCGP：基于高效笛卡尔遗传编程的可逆量子通量参变管逻辑电路自动综合框架",
+      "url": "DAC/2024/trapped-ions-neutral-atoms-flying-ancillas/rcgp-an-automatic-synthesis-framework-for-reversible-quantum-flux-parametron-logic-circuits-based-on-efficient-cartesian-genetic-programming/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Trapped Ions Neutral Atoms Flying Ancillas! · RCGP：基于高效笛卡尔遗传编程的可逆量子通量参变管逻辑电路自动综合框架"
+    },
+    {
+      "title": "RISC-V Instruction Set Extensions for Multi-Precision Integer Arithmetic",
+      "title_zh": "面向多精度整数运算的 RISC-V 指令集扩展",
+      "url": "DAC/2024/attacks-and-defenses-at-microarchitecture-level-and-beyond/risc-v-instruction-set-extensions-for-multi-precision-integer-arithmetic/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Attacks and Defenses at Microarchitecture Level and Beyond · 面向多精度整数运算的 RISC-V 指令集扩展"
+    },
+    {
+      "title": "RL-PTQ: RL-based Mixed Precision Quantization for Hybrid Vision Transformers",
+      "title_zh": "RL-PTQ：面向混合视觉 Transformer 的基于 RL 的混合精度量化",
+      "url": "DAC/2024/the-next-step-to-efficient-ai-number-formats-quantization-and-beyond/rl-ptq-rl-based-mixed-precision-quantization-for-hybrid-vision-transformers/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · The Next Step to Efficient AI: Number Formats, Quantization and Beyond · RL-PTQ：面向混合视觉 Transformer 的基于 RL 的混合精度量化"
+    },
+    {
+      "title": "RT-MDM: Real-Time Scheduling Framework for Multi-DNN on MCU Using External Memory",
+      "title_zh": "RT-MDM：在 MCU 上使用外部内存的多 DNN 实时调度框架",
+      "url": "DAC/2024/empowering-edge-intelligence-when-iot-devices-meet-ai/rt-mdm-real-time-scheduling-framework-for-multi-dnn-on-mcu-using-external-memory/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Empowering Edge Intelligence: When IoT Devices Meet AI · RT-MDM：在 MCU 上使用外部内存的多 DNN 实时调度框架"
+    },
+    {
+      "title": "RTGA: A Redundancy-free Accelerator for High-Performance Temporal Graph Neural Network Inference",
+      "title_zh": "RTGA：一种面向高性能时序图神经网络推理的无冗余加速器",
+      "url": "DAC/2024/charting-a-course-to-navigate-irregular-data-access-in-graph-neural-networks-and-beyond/rtga-a-redundancy-free-accelerator-for-high-performance-temporal-graph-neural-network-inference/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Charting a Course to Navigate Irregular Data Access in Graph Neural Networks and Beyond! · RTGA：一种面向高性能时序图神经网络推理的无冗余加速器"
+    },
+    {
+      "title": "RWriC: A Dynamic Writing Scheme for Variation Compensation for RRAM-based In-Memory Computing",
+      "title_zh": "RWriC：面向 RRAM 存内计算的偏差补偿动态写入方案",
+      "url": "DAC/2024/memories-have-a-mind-of-their-own/rwric-a-dynamic-writing-scheme-for-variation-compensation-for-rram-based-in-memory-computing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Have a Mind of Their Own · RWriC：面向 RRAM 存内计算的偏差补偿动态写入方案"
+    },
+    {
+      "title": "ReCG: ReRAM-Accelerated Sparse Conjugate Gradient",
+      "title_zh": "ReCG：ReRAM 加速的稀疏共轭梯度求解",
+      "url": "DAC/2024/memories-are-smarter-than-ever-before/recg-reram-accelerated-sparse-conjugate-gradient/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Are Smarter than Ever Before · ReCG：ReRAM 加速的稀疏共轭梯度求解"
+    },
+    {
+      "title": "Redistribution Layer Routing with Dynamic Via Insertion Under Irregular Via Structures",
+      "title_zh": "不规则过孔结构下的动态过孔插入再分布层布线",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/redistribution-layer-routing-with-dynamic-via-insertion-under-irregular-via-structure/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · 不规则过孔结构下的动态过孔插入再分布层布线"
+    },
+    {
+      "title": "Reducing DRAM Latency via In-situ Temperature- and Process-Variation-Aware Timing Detection and Adaption",
+      "title_zh": "通过原位温度与工艺偏差感知的时序检测与自适应降低 DRAM 延迟",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/reducing-dram-latency-via-in-situ-temperature-and-process-variation-aware-timing-detection-and-adaption/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · 通过原位温度与工艺偏差感知的时序检测与自适应降低 DRAM 延迟"
+    },
+    {
+      "title": "Revisiting Automatic Pipelining: Gate-level Forwarding and Speculation",
+      "title_zh": "重新审视自动流水化：门级前递与推测",
+      "url": "DAC/2024/advanced-logic-synthesis-improving-runtime-and-quality/revisiting-automatic-pipelining-gate-level-forwarding-and-speculation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced Logic Synthesis - Improving Runtime and Quality · 重新审视自动流水化：门级前递与推测"
+    },
+    {
+      "title": "RexBDDs: Reduction-on-Edge Complement-and-Swap Binary Decision Diagrams",
+      "title_zh": "RexBDDs：边约简的取补与交换二元决策图",
+      "url": "DAC/2024/verified-visions-new-frontiers-in-formal-assurance/rexbdds-reduction-on-edge-complement-and-swap-binary-decision-diagrams/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Verified Visions: New Frontiers in Formal Assurance · RexBDDs：边约简的取补与交换二元决策图"
+    },
+    {
+      "title": "S2RAM PUF: An Ultra-low Power Subthreshold SRAM PUF with Zero Bit Error Rate",
+      "title_zh": "S2RAM PUF：一种零误码率的超低功耗亚阈值 SRAM PUF",
+      "url": "DAC/2024/hardware-security-primitives/s2ram-puf-an-ultra-low-power-subthreshold-sram-puf-with-zero-bit-error-rate/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Hardware Security Primitives · S2RAM PUF：一种零误码率的超低功耗亚阈值 SRAM PUF"
+    },
+    {
+      "title": "SARIS: Accelerating Stencil Computations on Energy-Efficient RISC-V Compute Clusters with Indirect Stream Registers",
+      "title_zh": "SARIS：利用间接流寄存器在节能 RISC-V 计算集群上加速模板计算",
+      "url": "DAC/2024/modeling-software-and-architecture-just-got-smarter/saris-accelerating-stencil-computations-on-energy-efficient-risc-v-compute-clusters-with-indirect-stream-registers/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Modeling, Software, and Architecture Just Got Smarter · SARIS：利用间接流寄存器在节能 RISC-V 计算集群上加速模板计算"
+    },
+    {
+      "title": "SAS – A Framework for Symmetry-based Approximate Synthesis",
+      "title_zh": "SAS：一个基于对称性的近似综合框架",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/sas-a-framework-for-symmetry-based-approximate-synthesis/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · SAS：一个基于对称性的近似综合框架"
+    },
+    {
+      "title": "SC-GNN: A Communication-Efficient Semantic Compression for Distributed Training of GNNs",
+      "title_zh": "SC-GNN：面向 GNN 分布式训练的通信高效语义压缩",
+      "url": "DAC/2024/charting-a-course-to-navigate-irregular-data-access-in-graph-neural-networks-and-beyond/sc-gnn-a-communication-efficient-semantic-compression-for-distributed-training-of-gnns/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Charting a Course to Navigate Irregular Data Access in Graph Neural Networks and Beyond! · SC-GNN：面向 GNN 分布式训练的通信高效语义压缩"
+    },
+    {
+      "title": "SGM-PINN: Sampling Graphical Models for Faster Training of Physics-Informed Neural Networks",
+      "title_zh": "SGM-PINN：面向物理信息神经网络更快训练的采样图模型",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/sgm-pinn-sampling-graphical-models-for-faster-training-of-physics-informed-neural-networks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · SGM-PINN：面向物理信息神经网络更快训练的采样图模型"
+    },
+    {
+      "title": "SHERLOCK: Scheduling Efficient and Reliable Bulk Bitwise Operations in NVMs",
+      "title_zh": "SHERLOCK：在 NVM 中调度高效且可靠的批量按位运算",
+      "url": "DAC/2024/where-processing-in-memory-fits-best-in-the-system/sherlock-scheduling-efficient-and-reliable-bulk-bitwise-operations-in-nvms/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Processing-in-Memory Fits Best in the System · SHERLOCK：在 NVM 中调度高效且可靠的批量按位运算"
+    },
+    {
+      "title": "SMILE: LLC-based Shared Memory Expansion to Improve GPU Thread Level Parallelism",
+      "title_zh": "SMILE：基于 LLC 的共享内存扩展以提升 GPU 线程级并行性",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/smile-llc-based-shared-memory-expansion-to-improve-gpu-thread-level-parallelism/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · SMILE：基于 LLC 的共享内存扩展以提升 GPU 线程级并行性"
+    },
+    {
+      "title": "SMORE: Similarity-based Hyperdimensional Domain Adaptation for Multi-Sensor Time Series Classification",
+      "title_zh": "SMORE：面向多传感器时间序列分类的基于相似性的超维领域自适应",
+      "url": "DAC/2024/ai-paradigms-beyond-deep-neural-networks/smore-similarity-based-hyperdimensional-domain-adaptation-for-multi-sensor-time-series-classification/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Paradigms beyond Deep Neural Networks · SMORE：面向多传感器时间序列分类的基于相似性的超维领域自适应"
+    },
+    {
+      "title": "SPARK: An Efficient Hybrid Acceleration Architecture with Run-time Sparsity-Aware Scheduling for TinyML Learning",
+      "title_zh": "SPARK：面向 TinyML 学习的运行时稀疏感知调度高效混合加速架构",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/spark-an-efficient-hybrid-acceleration-architecture-with-run-time-sparsity-aware-scheduling-for-tinyml-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · SPARK：面向 TinyML 学习的运行时稀疏感知调度高效混合加速架构"
+    },
+    {
+      "title": "SPECRUN: The Danger of Speculative Runahead Execution in Processors",
+      "title_zh": "SPECRUN：处理器中推测式超前执行的危险",
+      "url": "DAC/2024/look-both-ways-before-you-cross/specrun-the-danger-of-speculative-runahead-execution-in-processors/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Look Both Ways Before You Cross\" · SPECRUN：处理器中推测式超前执行的危险"
+    },
+    {
+      "title": "SPFuzz: Stateful Path based Parallel Fuzzing for Protocols in Autonomous Vehicles",
+      "title_zh": "SPFuzz：面向自动驾驶汽车协议的基于有状态路径的并行模糊测试",
+      "url": "DAC/2024/challenging-the-autonomy-challenges/spfuzz-stateful-path-based-parallel-fuzzing-for-protocols-in-autonomous-vehicles/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Challenging the Autonomy Challenges · SPFuzz：面向自动驾驶汽车协议的基于有状态路径的并行模糊测试"
+    },
+    {
+      "title": "SSRE: Sensitivity-aware Single-particle Radiation Effects Simulation Framework in SoC Platforms based on SVM Algorithm",
+      "title_zh": "SSRESF：基于 SVM 算法的 SoC 平台敏感度感知单粒子辐射效应仿真框架",
+      "url": "DAC/2024/learn-and-fuzz/ssre-sensitivity-aware-single-particle-radiation-effects-simulation-framework-in-soc-platforms-based-on-svm-algorithm/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Learn and Fuzz! · SSRESF：基于 SVM 算法的 SoC 平台敏感度感知单粒子辐射效应仿真框架"
+    },
+    {
+      "title": "STAGGER: Enabling All-in-One Subarray Sensing for Efficient Module-level Processing in Open-Bitline ReRAM",
+      "title_zh": "STAGGER：在开位线 ReRAM 中实现一体化子阵列感测以支持高效的模块级处理",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/stagger-enabling-all-in-one-subarray-sensing-for-efficient-module-level-processing-in-open-bitline-reram/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · STAGGER：在开位线 ReRAM 中实现一体化子阵列感测以支持高效的模块级处理"
+    },
+    {
+      "title": "STING: Near-storage accelerator framework for scalable triangle counting and beyond",
+      "title_zh": "STING：面向可扩展三角形计数及更广泛应用的近存储加速器框架",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/sting-near-storage-accelerator-framework-for-scalable-triangle-counting-and-beyond/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · STING：面向可扩展三角形计数及更广泛应用的近存储加速器框架"
+    },
+    {
+      "title": "SWAT: Scalable and Efficient Window Attention-based Transformers Acceleration on FPGAs",
+      "title_zh": "SWAT：面向 FPGA 的可扩展高效窗口注意力 Transformer 加速",
+      "url": "DAC/2024/it-s-not-8b-retro-gaming-it-s-state-of-the-art-architectures-using-quantization-sparsity-and-compression/swat-scalable-and-efficient-window-attention-based-transformers-acceleration-on-fpgas/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · It's Not 8b Retro-Gaming, It's State-Of-The-Art Architectures Using Quantization, Sparsity, and Compression! · SWAT：面向 FPGA 的可扩展高效窗口注意力 Transformer 加速"
+    },
+    {
+      "title": "Safe Controller Synthesis for Nonlinear Systems via Reinforcement Learning and PAC Approximation",
+      "title_zh": "基于强化学习与 PAC 近似的非线性系统安全控制器综合",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/safe-controller-synthesis-for-nonlinear-systems-via-reinforcement-learning-and-pac-approximation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · 基于强化学习与 PAC 近似的非线性系统安全控制器综合"
+    },
+    {
+      "title": "ScaleFold: Reducing AlphaFold Initial Training Time to 10 Hours",
+      "title_zh": "ScaleFold：将 AlphaFold 初始训练时间缩短至 10 小时",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/scalefold-reducing-alphafold-initial-training-time-to-10-hours/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · ScaleFold：将 AlphaFold 初始训练时间缩短至 10 小时"
+    },
+    {
+      "title": "SecPaging: Secure Enclave Paging with Hardware-Enforced Protection against Controlled-Channel Attacks",
+      "title_zh": "SecPaging：以硬件强制防护抵御受控信道攻击的安全飞地分页机制",
+      "url": "DAC/2024/what-s-your-best-side/secpaging-secure-enclave-paging-with-hardware-enforced-protection-against-controlled-channel-attacks/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · What's Your Best Side? · SecPaging：以硬件强制防护抵御受控信道攻击的安全飞地分页机制"
+    },
+    {
+      "title": "Series-Parallel Hybrid SOT-MRAM Computing-in-Memory Macro with Multi-Method Modulation for High Area and Energy Efficiency",
+      "title_zh": "面向高面积效率与高能效的串并联混合 SOT-MRAM 存内计算宏单元与多方法调制",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/series-parallel-hybrid-sot-mram-computing-in-memory-macro-with-multi-method-modulation-for-high-area-and-energy-efficiency/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · 面向高面积效率与高能效的串并联混合 SOT-MRAM 存内计算宏单元与多方法调制"
+    },
+    {
+      "title": "Sharry: An Efficient and Sharing Far Memory System",
+      "title_zh": "Sharry：一种高效且可共享的远端内存系统",
+      "url": "DAC/2024/ai-efficiency-from-far-memory-to-cross-platform-performance/sharry-an-efficient-and-sharing-far-memory-system/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Efficiency From Far Memory to Cross-Platform Performance · Sharry：一种高效且可共享的远端内存系统"
+    },
+    {
+      "title": "Size-Optimized Depth-Constrained Large Parallel Prefix Circuits",
+      "title_zh": "面积优化的深度约束大规模并行前缀电路",
+      "url": "DAC/2024/advanced-logic-synthesis-improving-runtime-and-quality/size-optimized-depth-constrained-large-parallel-prefix-circuits/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced Logic Synthesis - Improving Runtime and Quality · 面积优化的深度约束大规模并行前缀电路"
+    },
+    {
+      "title": "SkyPlace: A New Mixed-size Placement Framework using Modularity-based Clustering and SDP Relaxation",
+      "title_zh": "SkyPlace：一种基于模块度聚类与半定规划松弛的混合尺寸布局新框架",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/skyplace-a-new-mixed-size-placement-framework-using-modularity-based-clustering-and-sdp-relaxation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · SkyPlace：一种基于模块度聚类与半定规划松弛的混合尺寸布局新框架"
+    },
+    {
+      "title": "SmartATPG: Learning-based Automatic Test Pattern Generation with Graph Convolutional Network and Reinforcement Learning",
+      "title_zh": "SmartATPG：基于图卷积网络与强化学习的学习型自动测试图案生成",
+      "url": "DAC/2024/advanced-in-silicon-lifecycle-management-test/smartatpg-a-learning-based-automatic-test-pattern-generation-with-graph-convolutional-network-and-reinforcement-learning/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Advanced in Silicon Lifecycle Management & Test · SmartATPG：基于图卷积网络与强化学习的学习型自动测试图案生成"
+    },
+    {
+      "title": "SpARC: Token Similarity-Aware Sparse Attention Transformer Accelerator via Row-wise Clustering",
+      "title_zh": "SpARC：通过行级聚类实现的 token 相似性感知稀疏注意力 Transformer 加速器",
+      "url": "DAC/2024/efficient-acceleration-strategies-for-transformers-from-token-similarity-to-weight-sparsity/sparc-token-similarity-aware-sparse-attention-transformer-accelerator-via-row-wise-clustering/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Efficient Acceleration Strategies for Transformers: From Token Similarity to Weight Sparsity · SpARC：通过行级聚类实现的 token 相似性感知稀疏注意力 Transformer 加速器"
+    },
+    {
+      "title": "SpREM: Exploiting Hamming Sparsity for Fast Quantum Readout Error Mitigation",
+      "title_zh": "SpREM：利用汉明稀疏性实现快速量子读出误差缓解",
+      "url": "DAC/2024/fix-quantum-errors-to-win-bqskits/sprem-exploiting-hamming-sparsity-for-fast-quantum-readout-error-mitigation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Fix Quantum Errors to Win BQSKits · SpREM：利用汉明稀疏性实现快速量子读出误差缓解"
+    },
+    {
+      "title": "SpaHet: A Software/Hardware Co-design for Accelerating Heterogeneous-Sparsity based Sparse Matrix Multiplication",
+      "title_zh": "SpaHet：面向异构稀疏性稀疏矩阵乘法加速的软硬件协同设计",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/spahet-a-software-hardware-co-design-for-accelerating-heterogeneous-sparsity-based-sparse-matrix-multiplication/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · SpaHet：面向异构稀疏性稀疏矩阵乘法加速的软硬件协同设计"
+    },
+    {
+      "title": "SpectraFlux: Harnessing the Flow of Multi-FPGA in Mass Spectrometry Clustering",
+      "title_zh": "SpectraFlux：在质谱聚类中驾驭多 FPGA 的数据流",
+      "url": "DAC/2024/heterogeneous-and-reconfigurable-architecture-applications-and-tools/spectraflux-harnessing-the-flow-of-multi-fpga-in-mass-spectrometry-clustering/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Heterogeneous and Reconfigurable Architecture: Applications and Tools · SpectraFlux：在质谱聚类中驾驭多 FPGA 的数据流"
+    },
+    {
+      "title": "SymPhase: Phase Symbolization for Fast Simulation of Stabilizer Circuits",
+      "title_zh": "SymPhase：面向稳定子电路快速仿真的相位符号化",
+      "url": "DAC/2024/fix-quantum-errors-to-win-bqskits/symphase-phase-symbolization-for-fast-simulation-of-stabilizer-circuits/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Fix Quantum Errors to Win BQSKits · SymPhase：面向稳定子电路快速仿真的相位符号化"
+    },
+    {
+      "title": "Symbolic Quick Error Detection by Semantically Equivalent Program Execution",
+      "title_zh": "SEPE-SQED：通过语义等价程序执行的符号化快速错误检测",
+      "url": "DAC/2024/verified-visions-new-frontiers-in-formal-assurance/symbolic-quick-error-detection-by-semantically-equivalent-program-execution/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Verified Visions: New Frontiers in Formal Assurance · SEPE-SQED：通过语义等价程序执行的符号化快速错误检测"
+    },
+    {
+      "title": "Synthesis of Compact Flow-based Computing Circuits from Boolean Expressions",
+      "title_zh": "由布尔表达式综合紧凑的流式计算电路",
+      "url": "DAC/2024/stco-for-embedded-compute-in-memory-devices-and-circuits/synthesis-of-compact-flow-based-computing-circuits-from-boolean-expressions/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · STCO for Embedded Compute in Memory Devices and Circuits · 由布尔表达式综合紧凑的流式计算电路"
+    },
+    {
+      "title": "Synthesis of Resource-Efficient Superconducting Circuits with Clock-Free Alternating Logic",
+      "title_zh": "基于无时钟交替逻辑的资源高效超导电路综合",
+      "url": "DAC/2024/hls-emerging-techniques-for-synthesis/synthesis-of-resource-efficient-superconducting-circuits-with-clock-free-alternating-logic/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · HLS & Emerging Techniques for Synthesis · 基于无时钟交替逻辑的资源高效超导电路综合"
+    },
+    {
+      "title": "TAPMM: A Traffic-Aware Page Mapping Method for Multi-level NUMA Systems",
+      "title_zh": "TAPMM：面向多级 NUMA 系统的流量感知页映射方法",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/tapmm-a-traffic-aware-page-mapping-method-for-multi-level-numa-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · TAPMM：面向多级 NUMA 系统的流量感知页映射方法"
+    },
+    {
+      "title": "TBNet: A Neural Architectural Defense Framework Facilitating DNN Model Protection in Trusted Execution Environments",
+      "title_zh": "TBNet：一种在可信执行环境中实现 DNN 模型防护的神经网络架构防护框架",
+      "url": "DAC/2024/glitz-glam-and-binary-jam-a-symphony-of-new-security-trends-for-deep-neural-networks/tbnet-a-neural-architectural-defense-framework-facilitating-dnn-model-protection-in-trusted-execution-environments/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Glitz, Glam, and Binary Jam: A Symphony of New Security Trends for Deep Neural Networks · TBNet：一种在可信执行环境中实现 DNN 模型防护的神经网络架构防护框架"
+    },
+    {
+      "title": "TIGA: Towards Efficient Near Data Processing in SmartNICs-based Disaggregated Memory Systems",
+      "title_zh": "TIGA：面向基于 SmartNIC 的内存解耦系统的高效近数据处理",
+      "url": "DAC/2024/some-things-are-best-left-in-near-memories/tiga-towards-efficient-near-data-processing-in-smartnics-based-disaggregated-memory-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Some Things are Best Left In/Near Memories · TIGA：面向基于 SmartNIC 的内存解耦系统的高效近数据处理"
+    },
+    {
+      "title": "TITAN: A Fast and Distributed Large-Scale Trapped-Ion NISQ Computer",
+      "title_zh": "TITAN：一台分布式大规模捕获离子 NISQ 计算机",
+      "url": "DAC/2024/trapped-ions-neutral-atoms-flying-ancillas/titan-a-fast-and-distributed-large-scale-trapped-ion-nisq-computer/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Trapped Ions Neutral Atoms Flying Ancillas! · TITAN：一台分布式大规模捕获离子 NISQ 计算机"
+    },
+    {
+      "title": "TSAcc: An Efficient \\underline{T}empo-\\underline{S}patial Similarity Aware \\underline{Acc}elerator for Attention Acceleration",
+      "title_zh": "TSAcc：一种面向注意力加速的高效时空相似性感知加速器",
+      "url": "DAC/2024/transforming-transformers-accelerating-transformer-models-for-vit-and-llms/tsacc-an-efficient-underline-t-empo-underline-s-patial-similarity-aware-underline-acc-elerator-for-attention-acceleration/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Transforming Transformers: Accelerating Transformer Models for ViT and LLMs · TSAcc：一种面向注意力加速的高效时空相似性感知加速器"
+    },
+    {
+      "title": "Tatoo: A Flexible Hardware Platform for Binary-Only Fuzzing",
+      "title_zh": "Tatoo：面向仅二进制模糊测试的灵活硬件平台",
+      "url": "DAC/2024/look-both-ways-before-you-cross/tatoo-a-flexible-hardware-platform-for-binary-only-fuzzing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Look Both Ways Before You Cross\" · Tatoo：面向仅二进制模糊测试的灵活硬件平台"
+    },
+    {
+      "title": "Thermal Resistance Network Derivative (TREND) Model for Efficient Thermal Simulation and Design of ICs and Packages",
+      "title_zh": "面向 IC 与封装高效热仿真和设计的热阻网络导数（TREND）模型",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/thermal-resistance-network-derivative-trend-model-for-efficient-thermal-simulation-and-design-of-ics-and-packages/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · 面向 IC 与封装高效热仿真和设计的热阻网络导数（TREND）模型"
+    },
+    {
+      "title": "ThermalScope: A Practical Interrupt Side Channel Attack Based On Thermal Event Interrupts",
+      "title_zh": "ThermalScope：一种基于热事件中断的实用中断侧信道攻击",
+      "url": "DAC/2024/what-s-your-best-side/thermalscope-a-practical-interrupt-side-channel-attack-based-on-thermal-event-interrupts/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · What's Your Best Side? · ThermalScope：一种基于热事件中断的实用中断侧信道攻击"
+    },
+    {
+      "title": "Token-Picker: Accelerating Attention in Text Generation with Minimized Memory Transfer via Probability Estimation",
+      "title_zh": "Token-Picker：通过概率估计最小化内存传输以加速文本生成中的注意力",
+      "url": "DAC/2024/efficient-acceleration-strategies-for-transformers-from-token-similarity-to-weight-sparsity/token-picker-accelerating-attention-in-text-generation-with-minimized-memory-transfer-via-probability-estimation/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Efficient Acceleration Strategies for Transformers: From Token Similarity to Weight Sparsity · Token-Picker：通过概率估计最小化内存传输以加速文本生成中的注意力"
+    },
+    {
+      "title": "Top-Level Routing for Multiply-Instantiated Blocks with Topology Hashing",
+      "title_zh": "基于拓扑哈希的多重实例化模块顶层布线",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/top-level-routing-for-multiply-instantiated-blocks-with-topology-hashing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · 基于拓扑哈希的多重实例化模块顶层布线"
+    },
+    {
+      "title": "Toward Controllable Hierarchical Clock Tree Synthesis with Skew-Latency-Load Tree",
+      "title_zh": "面向基于偏斜-延迟-负载树的可控层次化时钟树综合",
+      "url": "DAC/2024/on-the-right-path-navigating-the-maze-of-routing-and-clock-tree-synthesis/toward-controllable-hierarchical-clock-tree-synthesis-with-skew-latency-load-tree/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · On the Right Path: Navigating the Maze of Routing and Clock Tree Synthesis! · 面向基于偏斜-延迟-负载树的可控层次化时钟树综合"
+    },
+    {
+      "title": "Toward High-Accuracy, Programmable Extreme-Edge Intelligence for Neuromorphic Vision Sensors utilizing Magnetic Domain Wall Motion-based MTJ",
+      "title_zh": "面向神经形态视觉传感器的高性能可编程极限边缘智能：基于磁畴壁运动 MTJ 的方案",
+      "url": "DAC/2024/memories-are-smarter-than-ever-before/toward-high-accuracy-programmable-extreme-edge-intelligence-for-neuromorphic-vision-sensors-utilizing-magnetic-domain-wall-motion-based-mtj/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Are Smarter than Ever Before · 面向神经形态视觉传感器的高性能可编程极限边缘智能：基于磁畴壁运动 MTJ 的方案"
+    },
+    {
+      "title": "Towards Cost-Effective High-Throughput End Station Design for Time-Sensitive Networking (TSN)",
+      "title_zh": "面向时间敏感网络（TSN）的低成本实时高吞吐终端站设计",
+      "url": "DAC/2024/getting-real-in-real-time/towards-cost-effective-high-throughput-end-station-design-for-time-sensitive-networking-tsn/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Getting Real in Real-Time · 面向时间敏感网络（TSN）的低成本实时高吞吐终端站设计"
+    },
+    {
+      "title": "Towards Efficient SRAM-PIM Architecture Design by Exploiting Unstructured Bit-Level Sparsity",
+      "title_zh": "利用非结构化比特级稀疏性实现高效的 SRAM-PIM 架构设计",
+      "url": "DAC/2024/memories-are-smarter-than-ever-before/towards-efficient-sram-pim-architecture-design-by-exploiting-unstructured-bit-level-sparsity/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Memories Are Smarter than Ever Before · 利用非结构化比特级稀疏性实现高效的 SRAM-PIM 架构设计"
+    },
+    {
+      "title": "Towards High-Performance Virtual Platforms: A Parallelization Strategy for SystemC TLM-2.0 CPU Models",
+      "title_zh": "面向高性能虚拟平台：SystemC TLM-2.0 CPU 模型的并行化策略",
+      "url": "DAC/2024/edgevolution-transforming-edge-computing-paradigms/towards-high-performance-virtual-platforms-a-parallelization-strategy-for-systemc-tlm-2-0-cpu-models/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Edgevolution: Transforming Edge Computing Paradigms · 面向高性能虚拟平台：SystemC TLM-2.0 CPU 模型的并行化策略"
+    },
+    {
+      "title": "Towards Redundancy-Free Recommendation Model Training via Reusable-aware Near-Memory Processing",
+      "title_zh": "基于可复用感知近内存处理的无冗余推荐模型训练",
+      "url": "DAC/2024/where-processing-in-memory-fits-best-in-the-system/towards-redundancy-free-recommendation-model-training-via-reusable-aware-near-memory-processing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Processing-in-Memory Fits Best in the System · 基于可复用感知近内存处理的无冗余推荐模型训练"
+    },
+    {
+      "title": "TraceFormer: S-parameter Prediction Framework for PCB Traces based on Graph Transformer",
+      "title_zh": "TraceFormer：基于图 Transformer 的 PCB 走线 S 参数预测框架",
+      "url": "DAC/2024/analog-design-verification-and-layout-synthesis-rethought/traceformer-s-parameter-prediction-framework-for-pcb-traces-based-on-graph-transformer/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Analog Design Verification and Layout Synthesis Rethought · TraceFormer：基于图 Transformer 的 PCB 走线 S 参数预测框架"
+    },
+    {
+      "title": "TrafficHD: Efficient Hyperdimensional Computing for Real-Time Network Traffic Analytics",
+      "title_zh": "TrafficHD：面向实时网络流量分析的高效超维计算",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/traffichd-efficient-hyperdimensional-computing-for-real-time-network-traffic-analytics/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · TrafficHD：面向实时网络流量分析的高效超维计算"
+    },
+    {
+      "title": "TraiNDSim: A Simulation Framework for Comprehensive Performance Evaluation of Neuromorphic Devices for On-Chip Training",
+      "title_zh": "TraiNDSim：面向片上训练、用于全面评估神经形态器件性能的仿真框架",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/traindsim-a-simulation-framework-for-comprehensive-performance-evaluation-of-neuromorphic-devices-for-on-chip-training/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · TraiNDSim：面向片上训练、用于全面评估神经形态器件性能的仿真框架"
+    },
+    {
+      "title": "Trapped by Your WORDs: (Ab)using Processor Exception for Generic Binary Instrumentation on Bare-metal Embedded Devices",
+      "title_zh": "被 WORD 所困：（滥）用处理器异常实现裸机嵌入式固件的二进制插桩",
+      "url": "DAC/2024/look-both-ways-before-you-cross/trapped-by-your-words-ab-using-processor-exception-for-generic-binary-instrumentation-on-bare-metal-embedded-devices/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Look Both Ways Before You Cross\" · 被 WORD 所困：（滥）用处理器异常实现裸机嵌入式固件的二进制插桩"
+    },
+    {
+      "title": "Triplet Network-Based DNA Encoding for Enhanced Similarity Image Retrieval",
+      "title_zh": "基于三元组网络的 DNA 编码用于增强相似图像检索",
+      "url": "DAC/2024/buckle-up-for-next-generation-computing-models-and-hardware/triplet-network-based-dna-encoding-for-enhanced-similarity-image-retrieval/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Buckle Up for Next Generation Computing Models and Hardware · 基于三元组网络的 DNA 编码用于增强相似图像检索"
+    },
+    {
+      "title": "Uncovering Software-Based Power Side-Channel Attacks on Apple M1/M2 Systems",
+      "title_zh": "揭示针对 Apple M1/M2 系统的基于软件的功耗侧信道攻击",
+      "url": "DAC/2024/new-frontiers-in-hardware-security/uncovering-software-based-power-side-channel-attacks-on-apple-m1-m2-systems/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · New Frontiers in Hardware Security · 揭示针对 Apple M1/M2 系统的基于软件的功耗侧信道攻击"
+    },
+    {
+      "title": "Unleashing the Potential of AQFP Logic Placement via Entanglement Entropy and Projection",
+      "title_zh": "通过纠缠熵与投影释放 AQFP 逻辑布局的潜力",
+      "url": "DAC/2024/speedy-innovative-strategies-for-synthesis-placement-drc-and-yield/unleashing-the-potential-of-aqfp-logic-placement-via-entanglement-entropy-and-projection/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · SPeeDY: Innovative Strategies for Synthesis, Placement, DRC, and Yield · 通过纠缠熵与投影释放 AQFP 逻辑布局的潜力"
+    },
+    {
+      "title": "Unleashing the Power of T1-cells in SFQ Arithmetic Circuits",
+      "title_zh": "释放 T1 单元在 SFQ 算术电路中的威力",
+      "url": "DAC/2024/multiverse-of-emerging-technologies-for-computing-and-optimization/unleashing-the-power-of-t1-cells-in-sfq-arithmetic-circuits/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Multiverse of Emerging Technologies for Computing and Optimization · 释放 T1 单元在 SFQ 算术电路中的威力"
+    },
+    {
+      "title": "UpDLRM: Accelerating Personalized Recommendation using Real-World PIM Architecture",
+      "title_zh": "UpDLRM：利用真实存内处理架构加速个性化推荐",
+      "url": "DAC/2024/where-processing-in-memory-fits-best-in-the-system/updlrm-accelerating-personalized-recommendation-using-real-world-pim-architecture/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Processing-in-Memory Fits Best in the System · UpDLRM：利用真实存内处理架构加速个性化推荐"
+    },
+    {
+      "title": "Using Probabilistic Model Rollouts to Boost the Sample Efficiency of Reinforcement Learning for Automated Analog Circuit Sizing",
+      "title_zh": "利用概率模型推演提升自动化模拟电路尺寸设计中强化学习的样本效率",
+      "url": "DAC/2024/ai-for-analog-synthesis/using-probabilistic-model-rollouts-to-boost-the-sample-efficiency-of-reinforcement-learning-for-automated-analog-circuit-sizing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI for Analog Synthesis · 利用概率模型推演提升自动化模拟电路尺寸设计中强化学习的样本效率"
+    },
+    {
+      "title": "VAE-HDC: Efficient and Secure Hyper-dimensional Encoder Leveraging Variation Analog Entropy",
+      "title_zh": "VAE-HDC：利用变化型模拟熵的高效安全超维编码器",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/vae-hdc-efficient-and-secure-hyper-dimensional-encoder-leveraging-variation-analog-entropy/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · VAE-HDC：利用变化型模拟熵的高效安全超维编码器"
+    },
+    {
+      "title": "VARADE: a Variational-based AutoRegressive model for Anomaly Detection on the Edge",
+      "title_zh": "VARADE：一种面向边缘异常检测的基于变分的自回归模型",
+      "url": "DAC/2024/foundation-models-for-eda-and-beyond/varade-a-variational-based-autoregressive-model-for-anomaly-detection-on-the-edge/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Foundation Models for EDA and Beyond · VARADE：一种面向边缘异常检测的基于变分的自回归模型"
+    },
+    {
+      "title": "VITA: ViT Acceleration for Efficient 3D Human Mesh Recovery via Hardware-Algorithm Co-Design",
+      "title_zh": "VITA：通过硬件-算法协同设计实现高效 3D 人体网格恢复的 ViT 加速",
+      "url": "DAC/2024/transforming-transformers-accelerating-transformer-models-for-vit-and-llms/vita-vit-acceleration-for-efficient-3d-human-mesh-recovery-via-hardware-algorithm-co-design/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Transforming Transformers: Accelerating Transformer Models for ViT and LLMs · VITA：通过硬件-算法协同设计实现高效 3D 人体网格恢复的 ViT 加速"
+    },
+    {
+      "title": "VVIP: Versatile Vertical Indexing Processor for Edge Computing",
+      "title_zh": "VVIP：面向边缘计算的多功能垂直索引处理器",
+      "url": "DAC/2024/from-conception-to-deployment-a-journey-in-cps-and-iot-design/vvip-versatile-vertical-indexing-processor-for-edge-computing/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · From Conception to Deployment, a Journey in CPS and IoT Design · VVIP：面向边缘计算的多功能垂直索引处理器"
+    },
+    {
+      "title": "ViT-slice: End-to-end Vision Transformer Accelerator with Bit-slice Algorithm",
+      "title_zh": "ViT-slice：采用位切片算法的端到端 Vision Transformer 加速器",
+      "url": "DAC/2024/efficient-acceleration-strategies-for-transformers-from-token-similarity-to-weight-sparsity/vit-slice-end-to-end-vision-transformer-accelerator-with-bit-slice-algorithm/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Efficient Acceleration Strategies for Transformers: From Token Similarity to Weight Sparsity · ViT-slice：采用位切片算法的端到端 Vision Transformer 加速器"
+    },
+    {
+      "title": "Voronoi Diagram-based Multiple Power Plane Generation on Redistribution Layers in 3D ICs",
+      "title_zh": "3D IC 中基于 Voronoi 图的再分布层多电源/地平面生成",
+      "url": "DAC/2024/silicon-stairways-climbing-the-layers-of-3d-ic-innovation/voronoi-diagram-based-multiple-power-plane-generation-on-redistribution-layers-in-3d-ics/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Silicon Stairways: Climbing the Layers of 3D IC Innovation · 3D IC 中基于 Voronoi 图的再分布层多电源/地平面生成"
+    },
+    {
+      "title": "Whisper: Timing the Transient Execution to Leak Secrets and Break KASLR",
+      "title_zh": "Whisper：对瞬时执行进行计时，以泄露机密并破解 KASLR",
+      "url": "DAC/2024/what-s-your-best-side/whisper-timing-the-transient-execution-to-leak-secrets-and-break-kaslr/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · What's Your Best Side? · Whisper：对瞬时执行进行计时，以泄露机密并破解 KASLR"
+    },
+    {
+      "title": "WinoGen: A Highly Configurable Winograd Convolution IP Generator for Efficient CNN Acceleration on FPGA",
+      "title_zh": "WinoGen：面向 FPGA 上高效 CNN 加速的高可配置 Winograd 卷积 IP 生成器",
+      "url": "DAC/2024/accelerators-and-cache-memories-meet-heterogeneous-architectures/winogen-a-highly-configurable-winograd-convolution-ip-generator-for-efficient-cnn-acceleration-on-fpga/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Accelerators and Cache Memories Meet Heterogeneous Architectures · WinoGen：面向 FPGA 上高效 CNN 加速的高可配置 Winograd 卷积 IP 生成器"
+    },
+    {
+      "title": "ZeroTetris: A Spacial Feature Similarity-based Sparse MLP Engine for Neural Volume Rendering",
+      "title_zh": "ZeroTetris：面向神经体渲染的基于空间特征相似性的稀疏 MLP 引擎",
+      "url": "DAC/2024/where-analog-digital-and-ml-ai-meet/zerotetris-a-spacial-feature-similarity-based-sparse-mlp-engine-for-neural-volume-rendering/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Where Analog, Digital, and ML/AI Meet! · ZeroTetris：面向神经体渲染的基于空间特征相似性的稀疏 MLP 引擎"
+    },
+    {
+      "title": "Zeroth-Order Optimization of Optical Neural Networks with Linear Combination Natural Gradient and Calibrated Model",
+      "title_zh": "基于线性组合自然梯度与校准模型的光学神经网络零阶优化",
+      "url": "DAC/2024/ai-paradigms-beyond-deep-neural-networks/zeroth-order-optimization-of-optical-neural-networks-with-linear-combination-natural-gradient-and-calibrated-model/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · AI Paradigms beyond Deep Neural Networks · 基于线性组合自然梯度与校准模型的光学神经网络零阶优化"
+    },
+    {
+      "title": "inGRASS: Incremental Graph Spectral Sparsification via Low-Resistance-Diameter Decomposition",
+      "title_zh": "inGRASS：通过低电阻直径分解实现的增量图谱稀疏化",
+      "url": "DAC/2024/analog-design-verification-and-layout-synthesis-rethought/ingrass-incremental-graph-spectral-sparsification-via-low-resistance-diameter-decomposition/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · Analog Design Verification and Layout Synthesis Rethought · inGRASS：通过低电阻直径分解实现的增量图谱稀疏化"
+    },
+    {
+      "title": "zeroTT: A Two-Step State Transition Avoidance Scheme for MLC STT-RAM",
+      "title_zh": "zeroTT：面向 MLC STT-RAM 的两步状态转换规避方案",
+      "url": "DAC/2024/memory-is-the-scribe-of-the-soul-be-it-volatile-or-not/zerott-a-two-step-state-transition-avoidance-scheme-for-mlc-stt-ram/",
+      "conf": "DAC 2024",
+      "summary": "DAC 2024 · \"Memory Is the Scribe of the Soul\" Be It Volatile or Not · zeroTT：面向 MLC STT-RAM 的两步状态转换规避方案"
     },
     {
       "title": "Accelerating Privacy-Preserving Machine Learning With GeniBatch",

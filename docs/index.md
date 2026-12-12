@@ -122,6 +122,7 @@ hide:
   <div class="conf-cube__years">
     <a class="conf-cube__year-link" href="DAC/2026/">2026</a>
     <a class="conf-cube__year-link" href="DAC/2025/">2025</a>
+    <a class="conf-cube__year-link" href="DAC/2024/">2024</a>
   </div>
 </div>
 
