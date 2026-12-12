@@ -143,6 +143,7 @@ hide:
   <div class="conf-cube__years">
     <a class="conf-cube__year-link" href="SC/2026/">2026</a>
     <a class="conf-cube__year-link" href="SC/2025/">2025</a>
+    <a class="conf-cube__year-link" href="SC/2024/">2024</a>
   </div>
 </div>
 
@@ -174,6 +175,7 @@ hide:
   <div class="conf-cube__years">
     <a class="conf-cube__year-link" href="ATC/2026/">2026</a>
     <a class="conf-cube__year-link" href="ATC/2025/">2025</a>
+    <a class="conf-cube__year-link" href="ATC/2024/">2024</a>
   </div>
 </div>
 

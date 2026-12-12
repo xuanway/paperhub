@@ -4149,6 +4149,175 @@ nav:
         - "ACM Gordon Bell Finalists Presentations": SC/2025/acm_gordon_bell_finalists_presentations/index.md
         - "Ab-Initio Quantum Transport with the GW Approximation, 42,240 Atoms, and Sustained Exascale Performance": SC/2025/acm_gordon_bell_finalists_presentations/ab_initio_quantum_transport_with_the_gw_approximation_42_240_atoms_and_sustained_exascale_performance.md
         - "ORBIT-2: Scaling Exascale Vision Foundation Models for Weather and Climate Downscaling": SC/2025/acm_gordon_bell_finalists_presentations/orbit_2_scaling_exascale_vision_foundation_models_for_weather_and_climate_downscaling.md
+    - SC 2024 (99):
+      - SC 2024: SC/2024/index.md
+      - "Energy and Carbon-Efficient Architectures (3)":
+        - "Energy and Carbon-Efficient Architectures": SC/2024/energy-and-carbon-efficient-architectures/index.md
+        - "M3XU: Achieving High-Precision and Complex Matrix Multiplication with Low-Precision MXUs": SC/2024/energy-and-carbon-efficient-architectures/m3xu-achieving-high-precision-and-complex-matrix-multiplication-with-low-precision-mxus.md
+        - "Hydrogen: Contention-Aware Hybrid Memory for Heterogeneous CPU-GPU Architectures": SC/2024/energy-and-carbon-efficient-architectures/hydrogen-contention-aware-hybrid-memory-for-heterogeneous-cpu-gpu-architectures.md
+        - "ECOLIFE: Carbon-Aware Serverless Function Scheduling for Sustainable Computing": SC/2024/energy-and-carbon-efficient-architectures/ecolife-carbon-aware-serverless-function-scheduling-for-sustainable-computing.md
+      - "High-Performance Compression and I/O Management (3)":
+        - "High-Performance Compression and I/O Management": SC/2024/high-performance-compression-and-i-o-management/index.md
+        - "High-ratio Scientific Lossy Compression on GPUs with Optimized Multi-level Interpolation": SC/2024/high-performance-compression-and-i-o-management/high-ratio-scientific-lossy-compression-on-gpus-with-optimized-multi-level-interpolation.md
+        - "Tango: A Cross-layer Approach to Managing I/O Interference over Local Ephemeral Storage": SC/2024/high-performance-compression-and-i-o-management/tango-a-cross-layer-approach-to-managing-i-o-interference-over-local-ephemeral-storage.md
+        - "cuSZp2: A GPU Lossy Compressor with Extreme Throughput and Optimized Compression Ratio": SC/2024/high-performance-compression-and-i-o-management/cuszp2-a-gpu-lossy-compressor-with-extreme-throughput-and-optimized-compression-ratio.md
+      - "Workflow Characterization and Optimization (3)":
+        - "Workflow Characterization and Optimization": SC/2024/workflow-characterization-and-optimization/index.md
+        - "LLM-Pilot: Characterize and Optimize Performance of your LLM Inference Services": SC/2024/workflow-characterization-and-optimization/llm-pilot-characterize-and-optimize-performance-of-your-llm-inference-services.md
+        - "DFTracer: An Analysis-Friendly Data Flow Tracer for AI-Driven Workflows": SC/2024/workflow-characterization-and-optimization/dftracer-an-analysis-friendly-data-flow-tracer-for-ai-driven-workflows.md
+        - "Efficient Weighted Graph Matching on GPUs": SC/2024/workflow-characterization-and-optimization/efficient-weighted-graph-matching-on-gpus.md
+      - "Compiler Analysis and Code Generation (3)":
+        - "Compiler Analysis and Code Generation": SC/2024/compiler-analysis-and-code-generation/index.md
+        - "Automated Code Generation of High-Order Stencils for a Dataflow Architecture": SC/2024/compiler-analysis-and-code-generation/automated-code-generation-of-high-order-stencils-for-a-dataflow-architecture.md
+        - "Moirae: Generating High-Performance Composite Stencil Programs with Global Optimizations": SC/2024/compiler-analysis-and-code-generation/moirae-generating-high-performance-composite-stencil-programs-with-global-optimizations.md
+        - "autoGEMM: Pushing the Limits of Irregular Matrix Multiplication on Arm Architectures": SC/2024/compiler-analysis-and-code-generation/autogemm-pushing-the-limits-of-irregular-matrix-multiplication-on-arm-architectures.md
+      - "Power Management and Cooling (3)":
+        - "Power Management and Cooling": SC/2024/power-management-and-cooling/index.md
+        - "Accurate and Convenient Energy Measurements for GPUs: A Detailed Study of NVIDIA GPU's Built-in Power Sensor": SC/2024/power-management-and-cooling/accurate-and-convenient-energy-measurements-for-gpus-a-detailed-study-of-nvidia-gpu-s-built-in-power-sensor.md
+        - "A Digital Twin Framework for Liquid-cooled Supercomputers as Demonstrated at Exascale": SC/2024/power-management-and-cooling/a-digital-twin-framework-for-liquid-cooled-supercomputers-as-demonstrated-at-exascale.md
+        - "Toward Sustainable HPC: In-Production Deployment of Incentive-Based Power Efficiency Mechanism on the Fugaku Supercomputer": SC/2024/power-management-and-cooling/toward-sustainable-hpc-in-production-deployment-of-incentive-based-power-efficiency-mechanism-on-the-fugaku-supercomputer.md
+      - "Scheduling (3)":
+        - "Scheduling": SC/2024/scheduling/index.md
+        - "Towards Highly Compatible IO-aware Workflow Scheduling on HPC Systems": SC/2024/scheduling/towards-highly-compatible-io-aware-workflow-scheduling-on-hpc-systems.md
+        - "PAL: A Variability-Aware Policy for Scheduling ML Workloads in GPU Clusters": SC/2024/scheduling/pal-a-variability-aware-policy-for-scheduling-ml-workloads-in-gpu-clusters.md
+        - "Toward High-Performance Blockchain System by Blurring the Line between Ordering and Execution": SC/2024/scheduling/toward-high-performance-blockchain-system-by-blurring-the-line-between-ordering-and-execution.md
+      - "Advanced Computational Methods and Architectures (3)":
+        - "Advanced Computational Methods and Architectures": SC/2024/advanced-computational-methods-and-architectures/index.md
+        - "Matrix-Free Finite-Volume Kernels on a Dataflow Architecture": SC/2024/advanced-computational-methods-and-architectures/matrix-free-finite-volume-kernels-on-a-dataflow-architecture.md
+        - "Rapid GPU-Based Pangenome Graph Layout": SC/2024/advanced-computational-methods-and-architectures/rapid-gpu-based-pangenome-graph-layout.md
+        - "Scaling Molecular Dynamics with ab initio Accuracy to 149 Nanoseconds per Day": SC/2024/advanced-computational-methods-and-architectures/scaling-molecular-dynamics-with-ab-initio-accuracy-to-149-nanoseconds-per-day.md
+      - "Leadership-class Supercomputers (3)":
+        - "Leadership-class Supercomputers": SC/2024/leadership-class-supercomputers/index.md
+        - "An Evaluation of the Effect of Network Cost Optimization for Leadership Class Supercomputers": SC/2024/leadership-class-supercomputers/an-evaluation-of-the-effect-of-network-cost-optimization-for-leadership-class-supercomputers.md
+        - "Application-Driven Exascale: The JUPITER Benchmark Suite": SC/2024/leadership-class-supercomputers/application-driven-exascale-the-jupiter-benchmark-suite.md
+        - "Exploring GPU-to-GPU Communication: Insights into Supercomputer Interconnects": SC/2024/leadership-class-supercomputers/exploring-gpu-to-gpu-communication-insights-into-supercomputer-interconnects.md
+      - "Parallel Program Analysis and Code Optimization (3)":
+        - "Parallel Program Analysis and Code Optimization": SC/2024/parallel-program-analysis-and-code-optimization/index.md
+        - "MCFuser: High-performance and Rapid-fusion of Memory-bound Compute-intensive Operators": SC/2024/parallel-program-analysis-and-code-optimization/mcfuser-high-performance-and-rapid-fusion-of-memory-bound-compute-intensive-operators.md
+        - "Static Generation of Efficient OpenMP Offload Data Mappings": SC/2024/parallel-program-analysis-and-code-optimization/static-generation-of-efficient-openmp-offload-data-mappings.md
+        - "HiRace: Accurate and Fast Data-Race Checking for GPU Programs": SC/2024/parallel-program-analysis-and-code-optimization/hirace-accurate-and-fast-data-race-checking-for-gpu-programs.md
+      - "Serverless Computing and Disaggregated Memory (3)":
+        - "Serverless Computing and Disaggregated Memory": SC/2024/serverless-computing-and-disaggregated-memory/index.md
+        - "Boosting Data Center Performance via Intelligently Managed Multi-backend Disaggregated Memory": SC/2024/serverless-computing-and-disaggregated-memory/boosting-data-center-performance-via-intelligently-managed-multi-backend-disaggregated-memory.md
+        - "SMIless: Serving DAG-based Inference with Dynamic Invocations under Serverless Computing": SC/2024/serverless-computing-and-disaggregated-memory/smiless-serving-dag-based-inference-with-dynamic-invocations-under-serverless-computing.md
+        - "Stellaris: Staleness-aware Distributed Reinforcement Learning with Serverless Computing": SC/2024/serverless-computing-and-disaggregated-memory/stellaris-staleness-aware-distributed-reinforcement-learning-with-serverless-computing.md
+      - "GPU Optimizations for ML (3)":
+        - "GPU Optimizations for ML": SC/2024/gpu-optimizations-for-ml/index.md
+        - "PipeInfer: Accelerating LLM Inference using Asynchronous Pipelined Speculation": SC/2024/gpu-optimizations-for-ml/pipeinfer-accelerating-llm-inference-using-asynchronous-pipelined-speculation.md
+        - "RecFlex: Enabling Feature Heterogeneity-Aware Optimization for Deep Recommendation Models with Flexible Schedules": SC/2024/gpu-optimizations-for-ml/recflex-enabling-feature-heterogeneity-aware-optimization-for-deep-recommendation-models-with-flexible-schedules.md
+        - "ParvaGPU: Efficient Spatial GPU Sharing for Large-Scale DNN Inference in Cloud Environments": SC/2024/gpu-optimizations-for-ml/parvagpu-efficient-spatial-gpu-sharing-for-large-scale-dnn-inference-in-cloud-environments.md
+      - "Parallel Programming Frameworks, Libraries and Runtimes (3)":
+        - "Parallel Programming Frameworks, Libraries and Runtimes": SC/2024/parallel-programming-frameworks-libraries-and-runtimes/index.md
+        - "CUDASTF: Bridging the Gap Between CUDA and Task Parallelism": SC/2024/parallel-programming-frameworks-libraries-and-runtimes/cudastf-bridging-the-gap-between-cuda-and-task-parallelism.md
+        - "KaMPIng: Flexible and (Near) Zero-Overhead C++ Bindings for MPI": SC/2024/parallel-programming-frameworks-libraries-and-runtimes/kamping-flexible-and-near-zero-overhead-c-bindings-for-mpi.md
+        - "NetCL: A Unified Programming Framework for In-Network Computing": SC/2024/parallel-programming-frameworks-libraries-and-runtimes/netcl-a-unified-programming-framework-for-in-network-computing.md
+      - "Sparse Matrix Computations (3)":
+        - "Sparse Matrix Computations": SC/2024/sparse-matrix-computations/index.md
+        - "Distributed-Memory Parallel Algorithms for Sparse Matrix and Sparse Tall-and-Skinny Matrix Multiplication": SC/2024/sparse-matrix-computations/distributed-memory-parallel-algorithms-for-sparse-matrix-and-sparse-tall-and-skinny-matrix-multiplication.md
+        - "A Sparsity-aware Distributed-memory Algorithm for Sparse-sparse Matrix Multiplication": SC/2024/sparse-matrix-computations/a-sparsity-aware-distributed-memory-algorithm-for-sparse-sparse-matrix-multiplication.md
+        - "A Conflict-aware Divide-and-Conquer Algorithm for Symmetric Sparse Matrix-Vector Multiplication": SC/2024/sparse-matrix-computations/a-conflict-aware-divide-and-conquer-algorithm-for-symmetric-sparse-matrix-vector-multiplication.md
+      - "Machine Learning Applications (3)":
+        - "Machine Learning Applications": SC/2024/machine-learning-applications/index.md
+        - "Accelerating Distributed DLRM Training with Optimized TT Decomposition and Micro-Batching": SC/2024/machine-learning-applications/accelerating-distributed-dlrm-training-with-optimized-tt-decomposition-and-micro-batching.md
+        - "Scaling New Heights: Transformative Cross-GPU Sampling for Training Billion-Edge Graphs": SC/2024/machine-learning-applications/scaling-new-heights-transformative-cross-gpu-sampling-for-training-billion-edge-graphs.md
+        - "A Scalable Algorithm for Active Learning": SC/2024/machine-learning-applications/a-scalable-algorithm-for-active-learning.md
+      - "Matrix Computations on Tensor Cores (3)":
+        - "Matrix Computations on Tensor Cores": SC/2024/matrix-computations-on-tensor-cores/index.md
+        - "AmgT: Algebraic Multigrid Solver on Tensor Cores": SC/2024/matrix-computations-on-tensor-cores/amgt-algebraic-multigrid-solver-on-tensor-cores.md
+        - "LoRAStencil: Low-Rank Adaptation of Stencil Computation on Tensor Cores": SC/2024/matrix-computations-on-tensor-cores/lorastencil-low-rank-adaptation-of-stencil-computation-on-tensor-cores.md
+        - "High-Performance Unstructured SpMM Computation Using Tensor Cores": SC/2024/matrix-computations-on-tensor-cores/high-performance-unstructured-spmm-computation-using-tensor-cores.md
+      - "Performance Analysis (3)":
+        - "Performance Analysis": SC/2024/performance-analysis/index.md
+        - "Versatile Datapath Soft Error Detection on the Cheap for HPC Applications": SC/2024/performance-analysis/versatile-datapath-soft-error-detection-on-the-cheap-for-hpc-applications.md
+        - "MCBound: an Online Framework to Characterize and Classify Memory/Compute-bound HPC Jobs": SC/2024/performance-analysis/mcbound-an-online-framework-to-characterize-and-classify-memory-compute-bound-hpc-jobs.md
+        - "GVARP: Detecting Performance Variance on Large-Scale Heterogeneous System": SC/2024/performance-analysis/gvarp-detecting-performance-variance-on-large-scale-heterogeneous-system.md
+      - "High-Performance Solvers (3)":
+        - "High-Performance Solvers": SC/2024/high-performance-solvers/index.md
+        - "Mille-feuille: A Tile-Grained Mixed-Precision Single-Kernel Conjugate Gradient Solver on GPUs": SC/2024/high-performance-solvers/mille-feuille-a-tile-grained-mixed-precision-single-kernel-conjugate-gradient-solver-on-gpus.md
+        - "DBSR: An Efficient Storage Format for Vectorizing Sparse Triangular Solvers on Structured Grids": SC/2024/high-performance-solvers/dbsr-an-efficient-storage-format-for-vectorizing-sparse-triangular-solvers-on-structured-grids.md
+        - "Many-Body Electronic Correlation Energy using Krylov Subspace Linear Solvers": SC/2024/high-performance-solvers/many-body-electronic-correlation-energy-using-krylov-subspace-linear-solvers.md
+      - "HPC for Physics and Material Science (3)":
+        - "HPC for Physics and Material Science": SC/2024/hpc-for-physics-and-material-science/index.md
+        - "Enabling 13K-Atom Excited-State GW Calculations via Low-Rank Approximations and HPC on the New Sunway Supercomputer": SC/2024/hpc-for-physics-and-material-science/enabling-13k-atom-excited-state-gw-calculations-via-low-rank-approximations-and-hpc-on-the-new-sunway-supercomputer.md
+        - "Reshaping High-Energy Physics Applications for Near-Interactive Execution Using TaskVine": SC/2024/hpc-for-physics-and-material-science/reshaping-high-energy-physics-applications-for-near-interactive-execution-using-taskvine.md
+        - "Towards Exascale Simulations of Nanoelectronic Devices in the GW Approximation": SC/2024/hpc-for-physics-and-material-science/towards-exascale-simulations-of-nanoelectronic-devices-in-the-gw-approximation.md
+      - "Performance Modeling (3)":
+        - "Performance Modeling": SC/2024/performance-modeling/index.md
+        - "LLAMP: Assessing Network Latency Tolerance of HPC Applications with Linear Programming": SC/2024/performance-modeling/llamp-assessing-network-latency-tolerance-of-hpc-applications-with-linear-programming.md
+        - "Workflow Roofline Model for End-to-end Workflow Performance Analysis": SC/2024/performance-modeling/workflow-roofline-model-for-end-to-end-workflow-performance-analysis.md
+        - "Learning Generalizable Program and Architecture Representations for Performance Modeling": SC/2024/performance-modeling/learning-generalizable-program-and-architecture-representations-for-performance-modeling.md
+      - "Quantum and Approximate Computing I (3)":
+        - "Quantum and Approximate Computing I": SC/2024/quantum-and-approximate-computing-i/index.md
+        - "LexiQL: Quantum Natural Language Processing on NISQ-era Machines": SC/2024/quantum-and-approximate-computing-i/lexiql-quantum-natural-language-processing-on-nisq-era-machines.md
+        - "Optimizing Quantum Fourier Transformation (QFT) Kernels for Modern NISQ and FT Architectures": SC/2024/quantum-and-approximate-computing-i/optimizing-quantum-fourier-transformation-qft-kernels-for-modern-nisq-and-ft-architectures.md
+        - "On the Efficacy of Surface Codes in Compensating for Radiation Events in Superconducting Devices": SC/2024/quantum-and-approximate-computing-i/on-the-efficacy-of-surface-codes-in-compensating-for-radiation-events-in-superconducting-devices.md
+      - "Analysis of HPC Systems (2)":
+        - "Analysis of HPC Systems": SC/2024/analysis-of-hpc-systems/index.md
+        - "Revisiting Computation for Research: Practices and Trends": SC/2024/analysis-of-hpc-systems/revisiting-computation-for-research-practices-and-trends.md
+        - "Understanding Data Movement Patterns in HPC: A NERSC Case Study": SC/2024/analysis-of-hpc-systems/understanding-data-movement-patterns-in-hpc-a-nersc-case-study.md
+      - "Quantum and Approximate Computing II (2)":
+        - "Quantum and Approximate Computing II": SC/2024/quantum-and-approximate-computing-ii/index.md
+        - "HPAC-ML: A Programming Model for Embedding ML Surrogates in Scientific Applications": SC/2024/quantum-and-approximate-computing-ii/hpac-ml-a-programming-model-for-embedding-ml-surrogates-in-scientific-applications.md
+        - "Parallax: A Compiler for Neutral Atom Quantum Computers under Hardware Constraints": SC/2024/quantum-and-approximate-computing-ii/parallax-a-compiler-for-neutral-atom-quantum-computers-under-hardware-constraints.md
+      - "Sparsity and Quantization in ML (2)":
+        - "Sparsity and Quantization in ML": SC/2024/sparsity-and-quantization-in-ml/index.md
+        - "MIXQ: Taming Dynamic Outliers in Mixed-Precision Quantization by Online Prediction": SC/2024/sparsity-and-quantization-in-ml/mixq-taming-dynamic-outliers-in-mixed-precision-quantization-by-online-prediction.md
+        - "Long Exposure: Accelerating Parameter-Efficient Fine-Tuning for LLMs under Shadowy Sparsity": SC/2024/sparsity-and-quantization-in-ml/long-exposure-accelerating-parameter-efficient-fine-tuning-for-llms-under-shadowy-sparsity.md
+      - "Efficient Transformers (3)":
+        - "Efficient Transformers": SC/2024/efficient-transformers/index.md
+        - "Adaptive Patching for High-resolution Image Segmentation with Transformers": SC/2024/efficient-transformers/adaptive-patching-for-high-resolution-image-segmentation-with-transformers.md
+        - "TorchGT: A Holistic System for Large-scale Graph Transformer Training": SC/2024/efficient-transformers/torchgt-a-holistic-system-for-large-scale-graph-transformer-training.md
+        - "Exploring Efficient Partial Differential Equation Solution using Speed Galerkin Transformer": SC/2024/efficient-transformers/exploring-efficient-partial-differential-equation-solution-using-speed-galerkin-transformer.md
+      - "Quantum and Approximate Computing III (3)":
+        - "Quantum and Approximate Computing III": SC/2024/quantum-and-approximate-computing-iii/index.md
+        - "Surpassing Sycamore: Achieving Energetic Superiority Through System-Level Circuit Simulation": SC/2024/quantum-and-approximate-computing-iii/surpassing-sycamore-achieving-energetic-superiority-through-system-level-circuit-simulation.md
+        - "Realizing Quantum Kernel Models at Scale with Matrix Product State Simulation": SC/2024/quantum-and-approximate-computing-iii/realizing-quantum-kernel-models-at-scale-with-matrix-product-state-simulation.md
+        - "Atlas: Hierarchical Partitioning for Quantum Circuit Simulation on GPUs": SC/2024/quantum-and-approximate-computing-iii/atlas-hierarchical-partitioning-for-quantum-circuit-simulation-on-gpus.md
+      - "Resource Utilization and Package Management (3)":
+        - "Resource Utilization and Package Management": SC/2024/resource-utilization-and-package-management/index.md
+        - "Unlocking High-Performance with Low-Bit NPUs and CPUs for Highly Optimized HPL-MxP on Cloud Brain II": SC/2024/resource-utilization-and-package-management/unlocking-high-performance-with-low-bit-npus-and-cpus-for-highly-optimized-hpl-mxp-on-cloud-brain-ii.md
+        - "Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning": SC/2024/resource-utilization-and-package-management/fire-flyer-ai-hpc-a-cost-effective-software-hardware-co-design-for-deep-learning.md
+        - "A Probabilistic Approach to Selecting Build Configurations in Package Managers": SC/2024/resource-utilization-and-package-management/a-probabilistic-approach-to-selecting-build-configurations-in-package-managers.md
+      - "Scientific Data Processing and Visualization (3)":
+        - "Scientific Data Processing and Visualization": SC/2024/scientific-data-processing-and-visualization/index.md
+        - "A High-Quality Workflow for Multi-Resolution Scientific Data Reduction and Visualization": SC/2024/scientific-data-processing-and-visualization/a-high-quality-workflow-for-multi-resolution-scientific-data-reduction-and-visualization.md
+        - "Error-controlled Progressive Retrieval of Scientific Data under Derivable Quantities of Interest": SC/2024/scientific-data-processing-and-visualization/error-controlled-progressive-retrieval-of-scientific-data-under-derivable-quantities-of-interest.md
+        - "CARP: Range Query-Optimized Indexing for Streaming Data": SC/2024/scientific-data-processing-and-visualization/carp-range-query-optimized-indexing-for-streaming-data.md
+      - "Communication Optimization for ML (3)":
+        - "Communication Optimization for ML": SC/2024/communication-optimization-for-ml/index.md
+        - "Optimizing Distributed ML Communication with Fused Computation-Collective Operations": SC/2024/communication-optimization-for-ml/optimizing-distributed-ml-communication-with-fused-computation-collective-operations.md
+        - "Accelerating Communication in Deep Learning Recommendation Model Training with Dual-Level Adaptive Lossy Compression": SC/2024/communication-optimization-for-ml/accelerating-communication-in-deep-learning-recommendation-model-training-with-dual-level-adaptive-lossy-compression.md
+        - "APTMoE: Affinity-aware Pipeline Tuning for MoE Models on Bandwidth-constrained GPU Nodes": SC/2024/communication-optimization-for-ml/aptmoe-affinity-aware-pipeline-tuning-for-moe-models-on-bandwidth-constrained-gpu-nodes.md
+      - "Computational Efficiency and Learning Techniques (3)":
+        - "Computational Efficiency and Learning Techniques": SC/2024/computational-efficiency-and-learning-techniques/index.md
+        - "Accelerated Atomistic Kinetic Monte Carlo Simulations of Resistive Memory Arrays": SC/2024/computational-efficiency-and-learning-techniques/accelerated-atomistic-kinetic-monte-carlo-simulations-of-resistive-memory-arrays.md
+        - "Large Language Models for Anomaly Detection in Computational Workflows: from Supervised Fine-Tuning to In-Context Learning": SC/2024/computational-efficiency-and-learning-techniques/large-language-models-for-anomaly-detection-in-computational-workflows-from-supervised-fine-tuning-to-in-context-learning.md
+        - "Designing a GPU-Accelerated Communication Layer for Efficient Fluid-Structure Interaction Computations on Heterogenous Systems": SC/2024/computational-efficiency-and-learning-techniques/designing-a-gpu-accelerated-communication-layer-for-efficient-fluid-structure-interaction-computations-on-heterogenous-systems.md
+      - "Scale–Up Interconnects (3)":
+        - "Scale–Up Interconnects": SC/2024/scale-up-interconnects/index.md
+        - "Efficient Tensor Offloading for Large Deep-Learning Model Training based on Compute Express Link": SC/2024/scale-up-interconnects/efficient-tensor-offloading-for-large-deep-learning-model-training-based-on-compute-express-link.md
+        - "COAXIAL: A CXL-Centric Memory System for Scalable Servers": SC/2024/scale-up-interconnects/coaxial-a-cxl-centric-memory-system-for-scalable-servers.md
+        - "Switch-Less Dragonfly on Wafers: A Scalable Interconnection Architecture based on Wafer-Scale Integration": SC/2024/scale-up-interconnects/switch-less-dragonfly-on-wafers-a-scalable-interconnection-architecture-based-on-wafer-scale-integration.md
+      - "Scaling and Checkpointing (3)":
+        - "Scaling and Checkpointing": SC/2024/scaling-and-checkpointing/index.md
+        - "Fast and Efficient Scaling For Microservices with SurgeGuard": SC/2024/scaling-and-checkpointing/fast-and-efficient-scaling-for-microservices-with-surgeguard.md
+        - "Realizing Joint Extreme-Scale Simulations on Multiple Supercomputers - Two Superfacility Case Studies": SC/2024/scaling-and-checkpointing/realizing-joint-extreme-scale-simulations-on-multiple-supercomputers-two-superfacility-case-studies.md
+        - "AutoCheck: Automatically Identifying Variables for Checkpointing by Data Dependency Analysis": SC/2024/scaling-and-checkpointing/autocheck-automatically-identifying-variables-for-checkpointing-by-data-dependency-analysis.md
+      - "Graph Algorithms and Computation on Graphs (3)":
+        - "Graph Algorithms and Computation on Graphs": SC/2024/graph-algorithms-and-computation-on-graphs/index.md
+        - "Enumeration of Billions of Maximal Bicliques in Bipartite Graphs without Using GPUs": SC/2024/graph-algorithms-and-computation-on-graphs/enumeration-of-billions-of-maximal-bicliques-in-bipartite-graphs-without-using-gpus.md
+        - "Doubling Graph Traversal Efficiency to 198 TeraTEPS on the Supercomputer Fugaku": SC/2024/graph-algorithms-and-computation-on-graphs/doubling-graph-traversal-efficiency-to-198-terateps-on-the-supercomputer-fugaku.md
+        - "Asynchronous Distributed-Memory Parallel Algorithms for Influence Maximization": SC/2024/graph-algorithms-and-computation-on-graphs/asynchronous-distributed-memory-parallel-algorithms-for-influence-maximization.md
+      - "Scale–Out Interconnects (3)":
+        - "Scale–Out Interconnects": SC/2024/scale-out-interconnects/index.md
+        - "Network-Offloaded Bandwidth-Optimal Broadcast and Allgather for Distributed AI": SC/2024/scale-out-interconnects/network-offloaded-bandwidth-optimal-broadcast-and-allgather-for-distributed-ai.md
+        - "hZCCL: Accelerating Collective Communication with Co-Designed Homomorphic Compression": SC/2024/scale-out-interconnects/hzccl-accelerating-collective-communication-with-co-designed-homomorphic-compression.md
+        - "UNR: Unified Notifiable RMA Library for HPC": SC/2024/scale-out-interconnects/unr-unified-notifiable-rma-library-for-hpc.md
+      - "Storage Management (3)":
+        - "Storage Management": SC/2024/storage-management/index.md
+        - "EXO: Accelerating Storage Paravirtualization with eBPF": SC/2024/storage-management/exo-accelerating-storage-paravirtualization-with-ebpf.md
+        - "CoRD: Combining Raid and Delta for Fast Partial Updates in Erasure-Coded Storage Clusters": SC/2024/storage-management/cord-combining-raid-and-delta-for-fast-partial-updates-in-erasure-coded-storage-clusters.md
+        - "MegaMmap: Blurring the Boundary Between Memory and Storage for Data-Intensive Workloads": SC/2024/storage-management/megammap-blurring-the-boundary-between-memory-and-storage-for-data-intensive-workloads.md
   - ⚙️ EuroSys:
     - EuroSys 2026 (138):
       - EuroSys 2026: EuroSys/2026/index.md
@@ -5004,6 +5173,127 @@ nav:
         - "Colocating ML Inference and Training with Fast GPU Memory Handover": ATC/2025/intelligent_resource_management_federation_colocation_and_ml_for_systems/colocating_ml_inference_and_training_with_fast_gpu_memory_handover.md
         - "AssyLLM: Efficient Federated Fine-tuning of LLMs via Assembling Pre-trained Blocks": ATC/2025/intelligent_resource_management_federation_colocation_and_ml_for_systems/assyllm_efficient_federated_fine_tuning_of_llms_via_assembling_pre_trained_blocks.md
         - "Learning-Enhanced High-Throughput Pattern Matching Based on Programmable Data Plane": ATC/2025/intelligent_resource_management_federation_colocation_and_ml_for_systems/learning_enhanced_high_throughput_pattern_matching_based_on_programmable_data_plane.md
+    - ATC 2024 (77):
+      - ATC 2024: ATC/2024/index.md
+      - "Cloud Computing (4)":
+        - "Cloud Computing": ATC/2024/cloud-computing/index.md
+        - "Harmonizing Efficiency and Practicability: Optimizing Resource Utilization in Serverless Computing with Jiagu": ATC/2024/cloud-computing/harmonizing-efficiency-and-practicability-optimizing-resource-utilization-in-serverless-computing-with-jiagu.md
+        - "ALPS: An Adaptive Learning, Priority OS Scheduler for Serverless Functions": ATC/2024/cloud-computing/alps-an-adaptive-learning-priority-os-scheduler-for-serverless-functions.md
+        - "Starburst: A Cost-aware Scheduler for Hybrid Cloud": ATC/2024/cloud-computing/starburst-a-cost-aware-scheduler-for-hybrid-cloud.md
+        - "StreamBox: A Lightweight GPU SandBox for Serverless Inference Workflow": ATC/2024/cloud-computing/streambox-a-lightweight-gpu-sandbox-for-serverless-inference-workflow.md
+      - "ML Inference (4)":
+        - "ML Inference": ATC/2024/ml-inference/index.md
+        - "Power-aware Deep Learning Model Serving with μ-Serve": ATC/2024/ml-inference/power-aware-deep-learning-model-serving-with-serve.md
+        - "Fast Inference for Probabilistic Graphical Models": ATC/2024/ml-inference/fast-inference-for-probabilistic-graphical-models.md
+        - "Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention": ATC/2024/ml-inference/cost-efficient-large-language-model-serving-for-multi-turn-conversations-with-cachedattention.md
+        - "PUZZLE: Efficiently Aligning Large Language Models through Light-Weight Context Switch": ATC/2024/ml-inference/puzzle-efficiently-aligning-large-language-models-through-light-weight-context-switch.md
+      - "Storage 1 (4)":
+        - "Storage 1": ATC/2024/storage-1/index.md
+        - "ScalaAFA: Constructing User-Space All-Flash Array Engine with Holistic Designs": ATC/2024/storage-1/scalaafa-constructing-user-space-all-flash-array-engine-with-holistic-designs.md
+        - "FastCommit: resource-efficient, performant and cost-effective file system journaling": ATC/2024/storage-1/fastcommit-resource-efficient-performant-and-cost-effective-file-system-journaling.md
+        - "ZMS: Zone Abstraction for Mobile Flash Storage": ATC/2024/storage-1/zms-zone-abstraction-for-mobile-flash-storage.md
+        - "Ethane: An Asymmetric File System for Disaggregated Persistent Memory": ATC/2024/storage-1/ethane-an-asymmetric-file-system-for-disaggregated-persistent-memory.md
+      - "Networks 1 (4)":
+        - "Networks 1": ATC/2024/networks-1/index.md
+        - "PeRF: Preemption-enabled RDMA Framework": ATC/2024/networks-1/perf-preemption-enabled-rdma-framework.md
+        - "CyberStar: Simple, Elastic and Cost-Effective Network Functions Management in Cloud Network at Scale": ATC/2024/networks-1/cyberstar-simple-elastic-and-cost-effective-network-functions-management-in-cloud-network-at-scale.md
+        - "OSMOSIS: Enabling Multi-Tenancy in Datacenter SmartNICs": ATC/2024/networks-1/osmosis-enabling-multi-tenancy-in-datacenter-smartnics.md
+        - "ETC: An Elastic Transmission Control Using End-to-End Available Bandwidth Perception": ATC/2024/networks-1/etc-an-elastic-transmission-control-using-end-to-end-available-bandwidth-perception.md
+      - "Edge Computing (4)":
+        - "Edge Computing": ATC/2024/edge-computing/index.md
+        - "More is Different: Prototyping and Analyzing a New Form of Edge Server with Massive Mobile SoCs": ATC/2024/edge-computing/more-is-different-prototyping-and-analyzing-a-new-form-of-edge-server-with-massive-mobile-socs.md
+        - "HiP4-UPF: Towards High-Performance Comprehensive 5G User Plane Function on P4 Programmable Switches": ATC/2024/edge-computing/hip4-upf-towards-high-performance-comprehensive-5g-user-plane-function-on-p4-programmable-switches.md
+        - "KEPC-Push: A Knowledge-Enhanced Proactive Content Push Strategy for Edge-Assisted Video Feed Streaming": ATC/2024/edge-computing/kepc-push-a-knowledge-enhanced-proactive-content-push-strategy-for-edge-assisted-video-feed-streaming.md
+        - "High-density Mobile Cloud Gaming on Edge SoC Clusters": ATC/2024/edge-computing/high-density-mobile-cloud-gaming-on-edge-soc-clusters.md
+      - "Operating Systems 1 (5)":
+        - "Operating Systems 1": ATC/2024/operating-systems-1/index.md
+        - "Limitations and Opportunities of Modern Hardware Isolation Mechanisms": ATC/2024/operating-systems-1/limitations-and-opportunities-of-modern-hardware-isolation-mechanisms.md
+        - "FetchBPF: Customizable Prefetching Policies in Linux with eBPF": ATC/2024/operating-systems-1/fetchbpf-customizable-prefetching-policies-in-linux-with-ebpf.md
+        - "Fast (Trapless) Kernel Probes Everywhere": ATC/2024/operating-systems-1/fast-trapless-kernel-probes-everywhere.md
+        - "HydraRPC: RPC in the CXL Era": ATC/2024/operating-systems-1/hydrarpc-rpc-in-the-cxl-era.md
+        - "ExtMem: Enabling Application-Aware Virtual Memory Management for Data-Intensive Applications": ATC/2024/operating-systems-1/extmem-enabling-application-aware-virtual-memory-management-for-data-intensive-applications.md
+      - "Operating Systems 2 (4)":
+        - "Operating Systems 2": ATC/2024/operating-systems-2/index.md
+        - "Telescope: Telemetry for Gargantuan Memory Footprint Applications": ATC/2024/operating-systems-2/telescope-telemetry-for-gargantuan-memory-footprint-applications.md
+        - "An Empirical Study of Rust-for-Linux: The Success, Dissatisfaction, and Compromise": ATC/2024/operating-systems-2/an-empirical-study-of-rust-for-linux-the-success-dissatisfaction-and-compromise.md
+        - "Scalable and Effective Page-table and TLB management on NUMA Systems": ATC/2024/operating-systems-2/scalable-and-effective-page-table-and-tlb-management-on-numa-systems.md
+        - "UniMem: Redesigning Disaggregated Memory within A Unified Local-Remote Memory Hierarchy": ATC/2024/operating-systems-2/unimem-redesigning-disaggregated-memory-within-a-unified-local-remote-memory-hierarchy.md
+      - "Correctness (4)":
+        - "Correctness": ATC/2024/correctness/index.md
+        - "WingFuzz: Implementing Continuous Fuzzing for DBMSs": ATC/2024/correctness/wingfuzz-implementing-continuous-fuzzing-for-dbmss.md
+        - "Balancing Analysis Time and Bug Detection: Daily Development-friendly Bug Detection in Linux": ATC/2024/correctness/balancing-analysis-time-and-bug-detection-daily-development-friendly-bug-detection-in-linux.md
+        - "Kivi: Verification for Cluster Management": ATC/2024/correctness/kivi-verification-for-cluster-management.md
+        - "Monarch: A Fuzzing Framework for Distributed File Systems": ATC/2024/correctness/monarch-a-fuzzing-framework-for-distributed-file-systems.md
+      - "ML Training (3)":
+        - "ML Training": ATC/2024/ml-training/index.md
+        - "Accelerating the Training of Large Language Models using Efficient Activation Rematerialization and Optimal Hybrid Parallelism": ATC/2024/ml-training/accelerating-the-training-of-large-language-models-using-efficient-activation-rematerialization-and-optimal-hybrid-parallelism.md
+        - "Metis: Fast Automatic Distributed Training on Heterogeneous GPUs": ATC/2024/ml-training/metis-fast-automatic-distributed-training-on-heterogeneous-gpus.md
+        - "FwdLLM: Efficient Federated Finetuning of Large Language Models with Perturbed Inferences": ATC/2024/ml-training/fwdllm-efficient-federated-finetuning-of-large-language-models-with-perturbed-inferences.md
+      - "Security 1 (3)":
+        - "Security 1": ATC/2024/security-1/index.md
+        - "A Secure, Fast, and Resource-Efficient Serverless Platform with Function REWIND": ATC/2024/security-1/a-secure-fast-and-resource-efficient-serverless-platform-with-function-rewind.md
+        - "SimEnc: A High-Performance Similarity-Preserving Encryption Approach for Deduplication of Encrypted Docker Images": ATC/2024/security-1/simenc-a-high-performance-similarity-preserving-encryption-approach-for-deduplication-of-encrypted-docker-images.md
+        - "mmTLS: Scaling the Performance of Encrypted Network Traffic Inspection": ATC/2024/security-1/mmtls-scaling-the-performance-of-encrypted-network-traffic-inspection.md
+      - "ML-System Co-Design (4)":
+        - "ML-System Co-Design": ATC/2024/ml-system-co-design/index.md
+        - "Pecan: Cost-Efficient ML Data Preprocessing with Automatic Transformation Ordering and Hybrid Placement": ATC/2024/ml-system-co-design/pecan-cost-efficient-ml-data-preprocessing-with-automatic-transformation-ordering-and-hybrid-placement.md
+        - "OPER: Optimality-Guided Embedding Table Parallelization for Large-scale Recommendation Model": ATC/2024/ml-system-co-design/oper-optimality-guided-embedding-table-parallelization-for-large-scale-recommendation-model.md
+        - "MAGPY: Compiling Eager Mode DNN Programs by Monitoring Execution States": ATC/2024/ml-system-co-design/magpy-compiling-eager-mode-dnn-programs-by-monitoring-execution-states.md
+        - "Quant-LLM: Accelerating the Serving of Large Language Models via FP6-Centric Algorithm-System Co-Design on Modern GPUs": ATC/2024/ml-system-co-design/quant-llm-accelerating-the-serving-of-large-language-models-via-fp6-centric-algorithm-system-co-design-on-modern-gpus.md
+      - "Networks 2 (4)":
+        - "Networks 2": ATC/2024/networks-2/index.md
+        - "QDSR: Accelerating Layer-7 Load Balancing by Direct Server Return with QUIC": ATC/2024/networks-2/qdsr-accelerating-layer-7-load-balancing-by-direct-server-return-with-quic.md
+        - "Evaluating Chiplet-based Large-Scale Interconnection Networks via Cycle-Accurate Packet-Parallel Simulation": ATC/2024/networks-2/evaluating-chiplet-based-large-scale-interconnection-networks-via-cycle-accurate-packet-parallel-simulation.md
+        - "Config-Snob: Tuning for the Best Configurations of Networking Protocol Stack": ATC/2024/networks-2/config-snob-tuning-for-the-best-configurations-of-networking-protocol-stack.md
+        - "Conspirator: SmartNIC-Aided Control Plane for Distributed ML Workloads": ATC/2024/networks-2/conspirator-smartnic-aided-control-plane-for-distributed-ml-workloads.md
+      - "Memory (3)":
+        - "Memory": ATC/2024/memory/index.md
+        - "FBMM: Making Memory Management Extensible With Filesystems": ATC/2024/memory/fbmm-making-memory-management-extensible-with-filesystems.md
+        - "Mangosteen: Fast Transparent Durability for Linearizable Applications using NVM": ATC/2024/memory/mangosteen-fast-transparent-durability-for-linearizable-applications-using-nvm.md
+        - "FlexMem: Adaptive Page Profiling and Migration for Tiered Memory": ATC/2024/memory/flexmem-adaptive-page-profiling-and-migration-for-tiered-memory.md
+      - "Reliability (3)":
+        - "Reliability": ATC/2024/reliability/index.md
+        - "SuperBench: Improving Cloud AI Infrastructure Reliability with Proactive Validation": ATC/2024/reliability/superbench-improving-cloud-ai-infrastructure-reliability-with-proactive-validation.md
+        - "Removing Obstacles before Breaking Through the Memory Wall: A Close Look at HBM Errors in the Field": ATC/2024/reliability/removing-obstacles-before-breaking-through-the-memory-wall-a-close-look-at-hbm-errors-in-the-field.md
+        - "MSFRD: Mutation Similarity based SSD Failure Rating and Diagnosis for Complex and Volatile Production Environments": ATC/2024/reliability/msfrd-mutation-similarity-based-ssd-failure-rating-and-diagnosis-for-complex-and-volatile-production-environments.md
+      - "Deployed Systems (3)":
+        - "Deployed Systems": ATC/2024/deployed-systems/index.md
+        - "Diagnosing Application-network Anomalies for Millions of IPs in Production Clouds": ATC/2024/deployed-systems/diagnosing-application-network-anomalies-for-millions-of-ips-in-production-clouds.md
+        - "Data Caching for Enterprise-Grade Petabyte-Scale OLAP": ATC/2024/deployed-systems/data-caching-for-enterprise-grade-petabyte-scale-olap.md
+        - "Full Lifecycle Data Analysis on a Large-scale and Leadership Supercomputer: What Can We Learn from It?": ATC/2024/deployed-systems/full-lifecycle-data-analysis-on-a-large-scale-and-leadership-supercomputer-what-can-we-learn-from-it.md
+      - "Wide Area Network (3)":
+        - "Wide Area Network": ATC/2024/wide-area-network/index.md
+        - "Panorama: Optimizing Internet-scale Users’ Routes from End to End": ATC/2024/wide-area-network/panorama-optimizing-internet-scale-users-routes-from-end-to-end.md
+        - "Enhancing Resource Management of the World's Largest PCDN System for On-Demand Video Streaming": ATC/2024/wide-area-network/enhancing-resource-management-of-the-world-s-largest-pcdn-system-for-on-demand-video-streaming.md
+        - "TileClipper: Lightweight Selection of Regions of Interest from Videos for Traffic Surveillance": ATC/2024/wide-area-network/tileclipper-lightweight-selection-of-regions-of-interest-from-videos-for-traffic-surveillance.md
+      - "Virtualization (3)":
+        - "Virtualization": ATC/2024/virtualization/index.md
+        - "Expeditious High-Concurrency MicroVM SnapStart in Persistent Memory with an Augmented Hypervisor": ATC/2024/virtualization/expeditious-high-concurrency-microvm-snapstart-in-persistent-memory-with-an-augmented-hypervisor.md
+        - "Taming Hot Bloat Under Virtualization with HUGESCOPE": ATC/2024/virtualization/taming-hot-bloat-under-virtualization-with-hugescope.md
+        - "CrossMapping: Harmonizing Memory Consistency in Cross-ISA Binary Translation": ATC/2024/virtualization/crossmapping-harmonizing-memory-consistency-in-cross-isa-binary-translation.md
+      - "Security 2 (3)":
+        - "Security 2": ATC/2024/security-2/index.md
+        - "Efficient Decentralized Federated Singular Vector Decomposition": ATC/2024/security-2/efficient-decentralized-federated-singular-vector-decomposition.md
+        - "Models on the Move: Towards Feasible Embedded AI for Intrusion Detection on Vehicular CAN Bus": ATC/2024/security-2/models-on-the-move-towards-feasible-embedded-ai-for-intrusion-detection-on-vehicular-can-bus.md
+        - "CPC: Flexible, Secure, and Efficient CVM Maintenance with Confidential Procedure Calls": ATC/2024/security-2/cpc-flexible-secure-and-efficient-cvm-maintenance-with-confidential-procedure-calls.md
+      - "Storage 2 (4)":
+        - "Storage 2": ATC/2024/storage-2/index.md
+        - "RL-Watchdog: A Fast and Predictable SSD Liveness Watchdog on Storage Systems": ATC/2024/storage-2/rl-watchdog-a-fast-and-predictable-ssd-liveness-watchdog-on-storage-systems.md
+        - "Exploit both SMART Attributes and NAND Flash Wear Characteristics to Effectively Forecast SSD-based Storage Failures in Clusters": ATC/2024/storage-2/exploit-both-smart-attributes-and-nand-flash-wear-characteristics-to-effectively-forecast-ssd-based-storage-failures-in-clusters.md
+        - "StreamCache: Revisiting Page Cache for File Scanning on Fast Storage Devices": ATC/2024/storage-2/streamcache-revisiting-page-cache-for-file-scanning-on-fast-storage-devices.md
+        - "Scalable Billion-point Approximate Nearest Neighbor Search Using SmartSSDs": ATC/2024/storage-2/scalable-billion-point-approximate-nearest-neighbor-search-using-smartssds.md
+      - "Hardware (4)":
+        - "Hardware": ATC/2024/hardware/index.md
+        - "gVulkan: Scalable GPU Pooling for Pixel-Grained Rendering in Ray Tracing": ATC/2024/hardware/gvulkan-scalable-gpu-pooling-for-pixel-grained-rendering-in-ray-tracing.md
+        - "vFPIO: A Virtual I/O Abstraction for FPGA-accelerated I/O Devices": ATC/2024/hardware/vfpio-a-virtual-i-o-abstraction-for-fpga-accelerated-i-o-devices.md
+        - "ScalaCache: Scalable User-Space Page Cache Management with Software-Hardware Coordination": ATC/2024/hardware/scalacache-scalable-user-space-page-cache-management-with-software-hardware-coordination.md
+        - "Centimani: Enabling Fast AI Accelerator Selection for DNN Training with a Novel Performance Predictor": ATC/2024/hardware/centimani-enabling-fast-ai-accelerator-selection-for-dnn-training-with-a-novel-performance-predictor.md
+      - "Potpourri (4)":
+        - "Potpourri": ATC/2024/potpourri/index.md
+        - "A Difference World: High-performance, NVM-invariant, Software-only Intermittent Computation": ATC/2024/potpourri/a-difference-world-high-performance-nvm-invariant-software-only-intermittent-computation.md
+        - "Efficient Large Graph Processing with Chunk-Based Graph Representation Model": ATC/2024/potpourri/efficient-large-graph-processing-with-chunk-based-graph-representation-model.md
+        - "SlimArchive: A Lightweight Architecture for Ethereum Archive Nodes": ATC/2024/potpourri/slimarchive-a-lightweight-architecture-for-ethereum-archive-nodes.md
+        - "Every Mapping Counts in Large Amounts: Folio Accounting": ATC/2024/potpourri/every-mapping-counts-in-large-amounts-folio-accounting.md
   - 🖧 HPDC:
     - HPDC 2026 (40):
       - HPDC 2026: HPDC/2026/index.md

@@ -12,7 +12,7 @@ tags:
 
 本页按 [USENIX ATC '25 Main Program](https://www.usenix.org/conference/atc25/technical-sessions)整理 **22 个论文 Session、100 篇论文**。论文页提供中英文标题、作者和官方页面链接；论文摘要与演示材料请查看官方页面。
 
-**论文演示文稿（Slides）**：可在 [官方主议程](https://www.usenix.org/conference/atc25/technical-sessions#monam)中找到对应论文，点击 Slides 图标或进入论文页面查看；是否提供以官方页面为准。
+**📌 论文演示文稿（Slides）**：可在 [官方主议程](https://www.usenix.org/conference/atc25/technical-sessions#monam)中找到对应论文，点击 Slides 图标或进入论文页面查看；是否提供以官方页面为准。
 
 ## Session 导航
 

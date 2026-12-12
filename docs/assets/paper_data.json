@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11",
-  "content_hash": "ca4611498b1e7505",
-  "total_papers": 3741,
+  "updated": "2026-12-12",
+  "content_hash": "14a3e21b477252c3",
+  "total_papers": 3917,
   "papers": [
     {
       "title": "A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs",
@@ -23664,6 +23664,545 @@
       "summary": "ASPLOS 2024 · Session 4B · λFS：使用无服务器函数构建的可扩展弹性分布式文件系统元数据服务"
     },
     {
+      "title": "A Difference World: High-performance, NVM-invariant, Software-only Intermittent Computation",
+      "title_zh": "差分世界：高性能、NVM 无关的纯软件间歇计算",
+      "url": "ATC/2024/potpourri/a-difference-world-high-performance-nvm-invariant-software-only-intermittent-computation/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Potpourri · 差分世界：高性能、NVM 无关的纯软件间歇计算"
+    },
+    {
+      "title": "A Secure, Fast, and Resource-Efficient Serverless Platform with Function REWIND",
+      "title_zh": "基于函数 REWIND 的安全、快速且资源高效的无服务器平台",
+      "url": "ATC/2024/security-1/a-secure-fast-and-resource-efficient-serverless-platform-with-function-rewind/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Security 1 · 基于函数 REWIND 的安全、快速且资源高效的无服务器平台"
+    },
+    {
+      "title": "ALPS: An Adaptive Learning, Priority OS Scheduler for Serverless Functions",
+      "title_zh": "ALPS：面向无服务器函数的自适应学习优先级操作系统调度器",
+      "url": "ATC/2024/cloud-computing/alps-an-adaptive-learning-priority-os-scheduler-for-serverless-functions/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Cloud Computing · ALPS：面向无服务器函数的自适应学习优先级操作系统调度器"
+    },
+    {
+      "title": "Accelerating the Training of Large Language Models using Efficient Activation Rematerialization and Optimal Hybrid Parallelism",
+      "title_zh": "使用高效激活重算与最优混合并行加速大语言模型的训练",
+      "url": "ATC/2024/ml-training/accelerating-the-training-of-large-language-models-using-efficient-activation-rematerialization-and-optimal-hybrid-parallelism/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML Training · 使用高效激活重算与最优混合并行加速大语言模型的训练"
+    },
+    {
+      "title": "An Empirical Study of Rust-for-Linux: The Success, Dissatisfaction, and Compromise",
+      "title_zh": "Rust-for-Linux 的实证研究：成功、不满与妥协",
+      "url": "ATC/2024/operating-systems-2/an-empirical-study-of-rust-for-linux-the-success-dissatisfaction-and-compromise/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 2 · Rust-for-Linux 的实证研究：成功、不满与妥协"
+    },
+    {
+      "title": "Balancing Analysis Time and Bug Detection: Daily Development-friendly Bug Detection in Linux",
+      "title_zh": "平衡分析时间与缺陷检测：面向日常开发的 Linux 缺陷检测",
+      "url": "ATC/2024/correctness/balancing-analysis-time-and-bug-detection-daily-development-friendly-bug-detection-in-linux/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Correctness · 平衡分析时间与缺陷检测：面向日常开发的 Linux 缺陷检测"
+    },
+    {
+      "title": "CPC: Flexible, Secure, and Efficient CVM Maintenance with Confidential Procedure Calls",
+      "title_zh": "CPC：以机密过程调用实现灵活、安全、高效的 CVM 维护",
+      "url": "ATC/2024/security-2/cpc-flexible-secure-and-efficient-cvm-maintenance-with-confidential-procedure-calls/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Security 2 · CPC：以机密过程调用实现灵活、安全、高效的 CVM 维护"
+    },
+    {
+      "title": "Centimani: Enabling Fast AI Accelerator Selection for DNN Training with a Novel Performance Predictor",
+      "title_zh": "Centimani：借助新颖性能预测器实现 DNN 训练的快速 AI 加速器选型",
+      "url": "ATC/2024/hardware/centimani-enabling-fast-ai-accelerator-selection-for-dnn-training-with-a-novel-performance-predictor/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Hardware · Centimani：借助新颖性能预测器实现 DNN 训练的快速 AI 加速器选型"
+    },
+    {
+      "title": "Config-Snob: Tuning for the Best Configurations of Networking Protocol Stack",
+      "title_zh": "Config-Snob：调优以获得网络协议栈的最佳配置",
+      "url": "ATC/2024/networks-2/config-snob-tuning-for-the-best-configurations-of-networking-protocol-stack/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 2 · Config-Snob：调优以获得网络协议栈的最佳配置"
+    },
+    {
+      "title": "Conspirator: SmartNIC-Aided Control Plane for Distributed ML Workloads",
+      "title_zh": "Conspirator：面向分布式 ML 负载的 SmartNIC 辅助控制平面",
+      "url": "ATC/2024/networks-2/conspirator-smartnic-aided-control-plane-for-distributed-ml-workloads/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 2 · Conspirator：面向分布式 ML 负载的 SmartNIC 辅助控制平面"
+    },
+    {
+      "title": "Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention",
+      "title_zh": "利用 CachedAttention 实现多轮对话的高性价比大语言模型服务",
+      "url": "ATC/2024/ml-inference/cost-efficient-large-language-model-serving-for-multi-turn-conversations-with-cachedattention/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML Inference · 利用 CachedAttention 实现多轮对话的高性价比大语言模型服务"
+    },
+    {
+      "title": "CrossMapping: Harmonizing Memory Consistency in Cross-ISA Binary Translation",
+      "title_zh": "CrossMapping：在跨 ISA 二进制翻译中协调内存一致性",
+      "url": "ATC/2024/virtualization/crossmapping-harmonizing-memory-consistency-in-cross-isa-binary-translation/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Virtualization · CrossMapping：在跨 ISA 二进制翻译中协调内存一致性"
+    },
+    {
+      "title": "CyberStar: Simple, Elastic and Cost-Effective Network Functions Management in Cloud Network at Scale",
+      "title_zh": "CyberStar：大规模云网络中简单、弹性且高性价比的网络功能管理",
+      "url": "ATC/2024/networks-1/cyberstar-simple-elastic-and-cost-effective-network-functions-management-in-cloud-network-at-scale/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 1 · CyberStar：大规模云网络中简单、弹性且高性价比的网络功能管理"
+    },
+    {
+      "title": "Data Caching for Enterprise-Grade Petabyte-Scale OLAP",
+      "title_zh": "面向企业级 PB 级 OLAP 的数据缓存",
+      "url": "ATC/2024/deployed-systems/data-caching-for-enterprise-grade-petabyte-scale-olap/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Deployed Systems · 面向企业级 PB 级 OLAP 的数据缓存"
+    },
+    {
+      "title": "Diagnosing Application-network Anomalies for Millions of IPs in Production Clouds",
+      "title_zh": "诊断生产云中数百万 IP 的应用网络异常",
+      "url": "ATC/2024/deployed-systems/diagnosing-application-network-anomalies-for-millions-of-ips-in-production-clouds/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Deployed Systems · 诊断生产云中数百万 IP 的应用网络异常"
+    },
+    {
+      "title": "ETC: An Elastic Transmission Control Using End-to-End Available Bandwidth Perception",
+      "title_zh": "ETC：基于端到端可用带宽感知的弹性传输控制",
+      "url": "ATC/2024/networks-1/etc-an-elastic-transmission-control-using-end-to-end-available-bandwidth-perception/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 1 · ETC：基于端到端可用带宽感知的弹性传输控制"
+    },
+    {
+      "title": "Efficient Decentralized Federated Singular Vector Decomposition",
+      "title_zh": "高效的去中心化联邦奇异向量分解",
+      "url": "ATC/2024/security-2/efficient-decentralized-federated-singular-vector-decomposition/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Security 2 · 高效的去中心化联邦奇异向量分解"
+    },
+    {
+      "title": "Efficient Large Graph Processing with Chunk-Based Graph Representation Model",
+      "title_zh": "基于块图表示模型的高效大图处理",
+      "url": "ATC/2024/potpourri/efficient-large-graph-processing-with-chunk-based-graph-representation-model/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Potpourri · 基于块图表示模型的高效大图处理"
+    },
+    {
+      "title": "Enhancing Resource Management of the World's Largest PCDN System for On-Demand Video Streaming",
+      "title_zh": "提升全球最大 PCDN 系统面向点播视频流的资源管理",
+      "url": "ATC/2024/wide-area-network/enhancing-resource-management-of-the-world-s-largest-pcdn-system-for-on-demand-video-streaming/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Wide Area Network · 提升全球最大 PCDN 系统面向点播视频流的资源管理"
+    },
+    {
+      "title": "Ethane: An Asymmetric File System for Disaggregated Persistent Memory",
+      "title_zh": "Ethane：面向分离式持久内存的非对称文件系统",
+      "url": "ATC/2024/storage-1/ethane-an-asymmetric-file-system-for-disaggregated-persistent-memory/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 1 · Ethane：面向分离式持久内存的非对称文件系统"
+    },
+    {
+      "title": "Evaluating Chiplet-based Large-Scale Interconnection Networks via Cycle-Accurate Packet-Parallel Simulation",
+      "title_zh": "通过周期精确的包并行仿真评估基于 chiplet 的大规模互连网络",
+      "url": "ATC/2024/networks-2/evaluating-chiplet-based-large-scale-interconnection-networks-via-cycle-accurate-packet-parallel-simulation/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 2 · 通过周期精确的包并行仿真评估基于 chiplet 的大规模互连网络"
+    },
+    {
+      "title": "Every Mapping Counts in Large Amounts: Folio Accounting",
+      "title_zh": "大量映射每一次都重要：folio 记账",
+      "url": "ATC/2024/potpourri/every-mapping-counts-in-large-amounts-folio-accounting/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Potpourri · 大量映射每一次都重要：folio 记账"
+    },
+    {
+      "title": "Expeditious High-Concurrency MicroVM SnapStart in Persistent Memory with an Augmented Hypervisor",
+      "title_zh": "在持久内存中借助增强型 hypervisor 实现快速高并发 microVM SnapStart",
+      "url": "ATC/2024/virtualization/expeditious-high-concurrency-microvm-snapstart-in-persistent-memory-with-an-augmented-hypervisor/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Virtualization · 在持久内存中借助增强型 hypervisor 实现快速高并发 microVM SnapStart"
+    },
+    {
+      "title": "Exploit both SMART Attributes and NAND Flash Wear Characteristics to Effectively Forecast SSD-based Storage Failures in Clusters",
+      "title_zh": "结合 SMART 属性与 NAND 闪存磨损特征有效预测集群中基于 SSD 的存储故障",
+      "url": "ATC/2024/storage-2/exploit-both-smart-attributes-and-nand-flash-wear-characteristics-to-effectively-forecast-ssd-based-storage-failures-in-clusters/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 2 · 结合 SMART 属性与 NAND 闪存磨损特征有效预测集群中基于 SSD 的存储故障"
+    },
+    {
+      "title": "ExtMem: Enabling Application-Aware Virtual Memory Management for Data-Intensive Applications",
+      "title_zh": "ExtMem：为数据密集型应用提供应用感知的虚拟内存管理",
+      "url": "ATC/2024/operating-systems-1/extmem-enabling-application-aware-virtual-memory-management-for-data-intensive-applications/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 1 · ExtMem：为数据密集型应用提供应用感知的虚拟内存管理"
+    },
+    {
+      "title": "FBMM: Making Memory Management Extensible With Filesystems",
+      "title_zh": "FBMM：用文件系统让内存管理变得可扩展",
+      "url": "ATC/2024/memory/fbmm-making-memory-management-extensible-with-filesystems/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Memory · FBMM：用文件系统让内存管理变得可扩展"
+    },
+    {
+      "title": "Fast (Trapless) Kernel Probes Everywhere",
+      "title_zh": "快速（无陷入）内核探针随处可用",
+      "url": "ATC/2024/operating-systems-1/fast-trapless-kernel-probes-everywhere/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 1 · 快速（无陷入）内核探针随处可用"
+    },
+    {
+      "title": "Fast Inference for Probabilistic Graphical Models",
+      "title_zh": "概率图模型的快速推理",
+      "url": "ATC/2024/ml-inference/fast-inference-for-probabilistic-graphical-models/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML Inference · 概率图模型的快速推理"
+    },
+    {
+      "title": "FastCommit: resource-efficient, performant and cost-effective file system journaling",
+      "title_zh": "FastCommit：资源高效、高性能且高性价比的文件系统日志机制",
+      "url": "ATC/2024/storage-1/fastcommit-resource-efficient-performant-and-cost-effective-file-system-journaling/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 1 · FastCommit：资源高效、高性能且高性价比的文件系统日志机制"
+    },
+    {
+      "title": "FetchBPF: Customizable Prefetching Policies in Linux with eBPF",
+      "title_zh": "FetchBPF：用 eBPF 在 Linux 中实现可定制的预取策略",
+      "url": "ATC/2024/operating-systems-1/fetchbpf-customizable-prefetching-policies-in-linux-with-ebpf/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 1 · FetchBPF：用 eBPF 在 Linux 中实现可定制的预取策略"
+    },
+    {
+      "title": "FlexMem: Adaptive Page Profiling and Migration for Tiered Memory",
+      "title_zh": "FlexMem：面向分层内存的自适应页面剖析与迁移",
+      "url": "ATC/2024/memory/flexmem-adaptive-page-profiling-and-migration-for-tiered-memory/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Memory · FlexMem：面向分层内存的自适应页面剖析与迁移"
+    },
+    {
+      "title": "Full Lifecycle Data Analysis on a Large-scale and Leadership Supercomputer: What Can We Learn from It?",
+      "title_zh": "大规模领导级超级计算机上的全生命周期数据分析：我们能从中学习什么？",
+      "url": "ATC/2024/deployed-systems/full-lifecycle-data-analysis-on-a-large-scale-and-leadership-supercomputer-what-can-we-learn-from-it/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Deployed Systems · 大规模领导级超级计算机上的全生命周期数据分析：我们能从中学习什么？"
+    },
+    {
+      "title": "FwdLLM: Efficient Federated Finetuning of Large Language Models with Perturbed Inferences",
+      "title_zh": "FwdLLM：基于扰动推理的高效大语言模型联邦微调",
+      "url": "ATC/2024/ml-training/fwdllm-efficient-federated-finetuning-of-large-language-models-with-perturbed-inferences/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML Training · FwdLLM：基于扰动推理的高效大语言模型联邦微调"
+    },
+    {
+      "title": "Harmonizing Efficiency and Practicability: Optimizing Resource Utilization in Serverless Computing with Jiagu",
+      "title_zh": "协调效率与实用性：用 Jiagu 优化无服务器计算中的资源利用率",
+      "url": "ATC/2024/cloud-computing/harmonizing-efficiency-and-practicability-optimizing-resource-utilization-in-serverless-computing-with-jiagu/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Cloud Computing · 协调效率与实用性：用 Jiagu 优化无服务器计算中的资源利用率"
+    },
+    {
+      "title": "HiP4-UPF: Towards High-Performance Comprehensive 5G User Plane Function on P4 Programmable Switches",
+      "title_zh": "HiP4-UPF：面向 P4 可编程交换机的高性能全功能 5G 用户面功能",
+      "url": "ATC/2024/edge-computing/hip4-upf-towards-high-performance-comprehensive-5g-user-plane-function-on-p4-programmable-switches/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Edge Computing · HiP4-UPF：面向 P4 可编程交换机的高性能全功能 5G 用户面功能"
+    },
+    {
+      "title": "High-density Mobile Cloud Gaming on Edge SoC Clusters",
+      "title_zh": "边缘 SoC 集群上的高密度移动云游戏",
+      "url": "ATC/2024/edge-computing/high-density-mobile-cloud-gaming-on-edge-soc-clusters/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Edge Computing · 边缘 SoC 集群上的高密度移动云游戏"
+    },
+    {
+      "title": "HydraRPC: RPC in the CXL Era",
+      "title_zh": "HydraRPC：CXL 时代的 RPC",
+      "url": "ATC/2024/operating-systems-1/hydrarpc-rpc-in-the-cxl-era/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 1 · HydraRPC：CXL 时代的 RPC"
+    },
+    {
+      "title": "KEPC-Push: A Knowledge-Enhanced Proactive Content Push Strategy for Edge-Assisted Video Feed Streaming",
+      "title_zh": "KEPC-Push：面向边缘辅助视频信息流流媒体的知识增强主动内容推送策略",
+      "url": "ATC/2024/edge-computing/kepc-push-a-knowledge-enhanced-proactive-content-push-strategy-for-edge-assisted-video-feed-streaming/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Edge Computing · KEPC-Push：面向边缘辅助视频信息流流媒体的知识增强主动内容推送策略"
+    },
+    {
+      "title": "Kivi: Verification for Cluster Management",
+      "title_zh": "Kivi：面向集群管理的验证",
+      "url": "ATC/2024/correctness/kivi-verification-for-cluster-management/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Correctness · Kivi：面向集群管理的验证"
+    },
+    {
+      "title": "Limitations and Opportunities of Modern Hardware Isolation Mechanisms",
+      "title_zh": "现代硬件隔离机制的局限与机遇",
+      "url": "ATC/2024/operating-systems-1/limitations-and-opportunities-of-modern-hardware-isolation-mechanisms/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 1 · 现代硬件隔离机制的局限与机遇"
+    },
+    {
+      "title": "MAGPY: Compiling Eager Mode DNN Programs by Monitoring Execution States",
+      "title_zh": "MAGPY：通过监控执行状态编译 eager 模式的 DNN 程序",
+      "url": "ATC/2024/ml-system-co-design/magpy-compiling-eager-mode-dnn-programs-by-monitoring-execution-states/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML-System Co-Design · MAGPY：通过监控执行状态编译 eager 模式的 DNN 程序"
+    },
+    {
+      "title": "MSFRD: Mutation Similarity based SSD Failure Rating and Diagnosis for Complex and Volatile Production Environments",
+      "title_zh": "MSFRD：面向复杂多变生产环境的基于突变相似性的 SSD 故障评级与诊断",
+      "url": "ATC/2024/reliability/msfrd-mutation-similarity-based-ssd-failure-rating-and-diagnosis-for-complex-and-volatile-production-environments/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Reliability · MSFRD：面向复杂多变生产环境的基于突变相似性的 SSD 故障评级与诊断"
+    },
+    {
+      "title": "Mangosteen: Fast Transparent Durability for Linearizable Applications using NVM",
+      "title_zh": "Mangosteen：使用 NVM 为线性一致应用提供快速透明的持久性",
+      "url": "ATC/2024/memory/mangosteen-fast-transparent-durability-for-linearizable-applications-using-nvm/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Memory · Mangosteen：使用 NVM 为线性一致应用提供快速透明的持久性"
+    },
+    {
+      "title": "Metis: Fast Automatic Distributed Training on Heterogeneous GPUs",
+      "title_zh": "Metis：异构 GPU 上的快速自动分布式训练",
+      "url": "ATC/2024/ml-training/metis-fast-automatic-distributed-training-on-heterogeneous-gpus/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML Training · Metis：异构 GPU 上的快速自动分布式训练"
+    },
+    {
+      "title": "Models on the Move: Towards Feasible Embedded AI for Intrusion Detection on Vehicular CAN Bus",
+      "title_zh": "移动中的模型：面向车载 CAN 总线入侵检测的可行嵌入式 AI",
+      "url": "ATC/2024/security-2/models-on-the-move-towards-feasible-embedded-ai-for-intrusion-detection-on-vehicular-can-bus/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Security 2 · 移动中的模型：面向车载 CAN 总线入侵检测的可行嵌入式 AI"
+    },
+    {
+      "title": "Monarch: A Fuzzing Framework for Distributed File Systems",
+      "title_zh": "Monarch：面向分布式文件系统的模糊测试框架",
+      "url": "ATC/2024/correctness/monarch-a-fuzzing-framework-for-distributed-file-systems/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Correctness · Monarch：面向分布式文件系统的模糊测试框架"
+    },
+    {
+      "title": "More is Different: Prototyping and Analyzing a New Form of Edge Server with Massive Mobile SoCs",
+      "title_zh": "多即是不同：一种由大量移动 SoC 构成的新型边缘服务器的原型与剖析",
+      "url": "ATC/2024/edge-computing/more-is-different-prototyping-and-analyzing-a-new-form-of-edge-server-with-massive-mobile-socs/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Edge Computing · 多即是不同：一种由大量移动 SoC 构成的新型边缘服务器的原型与剖析"
+    },
+    {
+      "title": "OPER: Optimality-Guided Embedding Table Parallelization for Large-scale Recommendation Model",
+      "title_zh": "OPER：面向大规模推荐模型的最优性引导嵌入表并行化",
+      "url": "ATC/2024/ml-system-co-design/oper-optimality-guided-embedding-table-parallelization-for-large-scale-recommendation-model/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML-System Co-Design · OPER：面向大规模推荐模型的最优性引导嵌入表并行化"
+    },
+    {
+      "title": "OSMOSIS: Enabling Multi-Tenancy in Datacenter SmartNICs",
+      "title_zh": "OSMOSIS：在数据中心 SmartNIC 中实现多租户",
+      "url": "ATC/2024/networks-1/osmosis-enabling-multi-tenancy-in-datacenter-smartnics/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 1 · OSMOSIS：在数据中心 SmartNIC 中实现多租户"
+    },
+    {
+      "title": "PUZZLE: Efficiently Aligning Large Language Models through Light-Weight Context Switch",
+      "title_zh": "PUZZLE：通过轻量级上下文切换高效对齐大语言模型",
+      "url": "ATC/2024/ml-inference/puzzle-efficiently-aligning-large-language-models-through-light-weight-context-switch/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML Inference · PUZZLE：通过轻量级上下文切换高效对齐大语言模型"
+    },
+    {
+      "title": "Panorama: Optimizing Internet-scale Users’ Routes from End to End",
+      "title_zh": "Panorama：端到端优化互联网规模用户的路由",
+      "url": "ATC/2024/wide-area-network/panorama-optimizing-internet-scale-users-routes-from-end-to-end/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Wide Area Network · Panorama：端到端优化互联网规模用户的路由"
+    },
+    {
+      "title": "PeRF: Preemption-enabled RDMA Framework",
+      "title_zh": "PeRF：启用抢占的 RDMA 框架",
+      "url": "ATC/2024/networks-1/perf-preemption-enabled-rdma-framework/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 1 · PeRF：启用抢占的 RDMA 框架"
+    },
+    {
+      "title": "Pecan: Cost-Efficient ML Data Preprocessing with Automatic Transformation Ordering and Hybrid Placement",
+      "title_zh": "Pecan：具备自动变换排序与混合放置的低成本 ML 数据预处理",
+      "url": "ATC/2024/ml-system-co-design/pecan-cost-efficient-ml-data-preprocessing-with-automatic-transformation-ordering-and-hybrid-placement/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML-System Co-Design · Pecan：具备自动变换排序与混合放置的低成本 ML 数据预处理"
+    },
+    {
+      "title": "Power-aware Deep Learning Model Serving with μ-Serve",
+      "title_zh": "μ-Serve：功耗感知的深度学习模型服务",
+      "url": "ATC/2024/ml-inference/power-aware-deep-learning-model-serving-with-serve/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML Inference · μ-Serve：功耗感知的深度学习模型服务"
+    },
+    {
+      "title": "QDSR: Accelerating Layer-7 Load Balancing by Direct Server Return with QUIC",
+      "title_zh": "QDSR：用 QUIC 的直接服务器返回加速七层负载均衡",
+      "url": "ATC/2024/networks-2/qdsr-accelerating-layer-7-load-balancing-by-direct-server-return-with-quic/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Networks 2 · QDSR：用 QUIC 的直接服务器返回加速七层负载均衡"
+    },
+    {
+      "title": "Quant-LLM: Accelerating the Serving of Large Language Models via FP6-Centric Algorithm-System Co-Design on Modern GPUs",
+      "title_zh": "Quant-LLM：在现代 GPU 上通过以 FP6 为中心的算法-系统协同设计加速大语言模型服务",
+      "url": "ATC/2024/ml-system-co-design/quant-llm-accelerating-the-serving-of-large-language-models-via-fp6-centric-algorithm-system-co-design-on-modern-gpus/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · ML-System Co-Design · Quant-LLM：在现代 GPU 上通过以 FP6 为中心的算法-系统协同设计加速大语言模型服务"
+    },
+    {
+      "title": "RL-Watchdog: A Fast and Predictable SSD Liveness Watchdog on Storage Systems",
+      "title_zh": "RL-Watchdog：存储系统上快速且可预测的 SSD 存活看门狗",
+      "url": "ATC/2024/storage-2/rl-watchdog-a-fast-and-predictable-ssd-liveness-watchdog-on-storage-systems/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 2 · RL-Watchdog：存储系统上快速且可预测的 SSD 存活看门狗"
+    },
+    {
+      "title": "Removing Obstacles before Breaking Through the Memory Wall: A Close Look at HBM Errors in the Field",
+      "title_zh": "突破内存墙之前先扫除障碍：深入考察实际生产中的 HBM 错误",
+      "url": "ATC/2024/reliability/removing-obstacles-before-breaking-through-the-memory-wall-a-close-look-at-hbm-errors-in-the-field/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Reliability · 突破内存墙之前先扫除障碍：深入考察实际生产中的 HBM 错误"
+    },
+    {
+      "title": "ScalaAFA: Constructing User-Space All-Flash Array Engine with Holistic Designs",
+      "title_zh": "ScalaAFA：以整体化设计构建用户态全闪存阵列引擎",
+      "url": "ATC/2024/storage-1/scalaafa-constructing-user-space-all-flash-array-engine-with-holistic-designs/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 1 · ScalaAFA：以整体化设计构建用户态全闪存阵列引擎"
+    },
+    {
+      "title": "ScalaCache: Scalable User-Space Page Cache Management with Software-Hardware Coordination",
+      "title_zh": "ScalaCache：软硬件协同的可扩展用户态页缓存管理",
+      "url": "ATC/2024/hardware/scalacache-scalable-user-space-page-cache-management-with-software-hardware-coordination/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Hardware · ScalaCache：软硬件协同的可扩展用户态页缓存管理"
+    },
+    {
+      "title": "Scalable Billion-point Approximate Nearest Neighbor Search Using SmartSSDs",
+      "title_zh": "使用 SmartSSD 的可扩展十亿点近似最近邻搜索",
+      "url": "ATC/2024/storage-2/scalable-billion-point-approximate-nearest-neighbor-search-using-smartssds/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 2 · 使用 SmartSSD 的可扩展十亿点近似最近邻搜索"
+    },
+    {
+      "title": "Scalable and Effective Page-table and TLB management on NUMA Systems",
+      "title_zh": "NUMA 系统上可扩展且高效的页表与 TLB 管理",
+      "url": "ATC/2024/operating-systems-2/scalable-and-effective-page-table-and-tlb-management-on-numa-systems/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 2 · NUMA 系统上可扩展且高效的页表与 TLB 管理"
+    },
+    {
+      "title": "SimEnc: A High-Performance Similarity-Preserving Encryption Approach for Deduplication of Encrypted Docker Images",
+      "title_zh": "SimEnc：面向加密 Docker 镜像去重的高性能保相似性加密方法",
+      "url": "ATC/2024/security-1/simenc-a-high-performance-similarity-preserving-encryption-approach-for-deduplication-of-encrypted-docker-images/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Security 1 · SimEnc：面向加密 Docker 镜像去重的高性能保相似性加密方法"
+    },
+    {
+      "title": "SlimArchive: A Lightweight Architecture for Ethereum Archive Nodes",
+      "title_zh": "SlimArchive：面向以太坊归档节点的轻量级架构",
+      "url": "ATC/2024/potpourri/slimarchive-a-lightweight-architecture-for-ethereum-archive-nodes/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Potpourri · SlimArchive：面向以太坊归档节点的轻量级架构"
+    },
+    {
+      "title": "Starburst: A Cost-aware Scheduler for Hybrid Cloud",
+      "title_zh": "Starburst：面向混合云的成本感知调度器",
+      "url": "ATC/2024/cloud-computing/starburst-a-cost-aware-scheduler-for-hybrid-cloud/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Cloud Computing · Starburst：面向混合云的成本感知调度器"
+    },
+    {
+      "title": "StreamBox: A Lightweight GPU SandBox for Serverless Inference Workflow",
+      "title_zh": "StreamBox：面向无服务器推理工作流的轻量级 GPU 沙箱",
+      "url": "ATC/2024/cloud-computing/streambox-a-lightweight-gpu-sandbox-for-serverless-inference-workflow/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Cloud Computing · StreamBox：面向无服务器推理工作流的轻量级 GPU 沙箱"
+    },
+    {
+      "title": "StreamCache: Revisiting Page Cache for File Scanning on Fast Storage Devices",
+      "title_zh": "StreamCache：为快速存储设备上的文件扫描重新审视页缓存",
+      "url": "ATC/2024/storage-2/streamcache-revisiting-page-cache-for-file-scanning-on-fast-storage-devices/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 2 · StreamCache：为快速存储设备上的文件扫描重新审视页缓存"
+    },
+    {
+      "title": "SuperBench: Improving Cloud AI Infrastructure Reliability with Proactive Validation",
+      "title_zh": "SuperBench：通过主动验证提升云 AI 基础设施可靠性",
+      "url": "ATC/2024/reliability/superbench-improving-cloud-ai-infrastructure-reliability-with-proactive-validation/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Reliability · SuperBench：通过主动验证提升云 AI 基础设施可靠性"
+    },
+    {
+      "title": "Taming Hot Bloat Under Virtualization with HUGESCOPE",
+      "title_zh": "用 HUGESCOPE 驯服虚拟化下的热点膨胀",
+      "url": "ATC/2024/virtualization/taming-hot-bloat-under-virtualization-with-hugescope/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Virtualization · 用 HUGESCOPE 驯服虚拟化下的热点膨胀"
+    },
+    {
+      "title": "Telescope: Telemetry for Gargantuan Memory Footprint Applications",
+      "title_zh": "Telescope：面向超大规模内存占用应用的遥测技术",
+      "url": "ATC/2024/operating-systems-2/telescope-telemetry-for-gargantuan-memory-footprint-applications/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 2 · Telescope：面向超大规模内存占用应用的遥测技术"
+    },
+    {
+      "title": "TileClipper: Lightweight Selection of Regions of Interest from Videos for Traffic Surveillance",
+      "title_zh": "TileClipper：面向交通监控的轻量级视频感兴趣区域选择",
+      "url": "ATC/2024/wide-area-network/tileclipper-lightweight-selection-of-regions-of-interest-from-videos-for-traffic-surveillance/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Wide Area Network · TileClipper：面向交通监控的轻量级视频感兴趣区域选择"
+    },
+    {
+      "title": "UniMem: Redesigning Disaggregated Memory within A Unified Local-Remote Memory Hierarchy",
+      "title_zh": "UniMem：在统一的本地-远程内存层次中重新设计分解式内存",
+      "url": "ATC/2024/operating-systems-2/unimem-redesigning-disaggregated-memory-within-a-unified-local-remote-memory-hierarchy/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Operating Systems 2 · UniMem：在统一的本地-远程内存层次中重新设计分解式内存"
+    },
+    {
+      "title": "WingFuzz: Implementing Continuous Fuzzing for DBMSs",
+      "title_zh": "WingFuzz：为 DBMS 实现持续模糊测试",
+      "url": "ATC/2024/correctness/wingfuzz-implementing-continuous-fuzzing-for-dbmss/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Correctness · WingFuzz：为 DBMS 实现持续模糊测试"
+    },
+    {
+      "title": "ZMS: Zone Abstraction for Mobile Flash Storage",
+      "title_zh": "ZMS：面向移动闪存存储的分区抽象",
+      "url": "ATC/2024/storage-1/zms-zone-abstraction-for-mobile-flash-storage/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Storage 1 · ZMS：面向移动闪存存储的分区抽象"
+    },
+    {
+      "title": "gVulkan: Scalable GPU Pooling for Pixel-Grained Rendering in Ray Tracing",
+      "title_zh": "gVulkan：面向光线追踪中像素粒度渲染的可扩展 GPU 池化",
+      "url": "ATC/2024/hardware/gvulkan-scalable-gpu-pooling-for-pixel-grained-rendering-in-ray-tracing/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Hardware · gVulkan：面向光线追踪中像素粒度渲染的可扩展 GPU 池化"
+    },
+    {
+      "title": "mmTLS: Scaling the Performance of Encrypted Network Traffic Inspection",
+      "title_zh": "mmTLS：扩展加密网络流量检测的性能",
+      "url": "ATC/2024/security-1/mmtls-scaling-the-performance-of-encrypted-network-traffic-inspection/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Security 1 · mmTLS：扩展加密网络流量检测的性能"
+    },
+    {
+      "title": "vFPIO: A Virtual I/O Abstraction for FPGA-accelerated I/O Devices",
+      "title_zh": "vFPIO：面向 FPGA 加速 I/O 设备的虚拟 I/O 抽象",
+      "url": "ATC/2024/hardware/vfpio-a-virtual-i-o-abstraction-for-fpga-accelerated-i-o-devices/",
+      "conf": "ATC 2024",
+      "summary": "ATC 2024 · Hardware · vFPIO：面向 FPGA 加速 I/O 设备的虚拟 I/O 抽象"
+    },
+    {
       "title": "Baleen: ML Admission & Prefetching for Flash Caches",
       "title_zh": "Baleen：面向闪存缓存的机器学习准入与预取",
       "url": "FAST/2024/ai-and-storage/baleen-ml-admission-prefetching-for-flash-caches/",
@@ -26189,6 +26728,699 @@
       "url": "PPoPP/2024/Session-5/verlib_concurrent_versioned_pointers/",
       "conf": "PPOPP 2024",
       "summary": "PPoPP 2024 Session Synchronization and Concurrency Control II：版本化指针库 verlib：快照近零开销，支持无锁锁，B 树/ART/哈希可用"
+    },
+    {
+      "title": "A Conflict-aware Divide-and-Conquer Algorithm for Symmetric Sparse Matrix-Vector Multiplication",
+      "title_zh": "一种面向对称稀疏矩阵-向量乘法的冲突感知分治算法",
+      "url": "SC/2024/sparse-matrix-computations/a-conflict-aware-divide-and-conquer-algorithm-for-symmetric-sparse-matrix-vector-multiplication/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Sparse Matrix Computations · 一种面向对称稀疏矩阵-向量乘法的冲突感知分治算法"
+    },
+    {
+      "title": "A Digital Twin Framework for Liquid-cooled Supercomputers as Demonstrated at Exascale",
+      "title_zh": "液冷超级计算机的数字孪生框架及其在百亿亿次规模上的演示",
+      "url": "SC/2024/power-management-and-cooling/a-digital-twin-framework-for-liquid-cooled-supercomputers-as-demonstrated-at-exascale/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Power Management and Cooling · 液冷超级计算机的数字孪生框架及其在百亿亿次规模上的演示"
+    },
+    {
+      "title": "A High-Quality Workflow for Multi-Resolution Scientific Data Reduction and Visualization",
+      "title_zh": "面向多分辨率科学数据约减与可视化的高质量工作流",
+      "url": "SC/2024/scientific-data-processing-and-visualization/a-high-quality-workflow-for-multi-resolution-scientific-data-reduction-and-visualization/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scientific Data Processing and Visualization · 面向多分辨率科学数据约减与可视化的高质量工作流"
+    },
+    {
+      "title": "A Probabilistic Approach to Selecting Build Configurations in Package Managers",
+      "title_zh": "包管理器中构建配置选择的概率方法",
+      "url": "SC/2024/resource-utilization-and-package-management/a-probabilistic-approach-to-selecting-build-configurations-in-package-managers/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Resource Utilization and Package Management · 包管理器中构建配置选择的概率方法"
+    },
+    {
+      "title": "A Scalable Algorithm for Active Learning",
+      "title_zh": "一种可扩展的主动学习算法",
+      "url": "SC/2024/machine-learning-applications/a-scalable-algorithm-for-active-learning/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Machine Learning Applications · 一种可扩展的主动学习算法"
+    },
+    {
+      "title": "A Sparsity-aware Distributed-memory Algorithm for Sparse-sparse Matrix Multiplication",
+      "title_zh": "一种稀疏感知的稀疏-稀疏矩阵乘法分布式内存算法",
+      "url": "SC/2024/sparse-matrix-computations/a-sparsity-aware-distributed-memory-algorithm-for-sparse-sparse-matrix-multiplication/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Sparse Matrix Computations · 一种稀疏感知的稀疏-稀疏矩阵乘法分布式内存算法"
+    },
+    {
+      "title": "APTMoE: Affinity-aware Pipeline Tuning for MoE Models on Bandwidth-constrained GPU Nodes",
+      "title_zh": "APTMoE：面向带宽受限 GPU 节点的 MoE 模型亲和感知流水线调优",
+      "url": "SC/2024/communication-optimization-for-ml/aptmoe-affinity-aware-pipeline-tuning-for-moe-models-on-bandwidth-constrained-gpu-nodes/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Communication Optimization for ML · APTMoE：面向带宽受限 GPU 节点的 MoE 模型亲和感知流水线调优"
+    },
+    {
+      "title": "Accelerated Atomistic Kinetic Monte Carlo Simulations of Resistive Memory Arrays",
+      "title_zh": "阻变存储器阵列的加速原子级动力学蒙特卡洛模拟",
+      "url": "SC/2024/computational-efficiency-and-learning-techniques/accelerated-atomistic-kinetic-monte-carlo-simulations-of-resistive-memory-arrays/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Computational Efficiency and Learning Techniques · 阻变存储器阵列的加速原子级动力学蒙特卡洛模拟"
+    },
+    {
+      "title": "Accelerating Communication in Deep Learning Recommendation Model Training with Dual-Level Adaptive Lossy Compression",
+      "title_zh": "利用双层自适应有损压缩加速深度学习推荐模型训练中的通信",
+      "url": "SC/2024/communication-optimization-for-ml/accelerating-communication-in-deep-learning-recommendation-model-training-with-dual-level-adaptive-lossy-compression/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Communication Optimization for ML · 利用双层自适应有损压缩加速深度学习推荐模型训练中的通信"
+    },
+    {
+      "title": "Accelerating Distributed DLRM Training with Optimized TT Decomposition and Micro-Batching",
+      "title_zh": "利用优化的 TT 分解与微批处理加速分布式 DLRM 训练",
+      "url": "SC/2024/machine-learning-applications/accelerating-distributed-dlrm-training-with-optimized-tt-decomposition-and-micro-batching/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Machine Learning Applications · 利用优化的 TT 分解与微批处理加速分布式 DLRM 训练"
+    },
+    {
+      "title": "Accurate and Convenient Energy Measurements for GPUs: A Detailed Study of NVIDIA GPU's Built-in Power Sensor",
+      "title_zh": "面向 GPU 的精确便捷能耗测量：NVIDIA GPU 内置功率传感器的详细研究",
+      "url": "SC/2024/power-management-and-cooling/accurate-and-convenient-energy-measurements-for-gpus-a-detailed-study-of-nvidia-gpu-s-built-in-power-sensor/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Power Management and Cooling · 面向 GPU 的精确便捷能耗测量：NVIDIA GPU 内置功率传感器的详细研究"
+    },
+    {
+      "title": "Adaptive Patching for High-resolution Image Segmentation with Transformers",
+      "title_zh": "面向 Transformer 高分辨率图像分割的自适应分块",
+      "url": "SC/2024/efficient-transformers/adaptive-patching-for-high-resolution-image-segmentation-with-transformers/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Efficient Transformers · 面向 Transformer 高分辨率图像分割的自适应分块"
+    },
+    {
+      "title": "AmgT: Algebraic Multigrid Solver on Tensor Cores",
+      "title_zh": "AmgT：张量核心上的代数多重网格求解器",
+      "url": "SC/2024/matrix-computations-on-tensor-cores/amgt-algebraic-multigrid-solver-on-tensor-cores/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Matrix Computations on Tensor Cores · AmgT：张量核心上的代数多重网格求解器"
+    },
+    {
+      "title": "An Evaluation of the Effect of Network Cost Optimization for Leadership Class Supercomputers",
+      "title_zh": "面向领导级超级计算机的网络成本优化效果评估",
+      "url": "SC/2024/leadership-class-supercomputers/an-evaluation-of-the-effect-of-network-cost-optimization-for-leadership-class-supercomputers/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Leadership-class Supercomputers · 面向领导级超级计算机的网络成本优化效果评估"
+    },
+    {
+      "title": "Application-Driven Exascale: The JUPITER Benchmark Suite",
+      "title_zh": "应用驱动的百亿亿次计算：JUPITER 基准测试套件",
+      "url": "SC/2024/leadership-class-supercomputers/application-driven-exascale-the-jupiter-benchmark-suite/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Leadership-class Supercomputers · 应用驱动的百亿亿次计算：JUPITER 基准测试套件"
+    },
+    {
+      "title": "Asynchronous Distributed-Memory Parallel Algorithms for Influence Maximization",
+      "title_zh": "面向影响力最大化的异步分布式内存并行算法",
+      "url": "SC/2024/graph-algorithms-and-computation-on-graphs/asynchronous-distributed-memory-parallel-algorithms-for-influence-maximization/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Graph Algorithms and Computation on Graphs · 面向影响力最大化的异步分布式内存并行算法"
+    },
+    {
+      "title": "Atlas: Hierarchical Partitioning for Quantum Circuit Simulation on GPUs",
+      "title_zh": "Atlas：面向 GPU 上量子电路仿真的层次化划分",
+      "url": "SC/2024/quantum-and-approximate-computing-iii/atlas-hierarchical-partitioning-for-quantum-circuit-simulation-on-gpus/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing III · Atlas：面向 GPU 上量子电路仿真的层次化划分"
+    },
+    {
+      "title": "AutoCheck: Automatically Identifying Variables for Checkpointing by Data Dependency Analysis",
+      "title_zh": "AutoCheck：通过数据依赖分析自动识别用于检查点的变量",
+      "url": "SC/2024/scaling-and-checkpointing/autocheck-automatically-identifying-variables-for-checkpointing-by-data-dependency-analysis/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scaling and Checkpointing · AutoCheck：通过数据依赖分析自动识别用于检查点的变量"
+    },
+    {
+      "title": "Automated Code Generation of High-Order Stencils for a Dataflow Architecture",
+      "title_zh": "面向数据流架构的高阶模板计算自动代码生成",
+      "url": "SC/2024/compiler-analysis-and-code-generation/automated-code-generation-of-high-order-stencils-for-a-dataflow-architecture/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Compiler Analysis and Code Generation · 面向数据流架构的高阶模板计算自动代码生成"
+    },
+    {
+      "title": "Boosting Data Center Performance via Intelligently Managed Multi-backend Disaggregated Memory",
+      "title_zh": "通过智能管理的多后端解耦内存提升数据中心性能",
+      "url": "SC/2024/serverless-computing-and-disaggregated-memory/boosting-data-center-performance-via-intelligently-managed-multi-backend-disaggregated-memory/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Serverless Computing and Disaggregated Memory · 通过智能管理的多后端解耦内存提升数据中心性能"
+    },
+    {
+      "title": "CARP: Range Query-Optimized Indexing for Streaming Data",
+      "title_zh": "CARP：面向流式数据的范围查询优化索引",
+      "url": "SC/2024/scientific-data-processing-and-visualization/carp-range-query-optimized-indexing-for-streaming-data/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scientific Data Processing and Visualization · CARP：面向流式数据的范围查询优化索引"
+    },
+    {
+      "title": "COAXIAL: A CXL-Centric Memory System for Scalable Servers",
+      "title_zh": "COAXIAL：一种面向可扩展服务器的以 CXL 为中心的内存系统",
+      "url": "SC/2024/scale-up-interconnects/coaxial-a-cxl-centric-memory-system-for-scalable-servers/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scale–Up Interconnects · COAXIAL：一种面向可扩展服务器的以 CXL 为中心的内存系统"
+    },
+    {
+      "title": "CUDASTF: Bridging the Gap Between CUDA and Task Parallelism",
+      "title_zh": "CUDASTF：弥合 CUDA 与任务并行之间的鸿沟",
+      "url": "SC/2024/parallel-programming-frameworks-libraries-and-runtimes/cudastf-bridging-the-gap-between-cuda-and-task-parallelism/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Parallel Programming Frameworks, Libraries and Runtimes · CUDASTF：弥合 CUDA 与任务并行之间的鸿沟"
+    },
+    {
+      "title": "CoRD: Combining Raid and Delta for Fast Partial Updates in Erasure-Coded Storage Clusters",
+      "title_zh": "CoRD：结合 RAID 与 Delta 以实现纠删码存储集群中的快速部分更新",
+      "url": "SC/2024/storage-management/cord-combining-raid-and-delta-for-fast-partial-updates-in-erasure-coded-storage-clusters/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Storage Management · CoRD：结合 RAID 与 Delta 以实现纠删码存储集群中的快速部分更新"
+    },
+    {
+      "title": "DBSR: An Efficient Storage Format for Vectorizing Sparse Triangular Solvers on Structured Grids",
+      "title_zh": "DBSR：一种在结构网格上向量化稀疏三角求解器的高效存储格式",
+      "url": "SC/2024/high-performance-solvers/dbsr-an-efficient-storage-format-for-vectorizing-sparse-triangular-solvers-on-structured-grids/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · High-Performance Solvers · DBSR：一种在结构网格上向量化稀疏三角求解器的高效存储格式"
+    },
+    {
+      "title": "DFTracer: An Analysis-Friendly Data Flow Tracer for AI-Driven Workflows",
+      "title_zh": "DFTracer：面向 AI 驱动工作流的分析友好型数据流追踪器",
+      "url": "SC/2024/workflow-characterization-and-optimization/dftracer-an-analysis-friendly-data-flow-tracer-for-ai-driven-workflows/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Workflow Characterization and Optimization · DFTracer：面向 AI 驱动工作流的分析友好型数据流追踪器"
+    },
+    {
+      "title": "Designing a GPU-Accelerated Communication Layer for Efficient Fluid-Structure Interaction Computations on Heterogenous Systems",
+      "title_zh": "为异构系统上高效流固耦合计算设计 GPU 加速的通信层",
+      "url": "SC/2024/computational-efficiency-and-learning-techniques/designing-a-gpu-accelerated-communication-layer-for-efficient-fluid-structure-interaction-computations-on-heterogenous-systems/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Computational Efficiency and Learning Techniques · 为异构系统上高效流固耦合计算设计 GPU 加速的通信层"
+    },
+    {
+      "title": "Distributed-Memory Parallel Algorithms for Sparse Matrix and Sparse Tall-and-Skinny Matrix Multiplication",
+      "title_zh": "面向稀疏矩阵与稀疏高瘦矩阵乘法的分布式内存并行算法",
+      "url": "SC/2024/sparse-matrix-computations/distributed-memory-parallel-algorithms-for-sparse-matrix-and-sparse-tall-and-skinny-matrix-multiplication/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Sparse Matrix Computations · 面向稀疏矩阵与稀疏高瘦矩阵乘法的分布式内存并行算法"
+    },
+    {
+      "title": "Doubling Graph Traversal Efficiency to 198 TeraTEPS on the Supercomputer Fugaku",
+      "title_zh": "在超级计算机 Fugaku 上将图遍历效率提升一倍至 198 TeraTEPS",
+      "url": "SC/2024/graph-algorithms-and-computation-on-graphs/doubling-graph-traversal-efficiency-to-198-terateps-on-the-supercomputer-fugaku/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Graph Algorithms and Computation on Graphs · 在超级计算机 Fugaku 上将图遍历效率提升一倍至 198 TeraTEPS"
+    },
+    {
+      "title": "ECOLIFE: Carbon-Aware Serverless Function Scheduling for Sustainable Computing",
+      "title_zh": "ECOLIFE：面向可持续计算的碳感知无服务器函数调度",
+      "url": "SC/2024/energy-and-carbon-efficient-architectures/ecolife-carbon-aware-serverless-function-scheduling-for-sustainable-computing/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Energy and Carbon-Efficient Architectures · ECOLIFE：面向可持续计算的碳感知无服务器函数调度"
+    },
+    {
+      "title": "EXO: Accelerating Storage Paravirtualization with eBPF",
+      "title_zh": "EXO：使用 eBPF 加速存储半虚拟化",
+      "url": "SC/2024/storage-management/exo-accelerating-storage-paravirtualization-with-ebpf/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Storage Management · EXO：使用 eBPF 加速存储半虚拟化"
+    },
+    {
+      "title": "Efficient Tensor Offloading for Large Deep-Learning Model Training based on Compute Express Link",
+      "title_zh": "基于 Compute Express Link 的大规模深度学习模型训练高效张量卸载",
+      "url": "SC/2024/scale-up-interconnects/efficient-tensor-offloading-for-large-deep-learning-model-training-based-on-compute-express-link/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scale–Up Interconnects · 基于 Compute Express Link 的大规模深度学习模型训练高效张量卸载"
+    },
+    {
+      "title": "Efficient Weighted Graph Matching on GPUs",
+      "title_zh": "在 GPU 上实现高效的加权图匹配",
+      "url": "SC/2024/workflow-characterization-and-optimization/efficient-weighted-graph-matching-on-gpus/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Workflow Characterization and Optimization · 在 GPU 上实现高效的加权图匹配"
+    },
+    {
+      "title": "Enabling 13K-Atom Excited-State GW Calculations via Low-Rank Approximations and HPC on the New Sunway Supercomputer",
+      "title_zh": "在新一代神威超级计算机上通过低秩近似与高性能计算实现 13K 原子激发态 GW 计算",
+      "url": "SC/2024/hpc-for-physics-and-material-science/enabling-13k-atom-excited-state-gw-calculations-via-low-rank-approximations-and-hpc-on-the-new-sunway-supercomputer/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · HPC for Physics and Material Science · 在新一代神威超级计算机上通过低秩近似与高性能计算实现 13K 原子激发态 GW 计算"
+    },
+    {
+      "title": "Enumeration of Billions of Maximal Bicliques in Bipartite Graphs without Using GPUs",
+      "title_zh": "不使用 GPU 在二部图中枚举数十亿个极大双团",
+      "url": "SC/2024/graph-algorithms-and-computation-on-graphs/enumeration-of-billions-of-maximal-bicliques-in-bipartite-graphs-without-using-gpus/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Graph Algorithms and Computation on Graphs · 不使用 GPU 在二部图中枚举数十亿个极大双团"
+    },
+    {
+      "title": "Error-controlled Progressive Retrieval of Scientific Data under Derivable Quantities of Interest",
+      "title_zh": "可导出关注量约束下误差可控的科学数据渐进式检索",
+      "url": "SC/2024/scientific-data-processing-and-visualization/error-controlled-progressive-retrieval-of-scientific-data-under-derivable-quantities-of-interest/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scientific Data Processing and Visualization · 可导出关注量约束下误差可控的科学数据渐进式检索"
+    },
+    {
+      "title": "Exploring Efficient Partial Differential Equation Solution using Speed Galerkin Transformer",
+      "title_zh": "探索使用 Speed Galerkin Transformer 的高效偏微分方程求解",
+      "url": "SC/2024/efficient-transformers/exploring-efficient-partial-differential-equation-solution-using-speed-galerkin-transformer/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Efficient Transformers · 探索使用 Speed Galerkin Transformer 的高效偏微分方程求解"
+    },
+    {
+      "title": "Exploring GPU-to-GPU Communication: Insights into Supercomputer Interconnects",
+      "title_zh": "探索 GPU 间通信：超级计算机互连的洞见",
+      "url": "SC/2024/leadership-class-supercomputers/exploring-gpu-to-gpu-communication-insights-into-supercomputer-interconnects/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Leadership-class Supercomputers · 探索 GPU 间通信：超级计算机互连的洞见"
+    },
+    {
+      "title": "Fast and Efficient Scaling For Microservices with SurgeGuard",
+      "title_zh": "SurgeGuard：面向微服务的快速高效扩缩容",
+      "url": "SC/2024/scaling-and-checkpointing/fast-and-efficient-scaling-for-microservices-with-surgeguard/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scaling and Checkpointing · SurgeGuard：面向微服务的快速高效扩缩容"
+    },
+    {
+      "title": "Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning",
+      "title_zh": "Fire-Flyer AI-HPC：面向深度学习的低成本软硬件协同设计",
+      "url": "SC/2024/resource-utilization-and-package-management/fire-flyer-ai-hpc-a-cost-effective-software-hardware-co-design-for-deep-learning/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Resource Utilization and Package Management · Fire-Flyer AI-HPC：面向深度学习的低成本软硬件协同设计"
+    },
+    {
+      "title": "GVARP: Detecting Performance Variance on Large-Scale Heterogeneous System",
+      "title_zh": "GVARP：检测大规模异构系统上的性能波动",
+      "url": "SC/2024/performance-analysis/gvarp-detecting-performance-variance-on-large-scale-heterogeneous-system/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Performance Analysis · GVARP：检测大规模异构系统上的性能波动"
+    },
+    {
+      "title": "HPAC-ML: A Programming Model for Embedding ML Surrogates in Scientific Applications",
+      "title_zh": "HPAC-ML：一种在科学应用中嵌入 ML 代理模型的编程模型",
+      "url": "SC/2024/quantum-and-approximate-computing-ii/hpac-ml-a-programming-model-for-embedding-ml-surrogates-in-scientific-applications/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing II · HPAC-ML：一种在科学应用中嵌入 ML 代理模型的编程模型"
+    },
+    {
+      "title": "HiRace: Accurate and Fast Data-Race Checking for GPU Programs",
+      "title_zh": "HiRace：面向 GPU 程序的准确且快速的数据竞争检测",
+      "url": "SC/2024/parallel-program-analysis-and-code-optimization/hirace-accurate-and-fast-data-race-checking-for-gpu-programs/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Parallel Program Analysis and Code Optimization · HiRace：面向 GPU 程序的准确且快速的数据竞争检测"
+    },
+    {
+      "title": "High-Performance Unstructured SpMM Computation Using Tensor Cores",
+      "title_zh": "使用张量核心的高性能非结构化 SpMM 计算",
+      "url": "SC/2024/matrix-computations-on-tensor-cores/high-performance-unstructured-spmm-computation-using-tensor-cores/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Matrix Computations on Tensor Cores · 使用张量核心的高性能非结构化 SpMM 计算"
+    },
+    {
+      "title": "High-ratio Scientific Lossy Compression on GPUs with Optimized Multi-level Interpolation",
+      "title_zh": "面向 GPU 的优化多级插值高压缩比科学有损压缩",
+      "url": "SC/2024/high-performance-compression-and-i-o-management/high-ratio-scientific-lossy-compression-on-gpus-with-optimized-multi-level-interpolation/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · High-Performance Compression and I/O Management · 面向 GPU 的优化多级插值高压缩比科学有损压缩"
+    },
+    {
+      "title": "Hydrogen: Contention-Aware Hybrid Memory for Heterogeneous CPU-GPU Architectures",
+      "title_zh": "Hydrogen：面向异构 CPU-GPU 架构的竞争感知混合内存",
+      "url": "SC/2024/energy-and-carbon-efficient-architectures/hydrogen-contention-aware-hybrid-memory-for-heterogeneous-cpu-gpu-architectures/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Energy and Carbon-Efficient Architectures · Hydrogen：面向异构 CPU-GPU 架构的竞争感知混合内存"
+    },
+    {
+      "title": "KaMPIng: Flexible and (Near) Zero-Overhead C++ Bindings for MPI",
+      "title_zh": "KaMPIng：灵活且（近乎）零开销的 MPI C++ 绑定",
+      "url": "SC/2024/parallel-programming-frameworks-libraries-and-runtimes/kamping-flexible-and-near-zero-overhead-c-bindings-for-mpi/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Parallel Programming Frameworks, Libraries and Runtimes · KaMPIng：灵活且（近乎）零开销的 MPI C++ 绑定"
+    },
+    {
+      "title": "LLAMP: Assessing Network Latency Tolerance of HPC Applications with Linear Programming",
+      "title_zh": "LLAMP：利用线性规划评估 HPC 应用的网络延迟容忍度",
+      "url": "SC/2024/performance-modeling/llamp-assessing-network-latency-tolerance-of-hpc-applications-with-linear-programming/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Performance Modeling · LLAMP：利用线性规划评估 HPC 应用的网络延迟容忍度"
+    },
+    {
+      "title": "LLM-Pilot: Characterize and Optimize Performance of your LLM Inference Services",
+      "title_zh": "LLM-Pilot：刻画并优化你的 LLM 推理服务性能",
+      "url": "SC/2024/workflow-characterization-and-optimization/llm-pilot-characterize-and-optimize-performance-of-your-llm-inference-services/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Workflow Characterization and Optimization · LLM-Pilot：刻画并优化你的 LLM 推理服务性能"
+    },
+    {
+      "title": "Large Language Models for Anomaly Detection in Computational Workflows: from Supervised Fine-Tuning to In-Context Learning",
+      "title_zh": "用于计算工作流异常检测的大语言模型：从监督微调到上下文学习",
+      "url": "SC/2024/computational-efficiency-and-learning-techniques/large-language-models-for-anomaly-detection-in-computational-workflows-from-supervised-fine-tuning-to-in-context-learning/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Computational Efficiency and Learning Techniques · 用于计算工作流异常检测的大语言模型：从监督微调到上下文学习"
+    },
+    {
+      "title": "Learning Generalizable Program and Architecture Representations for Performance Modeling",
+      "title_zh": "为性能建模学习可泛化的程序与体系结构表示",
+      "url": "SC/2024/performance-modeling/learning-generalizable-program-and-architecture-representations-for-performance-modeling/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Performance Modeling · 为性能建模学习可泛化的程序与体系结构表示"
+    },
+    {
+      "title": "LexiQL: Quantum Natural Language Processing on NISQ-era Machines",
+      "title_zh": "LexiQL：NISQ 时代的量子自然语言处理",
+      "url": "SC/2024/quantum-and-approximate-computing-i/lexiql-quantum-natural-language-processing-on-nisq-era-machines/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing I · LexiQL：NISQ 时代的量子自然语言处理"
+    },
+    {
+      "title": "LoRAStencil: Low-Rank Adaptation of Stencil Computation on Tensor Cores",
+      "title_zh": "LoRAStencil：张量核心上模板计算的低秩适配",
+      "url": "SC/2024/matrix-computations-on-tensor-cores/lorastencil-low-rank-adaptation-of-stencil-computation-on-tensor-cores/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Matrix Computations on Tensor Cores · LoRAStencil：张量核心上模板计算的低秩适配"
+    },
+    {
+      "title": "Long Exposure: Accelerating Parameter-Efficient Fine-Tuning for LLMs under Shadowy Sparsity",
+      "title_zh": "Long Exposure：加速 Shadowy Sparsity 下 LLM 的参数高效微调",
+      "url": "SC/2024/sparsity-and-quantization-in-ml/long-exposure-accelerating-parameter-efficient-fine-tuning-for-llms-under-shadowy-sparsity/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Sparsity and Quantization in ML · Long Exposure：加速 Shadowy Sparsity 下 LLM 的参数高效微调"
+    },
+    {
+      "title": "M3XU: Achieving High-Precision and Complex Matrix Multiplication with Low-Precision MXUs",
+      "title_zh": "M3XU：利用低精度 MXU 实现高精度与复数矩阵乘法",
+      "url": "SC/2024/energy-and-carbon-efficient-architectures/m3xu-achieving-high-precision-and-complex-matrix-multiplication-with-low-precision-mxus/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Energy and Carbon-Efficient Architectures · M3XU：利用低精度 MXU 实现高精度与复数矩阵乘法"
+    },
+    {
+      "title": "MCBound: an Online Framework to Characterize and Classify Memory/Compute-bound HPC Jobs",
+      "title_zh": "MCBound：刻画并分类内存/计算受限 HPC 作业的在线框架",
+      "url": "SC/2024/performance-analysis/mcbound-an-online-framework-to-characterize-and-classify-memory-compute-bound-hpc-jobs/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Performance Analysis · MCBound：刻画并分类内存/计算受限 HPC 作业的在线框架"
+    },
+    {
+      "title": "MCFuser: High-performance and Rapid-fusion of Memory-bound Compute-intensive Operators",
+      "title_zh": "MCFuser：访存受限的计算密集型算子的高性能快速融合",
+      "url": "SC/2024/parallel-program-analysis-and-code-optimization/mcfuser-high-performance-and-rapid-fusion-of-memory-bound-compute-intensive-operators/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Parallel Program Analysis and Code Optimization · MCFuser：访存受限的计算密集型算子的高性能快速融合"
+    },
+    {
+      "title": "MIXQ: Taming Dynamic Outliers in Mixed-Precision Quantization by Online Prediction",
+      "title_zh": "MIXQ：通过在线预测驾驭混合精度量化中的动态离群值",
+      "url": "SC/2024/sparsity-and-quantization-in-ml/mixq-taming-dynamic-outliers-in-mixed-precision-quantization-by-online-prediction/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Sparsity and Quantization in ML · MIXQ：通过在线预测驾驭混合精度量化中的动态离群值"
+    },
+    {
+      "title": "Many-Body Electronic Correlation Energy using Krylov Subspace Linear Solvers",
+      "title_zh": "基于 Krylov 子空间线性求解器的多体电子关联能计算",
+      "url": "SC/2024/high-performance-solvers/many-body-electronic-correlation-energy-using-krylov-subspace-linear-solvers/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · High-Performance Solvers · 基于 Krylov 子空间线性求解器的多体电子关联能计算"
+    },
+    {
+      "title": "Matrix-Free Finite-Volume Kernels on a Dataflow Architecture",
+      "title_zh": "数据流架构上的无矩阵有限体积内核",
+      "url": "SC/2024/advanced-computational-methods-and-architectures/matrix-free-finite-volume-kernels-on-a-dataflow-architecture/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Advanced Computational Methods and Architectures · 数据流架构上的无矩阵有限体积内核"
+    },
+    {
+      "title": "MegaMmap: Blurring the Boundary Between Memory and Storage for Data-Intensive Workloads",
+      "title_zh": "MegaMmap：为数据密集型负载模糊内存与存储的边界",
+      "url": "SC/2024/storage-management/megammap-blurring-the-boundary-between-memory-and-storage-for-data-intensive-workloads/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Storage Management · MegaMmap：为数据密集型负载模糊内存与存储的边界"
+    },
+    {
+      "title": "Mille-feuille: A Tile-Grained Mixed-Precision Single-Kernel Conjugate Gradient Solver on GPUs",
+      "title_zh": "Mille-feuille：GPU 上 tile 粒度的混合精度单 kernel 共轭梯度求解器",
+      "url": "SC/2024/high-performance-solvers/mille-feuille-a-tile-grained-mixed-precision-single-kernel-conjugate-gradient-solver-on-gpus/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · High-Performance Solvers · Mille-feuille：GPU 上 tile 粒度的混合精度单 kernel 共轭梯度求解器"
+    },
+    {
+      "title": "Moirae: Generating High-Performance Composite Stencil Programs with Global Optimizations",
+      "title_zh": "Moirae：生成具有全局优化的高性能复合模板程序",
+      "url": "SC/2024/compiler-analysis-and-code-generation/moirae-generating-high-performance-composite-stencil-programs-with-global-optimizations/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Compiler Analysis and Code Generation · Moirae：生成具有全局优化的高性能复合模板程序"
+    },
+    {
+      "title": "NetCL: A Unified Programming Framework for In-Network Computing",
+      "title_zh": "NetCL：面向网内计算的统一编程框架",
+      "url": "SC/2024/parallel-programming-frameworks-libraries-and-runtimes/netcl-a-unified-programming-framework-for-in-network-computing/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Parallel Programming Frameworks, Libraries and Runtimes · NetCL：面向网内计算的统一编程框架"
+    },
+    {
+      "title": "Network-Offloaded Bandwidth-Optimal Broadcast and Allgather for Distributed AI",
+      "title_zh": "面向分布式 AI 的网络卸载带宽最优广播与全收集",
+      "url": "SC/2024/scale-out-interconnects/network-offloaded-bandwidth-optimal-broadcast-and-allgather-for-distributed-ai/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scale–Out Interconnects · 面向分布式 AI 的网络卸载带宽最优广播与全收集"
+    },
+    {
+      "title": "On the Efficacy of Surface Codes in Compensating for Radiation Events in Superconducting Devices",
+      "title_zh": "论表面码在补偿超导器件辐射事件方面的有效性",
+      "url": "SC/2024/quantum-and-approximate-computing-i/on-the-efficacy-of-surface-codes-in-compensating-for-radiation-events-in-superconducting-devices/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing I · 论表面码在补偿超导器件辐射事件方面的有效性"
+    },
+    {
+      "title": "Optimizing Distributed ML Communication with Fused Computation-Collective Operations",
+      "title_zh": "利用融合的计算-集合通信操作优化分布式机器学习通信",
+      "url": "SC/2024/communication-optimization-for-ml/optimizing-distributed-ml-communication-with-fused-computation-collective-operations/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Communication Optimization for ML · 利用融合的计算-集合通信操作优化分布式机器学习通信"
+    },
+    {
+      "title": "Optimizing Quantum Fourier Transformation (QFT) Kernels for Modern NISQ and FT Architectures",
+      "title_zh": "面向现代 NISQ 与 FT 架构的量子傅里叶变换（QFT）核优化",
+      "url": "SC/2024/quantum-and-approximate-computing-i/optimizing-quantum-fourier-transformation-qft-kernels-for-modern-nisq-and-ft-architectures/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing I · 面向现代 NISQ 与 FT 架构的量子傅里叶变换（QFT）核优化"
+    },
+    {
+      "title": "PAL: A Variability-Aware Policy for Scheduling ML Workloads in GPU Clusters",
+      "title_zh": "PAL：一种面向 GPU 集群中机器学习负载调度的变异性感知策略",
+      "url": "SC/2024/scheduling/pal-a-variability-aware-policy-for-scheduling-ml-workloads-in-gpu-clusters/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scheduling · PAL：一种面向 GPU 集群中机器学习负载调度的变异性感知策略"
+    },
+    {
+      "title": "Parallax: A Compiler for Neutral Atom Quantum Computers under Hardware Constraints",
+      "title_zh": "Parallax：面向硬件约束下中性原子量子计算机的编译器",
+      "url": "SC/2024/quantum-and-approximate-computing-ii/parallax-a-compiler-for-neutral-atom-quantum-computers-under-hardware-constraints/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing II · Parallax：面向硬件约束下中性原子量子计算机的编译器"
+    },
+    {
+      "title": "ParvaGPU: Efficient Spatial GPU Sharing for Large-Scale DNN Inference in Cloud Environments",
+      "title_zh": "ParvaGPU：面向云环境大规模 DNN 推理的高效空间 GPU 共享",
+      "url": "SC/2024/gpu-optimizations-for-ml/parvagpu-efficient-spatial-gpu-sharing-for-large-scale-dnn-inference-in-cloud-environments/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · GPU Optimizations for ML · ParvaGPU：面向云环境大规模 DNN 推理的高效空间 GPU 共享"
+    },
+    {
+      "title": "PipeInfer: Accelerating LLM Inference using Asynchronous Pipelined Speculation",
+      "title_zh": "PipeInfer：利用异步流水线推测加速 LLM 推理",
+      "url": "SC/2024/gpu-optimizations-for-ml/pipeinfer-accelerating-llm-inference-using-asynchronous-pipelined-speculation/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · GPU Optimizations for ML · PipeInfer：利用异步流水线推测加速 LLM 推理"
+    },
+    {
+      "title": "Rapid GPU-Based Pangenome Graph Layout",
+      "title_zh": "基于 GPU 的快速泛基因组图布局",
+      "url": "SC/2024/advanced-computational-methods-and-architectures/rapid-gpu-based-pangenome-graph-layout/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Advanced Computational Methods and Architectures · 基于 GPU 的快速泛基因组图布局"
+    },
+    {
+      "title": "Realizing Joint Extreme-Scale Simulations on Multiple Supercomputers - Two Superfacility Case Studies",
+      "title_zh": "在多台超级计算机上实现联合极端规模模拟——两项 Superfacility 案例研究",
+      "url": "SC/2024/scaling-and-checkpointing/realizing-joint-extreme-scale-simulations-on-multiple-supercomputers-two-superfacility-case-studies/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scaling and Checkpointing · 在多台超级计算机上实现联合极端规模模拟——两项 Superfacility 案例研究"
+    },
+    {
+      "title": "Realizing Quantum Kernel Models at Scale with Matrix Product State Simulation",
+      "title_zh": "基于矩阵乘积态模拟实现大规模量子核模型",
+      "url": "SC/2024/quantum-and-approximate-computing-iii/realizing-quantum-kernel-models-at-scale-with-matrix-product-state-simulation/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing III · 基于矩阵乘积态模拟实现大规模量子核模型"
+    },
+    {
+      "title": "RecFlex: Enabling Feature Heterogeneity-Aware Optimization for Deep Recommendation Models with Flexible Schedules",
+      "title_zh": "RecFlex：利用灵活调度实现深度推荐模型的特征异构感知优化",
+      "url": "SC/2024/gpu-optimizations-for-ml/recflex-enabling-feature-heterogeneity-aware-optimization-for-deep-recommendation-models-with-flexible-schedules/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · GPU Optimizations for ML · RecFlex：利用灵活调度实现深度推荐模型的特征异构感知优化"
+    },
+    {
+      "title": "Reshaping High-Energy Physics Applications for Near-Interactive Execution Using TaskVine",
+      "title_zh": "利用 TaskVine 重塑高能物理应用以实现近交互式执行",
+      "url": "SC/2024/hpc-for-physics-and-material-science/reshaping-high-energy-physics-applications-for-near-interactive-execution-using-taskvine/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · HPC for Physics and Material Science · 利用 TaskVine 重塑高能物理应用以实现近交互式执行"
+    },
+    {
+      "title": "Revisiting Computation for Research: Practices and Trends",
+      "title_zh": "重新审视面向科研的计算：实践与趋势",
+      "url": "SC/2024/analysis-of-hpc-systems/revisiting-computation-for-research-practices-and-trends/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Analysis of HPC Systems · 重新审视面向科研的计算：实践与趋势"
+    },
+    {
+      "title": "SMIless: Serving DAG-based Inference with Dynamic Invocations under Serverless Computing",
+      "title_zh": "SMIless：在无服务器计算下以动态调用方式服务基于 DAG 的推理",
+      "url": "SC/2024/serverless-computing-and-disaggregated-memory/smiless-serving-dag-based-inference-with-dynamic-invocations-under-serverless-computing/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Serverless Computing and Disaggregated Memory · SMIless：在无服务器计算下以动态调用方式服务基于 DAG 的推理"
+    },
+    {
+      "title": "Scaling Molecular Dynamics with ab initio Accuracy to 149 Nanoseconds per Day",
+      "title_zh": "将具有第一性原理精度的分子动力学扩展至每天 149 纳秒",
+      "url": "SC/2024/advanced-computational-methods-and-architectures/scaling-molecular-dynamics-with-ab-initio-accuracy-to-149-nanoseconds-per-day/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Advanced Computational Methods and Architectures · 将具有第一性原理精度的分子动力学扩展至每天 149 纳秒"
+    },
+    {
+      "title": "Scaling New Heights: Transformative Cross-GPU Sampling for Training Billion-Edge Graphs",
+      "title_zh": "迈向新高度：面向十亿边图训练的变革性跨 GPU 采样",
+      "url": "SC/2024/machine-learning-applications/scaling-new-heights-transformative-cross-gpu-sampling-for-training-billion-edge-graphs/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Machine Learning Applications · 迈向新高度：面向十亿边图训练的变革性跨 GPU 采样"
+    },
+    {
+      "title": "Static Generation of Efficient OpenMP Offload Data Mappings",
+      "title_zh": "高效 OpenMP 卸载数据映射的静态生成",
+      "url": "SC/2024/parallel-program-analysis-and-code-optimization/static-generation-of-efficient-openmp-offload-data-mappings/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Parallel Program Analysis and Code Optimization · 高效 OpenMP 卸载数据映射的静态生成"
+    },
+    {
+      "title": "Stellaris: Staleness-aware Distributed Reinforcement Learning with Serverless Computing",
+      "title_zh": "Stellaris：基于无服务器计算的陈旧度感知分布式强化学习",
+      "url": "SC/2024/serverless-computing-and-disaggregated-memory/stellaris-staleness-aware-distributed-reinforcement-learning-with-serverless-computing/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Serverless Computing and Disaggregated Memory · Stellaris：基于无服务器计算的陈旧度感知分布式强化学习"
+    },
+    {
+      "title": "Surpassing Sycamore: Achieving Energetic Superiority Through System-Level Circuit Simulation",
+      "title_zh": "超越 Sycamore：通过系统级线路模拟实现能效优势",
+      "url": "SC/2024/quantum-and-approximate-computing-iii/surpassing-sycamore-achieving-energetic-superiority-through-system-level-circuit-simulation/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Quantum and Approximate Computing III · 超越 Sycamore：通过系统级线路模拟实现能效优势"
+    },
+    {
+      "title": "Switch-Less Dragonfly on Wafers: A Scalable Interconnection Architecture based on Wafer-Scale Integration",
+      "title_zh": "Switch-Less Dragonfly on Wafers：基于晶圆级集成的可扩展互连架构",
+      "url": "SC/2024/scale-up-interconnects/switch-less-dragonfly-on-wafers-a-scalable-interconnection-architecture-based-on-wafer-scale-integration/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scale–Up Interconnects · Switch-Less Dragonfly on Wafers：基于晶圆级集成的可扩展互连架构"
+    },
+    {
+      "title": "Tango: A Cross-layer Approach to Managing I/O Interference over Local Ephemeral Storage",
+      "title_zh": "Tango：面向本地临时存储 I/O 干扰管理的跨层方法",
+      "url": "SC/2024/high-performance-compression-and-i-o-management/tango-a-cross-layer-approach-to-managing-i-o-interference-over-local-ephemeral-storage/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · High-Performance Compression and I/O Management · Tango：面向本地临时存储 I/O 干扰管理的跨层方法"
+    },
+    {
+      "title": "TorchGT: A Holistic System for Large-scale Graph Transformer Training",
+      "title_zh": "TorchGT：面向大规模图 Transformer 训练的整体性系统",
+      "url": "SC/2024/efficient-transformers/torchgt-a-holistic-system-for-large-scale-graph-transformer-training/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Efficient Transformers · TorchGT：面向大规模图 Transformer 训练的整体性系统"
+    },
+    {
+      "title": "Toward High-Performance Blockchain System by Blurring the Line between Ordering and Execution",
+      "title_zh": "通过模糊排序与执行之间的界限实现高性能区块链系统",
+      "url": "SC/2024/scheduling/toward-high-performance-blockchain-system-by-blurring-the-line-between-ordering-and-execution/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scheduling · 通过模糊排序与执行之间的界限实现高性能区块链系统"
+    },
+    {
+      "title": "Toward Sustainable HPC: In-Production Deployment of Incentive-Based Power Efficiency Mechanism on the Fugaku Supercomputer",
+      "title_zh": "迈向可持续 HPC：基于激励的能效机制在 Fugaku 超级计算机上的生产环境部署",
+      "url": "SC/2024/power-management-and-cooling/toward-sustainable-hpc-in-production-deployment-of-incentive-based-power-efficiency-mechanism-on-the-fugaku-supercomputer/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Power Management and Cooling · 迈向可持续 HPC：基于激励的能效机制在 Fugaku 超级计算机上的生产环境部署"
+    },
+    {
+      "title": "Towards Exascale Simulations of Nanoelectronic Devices in the GW Approximation",
+      "title_zh": "面向 GW 近似下纳米电子器件的百亿亿次级模拟",
+      "url": "SC/2024/hpc-for-physics-and-material-science/towards-exascale-simulations-of-nanoelectronic-devices-in-the-gw-approximation/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · HPC for Physics and Material Science · 面向 GW 近似下纳米电子器件的百亿亿次级模拟"
+    },
+    {
+      "title": "Towards Highly Compatible IO-aware Workflow Scheduling on HPC Systems",
+      "title_zh": "面向 HPC 系统的高兼容性 IO 感知工作流调度",
+      "url": "SC/2024/scheduling/towards-highly-compatible-io-aware-workflow-scheduling-on-hpc-systems/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scheduling · 面向 HPC 系统的高兼容性 IO 感知工作流调度"
+    },
+    {
+      "title": "UNR: Unified Notifiable RMA Library for HPC",
+      "title_zh": "UNR：面向 HPC 的统一可通知 RMA 库",
+      "url": "SC/2024/scale-out-interconnects/unr-unified-notifiable-rma-library-for-hpc/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scale–Out Interconnects · UNR：面向 HPC 的统一可通知 RMA 库"
+    },
+    {
+      "title": "Understanding Data Movement Patterns in HPC: A NERSC Case Study",
+      "title_zh": "理解 HPC 中的数据移动模式：NERSC 案例研究",
+      "url": "SC/2024/analysis-of-hpc-systems/understanding-data-movement-patterns-in-hpc-a-nersc-case-study/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Analysis of HPC Systems · 理解 HPC 中的数据移动模式：NERSC 案例研究"
+    },
+    {
+      "title": "Unlocking High-Performance with Low-Bit NPUs and CPUs for Highly Optimized HPL-MxP on Cloud Brain II",
+      "title_zh": "在 Cloud Brain II 上以低位宽 NPU 与 CPU 释放高性能：高度优化的 HPL-MxP",
+      "url": "SC/2024/resource-utilization-and-package-management/unlocking-high-performance-with-low-bit-npus-and-cpus-for-highly-optimized-hpl-mxp-on-cloud-brain-ii/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Resource Utilization and Package Management · 在 Cloud Brain II 上以低位宽 NPU 与 CPU 释放高性能：高度优化的 HPL-MxP"
+    },
+    {
+      "title": "Versatile Datapath Soft Error Detection on the Cheap for HPC Applications",
+      "title_zh": "面向 HPC 应用的低成本多功能数据通路软错误检测",
+      "url": "SC/2024/performance-analysis/versatile-datapath-soft-error-detection-on-the-cheap-for-hpc-applications/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Performance Analysis · 面向 HPC 应用的低成本多功能数据通路软错误检测"
+    },
+    {
+      "title": "Workflow Roofline Model for End-to-end Workflow Performance Analysis",
+      "title_zh": "面向端到端工作流性能分析的工作流 Roofline 模型",
+      "url": "SC/2024/performance-modeling/workflow-roofline-model-for-end-to-end-workflow-performance-analysis/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Performance Modeling · 面向端到端工作流性能分析的工作流 Roofline 模型"
+    },
+    {
+      "title": "autoGEMM: Pushing the Limits of Irregular Matrix Multiplication on Arm Architectures",
+      "title_zh": "autoGEMM：突破 Arm 架构上不规则矩阵乘法的极限",
+      "url": "SC/2024/compiler-analysis-and-code-generation/autogemm-pushing-the-limits-of-irregular-matrix-multiplication-on-arm-architectures/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Compiler Analysis and Code Generation · autoGEMM：突破 Arm 架构上不规则矩阵乘法的极限"
+    },
+    {
+      "title": "cuSZp2: A GPU Lossy Compressor with Extreme Throughput and Optimized Compression Ratio",
+      "title_zh": "cuSZp2：兼具极致吞吐量与优化压缩比的 GPU 有损压缩器",
+      "url": "SC/2024/high-performance-compression-and-i-o-management/cuszp2-a-gpu-lossy-compressor-with-extreme-throughput-and-optimized-compression-ratio/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · High-Performance Compression and I/O Management · cuSZp2：兼具极致吞吐量与优化压缩比的 GPU 有损压缩器"
+    },
+    {
+      "title": "hZCCL: Accelerating Collective Communication with Co-Designed Homomorphic Compression",
+      "title_zh": "hZCCL：以协同设计的同态压缩加速集合通信",
+      "url": "SC/2024/scale-out-interconnects/hzccl-accelerating-collective-communication-with-co-designed-homomorphic-compression/",
+      "conf": "SC 2024",
+      "summary": "SC 2024 · Scale–Out Interconnects · hZCCL：以协同设计的同态压缩加速集合通信"
     }
   ]
 }
