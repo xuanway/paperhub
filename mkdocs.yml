@@ -2116,6 +2116,289 @@ nav:
         - "vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention": ASPLOS/2025/Session-10D/vattention-dynamic-memory-management-for-serving-llms-without-pagedattention.md
         - "Velosiraptor: Code Synthesis for Memory Translation": ASPLOS/2025/Session-10D/velosiraptor-code-synthesis-for-memory-translation.md
         - "Virtuoso: Enabling Fast and Accurate Virtual Memory Research via an Imitation-based Operating System Simulation Methodology": ASPLOS/2025/Session-10D/virtuoso-enabling-fast-and-accurate-virtual-memory-research-via-an-imitation-based-operating-system-simulation-methodology.md
+    - ASPLOS 2024 (193):
+      - ASPLOS 2024: ASPLOS/2024/index.md
+      - "Session 1A: Synthesis for Architectures (4)":
+        - "Session 1A: Synthesis for Architectures": ASPLOS/2024/Session-1A/index.md
+        - "Explainable Port Mapping Inference with Sparse Performance Counters for AMD’s Zen Architectures": ASPLOS/2024/Session-1A/explainable-port-mapping-inference-with-sparse-performance-counters-for-amd-s-zen-architectures.md
+        - "HIDA: A Hierarchical Dataflow Compiler for High-Level Synthesis": ASPLOS/2024/Session-1A/hida-a-hierarchical-dataflow-compiler-for-high-level-synthesis.md
+        - "Longnail: High-Level Synthesis of Portable Custom Instruction Set Extensions for RISC-V Processors from Descriptions in the Open-Source CoreDSL Language": ASPLOS/2024/Session-1A/longnail-high-level-synthesis-of-portable-custom-instruction-set-extensions-for-risc-v-processors-from-descriptions-in-the-open-source-coredsl-language.md
+        - "SEER: Super-Optimization Explorer for High-Level Synthesis using E-graph Rewriting": ASPLOS/2024/Session-1A/seer-super-optimization-explorer-for-high-level-synthesis-using-e-graph-rewriting.md
+      - "Session 1B: Optimizing ML Communication (4)":
+        - "Session 1B: Optimizing ML Communication": ASPLOS/2024/Session-1B/index.md
+        - "Centauri: Enabling Efficient Scheduling for Communication-Computation Overlap in Large Model Training via Communication Partitioning": ASPLOS/2024/Session-1B/centauri-enabling-efficient-scheduling-for-communication-computation-overlap-in-large-model-training-via-communication-partitioning.md
+        - "T3: Transparent Tracking & Triggering for Fine-grained Overlap of Compute & Collectives": ASPLOS/2024/Session-1B/t3-transparent-tracking-triggering-for-fine-grained-overlap-of-compute-collectives.md
+        - "TCCL: Discovering Better Communication Paths for PCIe GPU Clusters": ASPLOS/2024/Session-1B/tccl-discovering-better-communication-paths-for-pcie-gpu-clusters.md
+        - "Two-Face: Combining Collective and One-Sided Communication for Efficient Distributed SpMM": ASPLOS/2024/Session-1B/two-face-combining-collective-and-one-sided-communication-for-efficient-distributed-spmm.md
+      - "Session 1C: Case Studies and Experience (4)":
+        - "Session 1C: Case Studies and Experience": ASPLOS/2024/Session-1C/index.md
+        - "A Journey of a 1,000 Kernels Begins with a Single Step: A Retrospective of Deep Learning on GPUs": ASPLOS/2024/Session-1C/a-journey-of-a-1-000-kernels-begins-with-a-single-step-a-retrospective-of-deep-learning-on-gpus.md
+        - "A Quantitative Analysis and Guidelines of Data Streaming Accelerator in Modern Intel Xeon Scalable Processors": ASPLOS/2024/Session-1C/a-quantitative-analysis-and-guidelines-of-data-streaming-accelerator-in-modern-intel-xeon-scalable-processors.md
+        - "Expanding Datacenter Capacity with DVFS Boosting: A safe and scalable deployment experience": ASPLOS/2024/Session-1C/expanding-datacenter-capacity-with-dvfs-boosting-a-safe-and-scalable-deployment-experience.md
+        - "Thesios: Synthesizing Accurate Counterfactual I/O Traces from I/O Samples": ASPLOS/2024/Session-1C/thesios-synthesizing-accurate-counterfactual-i-o-traces-from-i-o-samples.md
+      - "Session 1D: Attacks and Mitigations (4)":
+        - "Session 1D: Attacks and Mitigations": ASPLOS/2024/Session-1D/index.md
+        - "Everywhere All at Once: Co-Location Attacks on Public Cloud FaaS": ASPLOS/2024/Session-1D/everywhere-all-at-once-co-location-attacks-on-public-cloud-faas.md
+        - "Pythia: Compiler-Guided Defense Against Non-Control Data Attacks": ASPLOS/2024/Session-1D/pythia-compiler-guided-defense-against-non-control-data-attacks.md
+        - "Rubix: Reducing the Overhead of Secure Rowhammer Mitigations via Randomized Line-to-Row Mapping": ASPLOS/2024/Session-1D/rubix-reducing-the-overhead-of-secure-rowhammer-mitigations-via-randomized-line-to-row-mapping.md
+        - "TAROT: A CXL SmartNIC-Based Defense Against Multi-bit Errors by Row-Hammer Attacks": ASPLOS/2024/Session-1D/tarot-a-cxl-smartnic-based-defense-against-multi-bit-errors-by-row-hammer-attacks.md
+      - "Session 2A: Binary Analysis (4)":
+        - "Session 2A: Binary Analysis": ASPLOS/2024/Session-2A/index.md
+        - "Accurate Disassembly of Complex Binaries Without Use of Compiler Metadata": ASPLOS/2024/Session-2A/accurate-disassembly-of-complex-binaries-without-use-of-compiler-metadata.md
+        - "FITS: Inferring Intermediate Taint Sources for Effective Vulnerability Analysis of IoT Device Firmware": ASPLOS/2024/Session-2A/fits-inferring-intermediate-taint-sources-for-effective-vulnerability-analysis-of-iot-device-firmware.md
+        - "Plankton: Reconciling Binary Code and Debug Information": ASPLOS/2024/Session-2A/plankton-reconciling-binary-code-and-debug-information.md
+        - "What You Trace is What You Get: Dynamic Stack-Layout Recovery for Binary Recompilation": ASPLOS/2024/Session-2A/what-you-trace-is-what-you-get-dynamic-stack-layout-recovery-for-binary-recompilation.md
+      - "Session 2B: Side Channels (4)":
+        - "Session 2B: Side Channels": ASPLOS/2024/Session-2B/index.md
+        - "Avoiding Instruction-Centric Microarchitectural Timing Channels Via Binary-Code Transformations": ASPLOS/2024/Session-2B/avoiding-instruction-centric-microarchitectural-timing-channels-via-binary-code-transformations.md
+        - "Last-Level Cache Side-Channel Attacks Are Feasible in the Modern Public Cloud": ASPLOS/2024/Session-2B/last-level-cache-side-channel-attacks-are-feasible-in-the-modern-public-cloud.md
+        - "Pathfinder: High-Resolution Control-Flow Attacks Exploiting the Conditional Branch Predictor": ASPLOS/2024/Session-2B/pathfinder-high-resolution-control-flow-attacks-exploiting-the-conditional-branch-predictor.md
+        - "Pentimento: Data Remanence in Cloud FPGAs": ASPLOS/2024/Session-2B/pentimento-data-remanence-in-cloud-fpgas.md
+      - "Session 2C: Memory Optimizations (4)":
+        - "Session 2C: Memory Optimizations": ASPLOS/2024/Session-2C/index.md
+        - "CC-NIC: a Cache-Coherent Interface to the NIC": ASPLOS/2024/Session-2C/cc-nic-a-cache-coherent-interface-to-the-nic.md
+        - "Kimbap: A Node-Property Map System for Distributed Graph Analytics": ASPLOS/2024/Session-2C/kimbap-a-node-property-map-system-for-distributed-graph-analytics.md
+        - "Scaling Up Memory Disaggregated Applications with SMART": ASPLOS/2024/Session-2C/scaling-up-memory-disaggregated-applications-with-smart.md
+        - "TrackFM: Far-out Compiler Support for a Far Memory World": ASPLOS/2024/Session-2C/trackfm-far-out-compiler-support-for-a-far-memory-world.md
+      - "Session 2D: ML Inference Systems (4)":
+        - "Session 2D: ML Inference Systems": ASPLOS/2024/Session-2D/index.md
+        - "ExeGPT: Constraint-Aware Resource Scheduling for LLM Inference": ASPLOS/2024/Session-2D/exegpt-constraint-aware-resource-scheduling-for-llm-inference.md
+        - "Proteus: A High-Throughput Inference-Serving System with Accuracy Scaling": ASPLOS/2024/Session-2D/proteus-a-high-throughput-inference-serving-system-with-accuracy-scaling.md
+        - "SpecInfer: Accelerating Large Language Model Serving with Tree-based Speculative Inference and Verification": ASPLOS/2024/Session-2D/specinfer-accelerating-large-language-model-serving-with-tree-based-speculative-inference-and-verification.md
+        - "SpotServe: Serving Generative Large Language Models on Preemptible Instances": ASPLOS/2024/Session-2D/spotserve-serving-generative-large-language-models-on-preemptible-instances.md
+      - "Session 3A: Dynamic Analysis and Instrumentation (4)":
+        - "Session 3A: Dynamic Analysis and Instrumentation": ASPLOS/2024/Session-3A/index.md
+        - "Amanda: Unified Instrumentation Framework for Deep Neural Networks": ASPLOS/2024/Session-3A/amanda-unified-instrumentation-framework-for-deep-neural-networks.md
+        - "Flexible Non-intrusive Dynamic Instrumentation for WebAssembly": ASPLOS/2024/Session-3A/flexible-non-intrusive-dynamic-instrumentation-for-webassembly.md
+        - "Loupe: Driving the Development of OS Compatibility Layers": ASPLOS/2024/Session-3A/loupe-driving-the-development-of-os-compatibility-layers.md
+        - "ShapleyIQ: Influence Quantification by Shapley Values for Performance Debugging of Microservices": ASPLOS/2024/Session-3A/shapleyiq-influence-quantification-by-shapley-values-for-performance-debugging-of-microservices.md
+      - "Session 3B: Security (4)":
+        - "Session 3B: Security": ASPLOS/2024/Session-3B/index.md
+        - "Enforcing C/C++ Type and Scope at Runtime for Control-Flow and Data-Flow Integrity": ASPLOS/2024/Session-3B/enforcing-c-c-type-and-scope-at-runtime-for-control-flow-and-data-flow-integrity.md
+        - "FreePart: Hardening Data Processing Software via Framework-based Partitioning and Isolation": ASPLOS/2024/Session-3B/freepart-hardening-data-processing-software-via-framework-based-partitioning-and-isolation.md
+        - "GIANTSAN: Efficient Memory Sanitization with Segment Folding": ASPLOS/2024/Session-3B/giantsan-efficient-memory-sanitization-with-segment-folding.md
+        - "Lightweight Fault Isolation: Practical, Efficient, and Secure Software Sandboxing": ASPLOS/2024/Session-3B/lightweight-fault-isolation-practical-efficient-and-secure-software-sandboxing.md
+      - "Session 3C: ML Cluster Scheduling (4)":
+        - "Session 3C: ML Cluster Scheduling": ASPLOS/2024/Session-3C/index.md
+        - "DREAM: A Dynamic Scheduler for Dynamic Real-time Multi-model ML Workloads": ASPLOS/2024/Session-3C/dream-a-dynamic-scheduler-for-dynamic-real-time-multi-model-ml-workloads.md
+        - "RAP: Resource-aware Automated GPU Sharing for Multi-GPU Recommendation Model Training and Input Preprocessing": ASPLOS/2024/Session-3C/rap-resource-aware-automated-gpu-sharing-for-multi-gpu-recommendation-model-training-and-input-preprocessing.md
+        - "SoCFlow: Efficient and Scalable DNN Training on SoC-Clustered Edge Servers": ASPLOS/2024/Session-3C/socflow-efficient-and-scalable-dnn-training-on-soc-clustered-edge-servers.md
+        - "Training Job Placement in Clusters with Statistical In-Network Aggregation": ASPLOS/2024/Session-3C/training-job-placement-in-clusters-with-statistical-in-network-aggregation.md
+      - "Session 3D: ML Quantization and Memory Optimizations (4)":
+        - "Session 3D: ML Quantization and Memory Optimizations": ASPLOS/2024/Session-3D/index.md
+        - "8-bit Transformer Inference and Fine-tuning for Edge Accelerators": ASPLOS/2024/Session-3D/8-bit-transformer-inference-and-fine-tuning-for-edge-accelerators.md
+        - "Atalanta: A Bit is Worth a “Thousand” Tensor Values": ASPLOS/2024/Session-3D/atalanta-a-bit-is-worth-a-thousand-tensor-values.md
+        - "Cocco: Hardware-Mapping Co-Exploration towards Memory Capacity-Communication Optimization": ASPLOS/2024/Session-3D/cocco-hardware-mapping-co-exploration-towards-memory-capacity-communication-optimization.md
+        - "MAGIS: Memory Optimization via Coordinated Graph Transformation and Scheduling for DNN": ASPLOS/2024/Session-3D/magis-memory-optimization-via-coordinated-graph-transformation-and-scheduling-for-dnn.md
+      - "Session 4A: Accelerators (5)":
+        - "Session 4A: Accelerators": ASPLOS/2024/Session-4A/index.md
+        - "ACES: Accelerating Sparse Matrix Multiplication with Adaptive Execution Flow and Concurrency-Aware Cache Optimizations": ASPLOS/2024/Session-4A/aces-accelerating-sparse-matrix-multiplication-with-adaptive-execution-flow-and-concurrency-aware-cache-optimizations.md
+        - "BeeZip: Towards An Organized and Scalable Architecture for Data Compression": ASPLOS/2024/Session-4A/beezip-towards-an-organized-and-scalable-architecture-for-data-compression.md
+        - "Explainable-DSE: An Agile and Explainable Exploration of Efficient HW/SW Codesigns of Deep Learning Accelerators Using Bottleneck Analysis": ASPLOS/2024/Session-4A/explainable-dse-an-agile-and-explainable-exploration-of-efficient-hw-sw-codesigns-of-deep-learning-accelerators-using-bottleneck-analysis.md
+        - "GSCore: Efficient Radiance Field Rendering via Architectural Support for 3D Gaussian Splatting": ASPLOS/2024/Session-4A/gscore-efficient-radiance-field-rendering-via-architectural-support-for-3d-gaussian-splatting.md
+        - "Harp: Leveraging Quasi-Sequential Characteristics to Accelerate Sequence-to-Graph Mapping of Long Reads": ASPLOS/2024/Session-4A/harp-leveraging-quasi-sequential-characteristics-to-accelerate-sequence-to-graph-mapping-of-long-reads.md
+      - "Session 4B: Serverless Computing 1 (5)":
+        - "Session 4B: Serverless Computing 1": ASPLOS/2024/Session-4B/index.md
+        - "CodeCrunch: Improving Serverless Performance via Function Compression and Cost-Aware Warmup Location Optimization": ASPLOS/2024/Session-4B/codecrunch-improving-serverless-performance-via-function-compression-and-cost-aware-warmup-location-optimization.md
+        - "FaaSMem: Improving Memory Efficiency of Serverless Computing with Memory Pool Architecture": ASPLOS/2024/Session-4B/faasmem-improving-memory-efficiency-of-serverless-computing-with-memory-pool-architecture.md
+        - "Flame: A Centralized Cache Controller for Serverless Computing": ASPLOS/2024/Session-4B/flame-a-centralized-cache-controller-for-serverless-computing.md
+        - "λFS:: A Scalable and Elastic Distributed File System Metadata Service using Serverless Functions": ASPLOS/2024/Session-4B/fs-a-scalable-and-elastic-distributed-file-system-metadata-service-using-serverless-functions.md
+        - "RainbowCake: Mitigating Cold-starts in Serverless with Layer-wise Container Caching and Sharing": ASPLOS/2024/Session-4B/rainbowcake-mitigating-cold-starts-in-serverless-with-layer-wise-container-caching-and-sharing.md
+      - "Session 4C: Power and Energy (5)":
+        - "Session 4C: Power and Energy": ASPLOS/2024/Session-4C/index.md
+        - "Characterizing Power Management Opportunities for LLMs in the Cloud": ASPLOS/2024/Session-4C/characterizing-power-management-opportunities-for-llms-in-the-cloud.md
+        - "FOCAL: A First-Order Carbon Model to Assess Processor Sustainability": ASPLOS/2024/Session-4C/focal-a-first-order-carbon-model-to-assess-processor-sustainability.md
+        - "Going Green for Less Green: Optimizing the Cost of Reducing Cloud Carbon Emissions": ASPLOS/2024/Session-4C/going-green-for-less-green-optimizing-the-cost-of-reducing-cloud-carbon-emissions.md
+        - "Predict; Don’t React for Enabling Efficient Fine-Grain DVFS in GPUs": ASPLOS/2024/Session-4C/predict-don-t-react-for-enabling-efficient-fine-grain-dvfs-in-gpus.md
+        - "SUIT: Secure Undervolting with Instruction Traps": ASPLOS/2024/Session-4C/suit-secure-undervolting-with-instruction-traps.md
+      - "Session 4D: Static Analysis and Verification (5)":
+        - "Session 4D: Static Analysis and Verification": ASPLOS/2024/Session-4D/index.md
+        - "Formal Mechanised Semantics of CHERI C: Capabilities, Undefined Behaviour, and Provenance": ASPLOS/2024/Session-4D/formal-mechanised-semantics-of-cheri-c-capabilities-undefined-behaviour-and-provenance.md
+        - "Kaleidoscope: Precise Invariant-Guided Pointer Analysis": ASPLOS/2024/Session-4D/kaleidoscope-precise-invariant-guided-pointer-analysis.md
+        - "Lifting Micro-Update Models from RTL for Formal Security Analysis": ASPLOS/2024/Session-4D/lifting-micro-update-models-from-rtl-for-formal-security-analysis.md
+        - "Lightweight, Modular Verification for WebAssembly-to-Native Instruction Selection": ASPLOS/2024/Session-4D/lightweight-modular-verification-for-webassembly-to-native-instruction-selection.md
+        - "Verifying Rust Implementation of Page Tables in a Software Enclave Hypervisor": ASPLOS/2024/Session-4D/verifying-rust-implementation-of-page-tables-in-a-software-enclave-hypervisor.md
+      - "Session 5A: Compiler and Optimization Techniques (5)":
+        - "Session 5A: Compiler and Optimization Techniques": ASPLOS/2024/Session-5A/index.md
+        - "Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors": ASPLOS/2024/Session-5A/automatic-generation-of-vectorizing-compilers-for-customizable-digital-signal-processors.md
+        - "BaCO: A Fast and Portable Bayesian Compiler Optimization Framework": ASPLOS/2024/Session-5A/baco-a-fast-and-portable-bayesian-compiler-optimization-framework.md
+        - "C4CAM: A Compiler for CAM-based In-memory Accelerators": ASPLOS/2024/Session-5A/c4cam-a-compiler-for-cam-based-in-memory-accelerators.md
+        - "Fast Instruction Selection for Fast Digital Signal Processing": ASPLOS/2024/Session-5A/fast-instruction-selection-for-fast-digital-signal-processing.md
+        - "Merlin: Multi-tier Optimization of eBPF Code for Performance and Compactness": ASPLOS/2024/Session-5A/merlin-multi-tier-optimization-of-ebpf-code-for-performance-and-compactness.md
+      - "Session 5B: Emerging and Non-Traditional Technologies (5)":
+        - "Session 5B: Emerging and Non-Traditional Technologies": ASPLOS/2024/Session-5B/index.md
+        - "An Encoding Scheme to Enlarge Practical DNA Storage Capacity by Reducing Primer-Payload Collisions": ASPLOS/2024/Session-5B/an-encoding-scheme-to-enlarge-practical-dna-storage-capacity-by-reducing-primer-payload-collisions.md
+        - "Design of Novel Analog Compute Paradigms with Ark": ASPLOS/2024/Session-5B/design-of-novel-analog-compute-paradigms-with-ark.md
+        - "EagleEye: Nanosatellite constellation design for high-coverage, high-resolution sensing": ASPLOS/2024/Session-5B/eagleeye-nanosatellite-constellation-design-for-high-coverage-high-resolution-sensing.md
+        - "Energy Efficient Convolutions with Temporal Arithmetic": ASPLOS/2024/Session-5B/energy-efficient-convolutions-with-temporal-arithmetic.md
+        - "LightRidge: An End-to-end Agile Design Framework for Diffractive Optical Neural Networks": ASPLOS/2024/Session-5B/lightridge-an-end-to-end-agile-design-framework-for-diffractive-optical-neural-networks.md
+      - "Session 5C: Memory: Allocation and Management (5)":
+        - "Session 5C: Memory: Allocation and Management": ASPLOS/2024/Session-5C/index.md
+        - "Characterizing a Memory Allocator at Warehouse Scale": ASPLOS/2024/Session-5C/characterizing-a-memory-allocator-at-warehouse-scale.md
+        - "Cornucopia Reloaded: Load Barriers for CHERI Heap Temporal Safety": ASPLOS/2024/Session-5C/cornucopia-reloaded-load-barriers-for-cheri-heap-temporal-safety.md
+        - "Getting a Handle on Unmanaged Memory": ASPLOS/2024/Session-5C/getting-a-handle-on-unmanaged-memory.md
+        - "MiniMalloc: A Lightweight Memory Allocator for Hardware-Accelerated Machine Learning": ASPLOS/2024/Session-5C/minimalloc-a-lightweight-memory-allocator-for-hardware-accelerated-machine-learning.md
+        - "More Apps, Faster Hot-Launch on Mobile Devices via Fore/Background-aware GC-Swap Co-design": ASPLOS/2024/Session-5C/more-apps-faster-hot-launch-on-mobile-devices-via-fore-background-aware-gc-swap-co-design.md
+      - "Session 5D: Quantum Architecture (5)":
+        - "Session 5D: Quantum Architecture": ASPLOS/2024/Session-5D/index.md
+        - "A Fault-Tolerant Million Qubit-Scale Distributed Quantum Computer": ASPLOS/2024/Session-5D/a-fault-tolerant-million-qubit-scale-distributed-quantum-computer.md
+        - "Codesign of quantum error-correcting codes and modular chiplets in the presence of defects": ASPLOS/2024/Session-5D/codesign-of-quantum-error-correcting-codes-and-modular-chiplets-in-the-presence-of-defects.md
+        - "MECH: Multi-Entry Communication Highway for Superconducting Quantum Chiplets": ASPLOS/2024/Session-5D/mech-multi-entry-communication-highway-for-superconducting-quantum-chiplets.md
+        - "Promatch: Extending the Reach of Real-Time Quantum Error Correction with Adaptive Predecoding": ASPLOS/2024/Session-5D/promatch-extending-the-reach-of-real-time-quantum-error-correction-with-adaptive-predecoding.md
+        - "QuFEM: Fast and Accurate Quantum Readout Calibration Using the Finite Element Method": ASPLOS/2024/Session-5D/qufem-fast-and-accurate-quantum-readout-calibration-using-the-finite-element-method.md
+      - "Session 6A: Bug Finding and Testing (4)":
+        - "Session 6A: Bug Finding and Testing": ASPLOS/2024/Session-6A/index.md
+        - "CSSTs: A Dynamic Data Structure for Partial Orders in Concurrent Execution Analysis": ASPLOS/2024/Session-6A/cssts-a-dynamic-data-structure-for-partial-orders-in-concurrent-execution-analysis.md
+        - "Greybox Fuzzing for Concurrency Testing": ASPLOS/2024/Session-6A/greybox-fuzzing-for-concurrency-testing.md
+        - "Multi-Dimensional and Message-Guided Fuzzing for Robotic Programs in Robot Operating System": ASPLOS/2024/Session-6A/multi-dimensional-and-message-guided-fuzzing-for-robotic-programs-in-robot-operating-system.md
+        - "UBFuzz: Finding Bugs in Sanitizer Implementations": ASPLOS/2024/Session-6A/ubfuzz-finding-bugs-in-sanitizer-implementations.md
+      - "Session 6B: Processing-In-Memory (PIM) for ML (4)":
+        - "Session 6B: Processing-In-Memory (PIM) for ML": ASPLOS/2024/Session-6B/index.md
+        - "AttAcc! Unleashing the Power of PIM for Batched Transformer-based Generative Model Inference": ASPLOS/2024/Session-6B/attacc-unleashing-the-power-of-pim-for-batched-transformer-based-generative-model-inference.md
+        - "NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing": ASPLOS/2024/Session-6B/neupims-npu-pim-heterogeneous-acceleration-for-batched-llm-inferencing.md
+        - "PIM-DL: Expanding the Applicability of Commodity DRAM-PIMs for Deep Learning via Algorithm-System Co-Optimization": ASPLOS/2024/Session-6B/pim-dl-expanding-the-applicability-of-commodity-dram-pims-for-deep-learning-via-algorithm-system-co-optimization.md
+        - "SpecPIM: Accelerating Speculative Inference on PIM-Enabled System via Architecture-Dataflow Co-Exploration": ASPLOS/2024/Session-6B/specpim-accelerating-speculative-inference-on-pim-enabled-system-via-architecture-dataflow-co-exploration.md
+      - "Session 6C: Optimization of Tensor Programs (4)":
+        - "Session 6C: Optimization of Tensor Programs": ASPLOS/2024/Session-6C/index.md
+        - "Felix: Optimizing Tensor Programs with Gradient Descent": ASPLOS/2024/Session-6C/felix-optimizing-tensor-programs-with-gradient-descent.md
+        - "Optimal Kernel Orchestration for Tensor Programs with Korch": ASPLOS/2024/Session-6C/optimal-kernel-orchestration-for-tensor-programs-with-korch.md
+        - "Optimizing Deep Learning Inference via Global Analysis and Tensor Expressions": ASPLOS/2024/Session-6C/optimizing-deep-learning-inference-via-global-analysis-and-tensor-expressions.md
+        - "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation": ASPLOS/2024/Session-6C/pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transformation-and-graph-compilation.md
+      - "Session 6D: Variational Quantum Computing (4)":
+        - "Session 6D: Variational Quantum Computing": ASPLOS/2024/Session-6D/index.md
+        - "Elivagar: Efficient Quantum Circuit Search for Classification": ASPLOS/2024/Session-6D/elivagar-efficient-quantum-circuit-search-for-classification.md
+        - "ProxiML: Building Machine Learning Classifiers for Photonic Quantum Computing": ASPLOS/2024/Session-6D/proximl-building-machine-learning-classifiers-for-photonic-quantum-computing.md
+        - "Red-QAOA: Efficient Variational Optimization through Circuit Reduction": ASPLOS/2024/Session-6D/red-qaoa-efficient-variational-optimization-through-circuit-reduction.md
+        - "VarSaw: Application-tailored Measurement Error Mitigation for Variational Quantum Algorithms": ASPLOS/2024/Session-6D/varsaw-application-tailored-measurement-error-mitigation-for-variational-quantum-algorithms.md
+      - "Session 7A: Architecture Support for ML (4)":
+        - "Session 7A: Architecture Support for ML": ASPLOS/2024/Session-7A/index.md
+        - "Carat: Unlocking Value-Level Parallelism for Multiplier-Free GEMMs": ASPLOS/2024/Session-7A/carat-unlocking-value-level-parallelism-for-multiplier-free-gemms.md
+        - "CMC: Video Transformer Acceleration via CODEC Assisted Matrix Condensing": ASPLOS/2024/Session-7A/cmc-video-transformer-acceleration-via-codec-assisted-matrix-condensing.md
+        - "FEASTA: A Flexible and Efficient Accelerator for Sparse Tensor Algebra in Machine Learning": ASPLOS/2024/Session-7A/feasta-a-flexible-and-efficient-accelerator-for-sparse-tensor-algebra-in-machine-learning.md
+        - "Tandem Processor: Grappling with Emerging Operators in Neural Networks": ASPLOS/2024/Session-7A/tandem-processor-grappling-with-emerging-operators-in-neural-networks.md
+      - "Session 7B: Program and Configuration Synthesis (4)":
+        - "Session 7B: Program and Configuration Synthesis": ASPLOS/2024/Session-7B/index.md
+        - "Hydride: A Retargetable and Extensible Synthesis-based Compiler for Modern Hardware Architectures": ASPLOS/2024/Session-7B/hydride-a-retargetable-and-extensible-synthesis-based-compiler-for-modern-hardware-architectures.md
+        - "NetRen: Service Migration-Driven Network Renascence with Synthesizing Updated Configuration": ASPLOS/2024/Session-7B/netren-service-migration-driven-network-renascence-with-synthesizing-updated-configuration.md
+        - "RTL-Repair: Fast Symbolic Repair of Hardware Design Code": ASPLOS/2024/Session-7B/rtl-repair-fast-symbolic-repair-of-hardware-design-code.md
+        - "SIRO: Empowering Version Compatibility in Intermediate Representations via Program Synthesis": ASPLOS/2024/Session-7B/siro-empowering-version-compatibility-in-intermediate-representations-via-program-synthesis.md
+      - "Session 7C: Storage Optimizations in Software (4)":
+        - "Session 7C: Storage Optimizations in Software": ASPLOS/2024/Session-7C/index.md
+        - "CrossPrefetch: Accelerating I/O Prefetching for Modern Storage": ASPLOS/2024/Session-7C/crossprefetch-accelerating-i-o-prefetching-for-modern-storage.md
+        - "Grafu: Unleashing the Full Potential of Future Value Computation for Out-of-core Synchronous Graph Processing": ASPLOS/2024/Session-7C/grafu-unleashing-the-full-potential-of-future-value-computation-for-out-of-core-synchronous-graph-processing.md
+        - "MemSnap μCheckpoints: A Data Single Level Store for Fearless Persistence": ASPLOS/2024/Session-7C/memsnap-checkpoints-a-data-single-level-store-for-fearless-persistence.md
+        - "Palantir: Hierarchical Similarity Detection for Post-Deduplication Delta Compression": ASPLOS/2024/Session-7C/palantir-hierarchical-similarity-detection-for-post-deduplication-delta-compression.md
+      - "Session 7D: Graph Neural Networks (4)":
+        - "Session 7D: Graph Neural Networks": ASPLOS/2024/Session-7D/index.md
+        - "Hector: An Efficient Programming and Compilation Framework for Implementing Relational Graph Neural Networks in GPU Architectures": ASPLOS/2024/Session-7D/hector-an-efficient-programming-and-compilation-framework-for-implementing-relational-graph-neural-networks-in-gpu-architectures.md
+        - "MaxK-GNN: Extremely Fast GPU Kernel Design for Accelerating Graph Neural Networks Training": ASPLOS/2024/Session-7D/maxk-gnn-extremely-fast-gpu-kernel-design-for-accelerating-graph-neural-networks-training.md
+        - "Sleuth: A Trace-Based Root Cause Analysis System for Large-Scale Microservices with Graph Neural Networks": ASPLOS/2024/Session-7D/sleuth-a-trace-based-root-cause-analysis-system-for-large-scale-microservices-with-graph-neural-networks.md
+        - "TGLite: A Lightweight Programming Framework for Continuous-Time Temporal Graph Neural Networks": ASPLOS/2024/Session-7D/tglite-a-lightweight-programming-framework-for-continuous-time-temporal-graph-neural-networks.md
+      - "Session 8A: Caching and Prefetching (5)":
+        - "Session 8A: Caching and Prefetching": ASPLOS/2024/Session-8A/index.md
+        - "Limoncello: Prefetchers for Scale": ASPLOS/2024/Session-8A/limoncello-prefetchers-for-scale.md
+        - "PATHFINDER: Practical Real-Time Learning for Data Prefetching": ASPLOS/2024/Session-8A/pathfinder-practical-real-time-learning-for-data-prefetching.md
+        - "PDIP: Priority Directed Instruction Prefetching": ASPLOS/2024/Session-8A/pdip-priority-directed-instruction-prefetching.md
+        - "RPG^2: Robust Profile-Guided Runtime Prefetch Generation": ASPLOS/2024/Session-8A/rpg-2-robust-profile-guided-runtime-prefetch-generation.md
+        - "Skip It: Take Control of Your Cache!": ASPLOS/2024/Session-8A/skip-it-take-control-of-your-cache.md
+      - "Session 8B: Memory: Address Translation and Tiering (5)":
+        - "Session 8B: Memory: Address Translation and Tiering": ASPLOS/2024/Session-8B/index.md
+        - "Direct Memory Translation for Virtualized Clouds": ASPLOS/2024/Session-8B/direct-memory-translation-for-virtualized-clouds.md
+        - "GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching": ASPLOS/2024/Session-8B/gmlake-efficient-and-transparent-gpu-memory-defragmentation-for-large-scale-dnn-training-with-virtual-memory-stitching.md
+        - "GMT: GPU Orchestrated Memory Tiering for the Big Data Era": ASPLOS/2024/Session-8B/gmt-gpu-orchestrated-memory-tiering-for-the-big-data-era.md
+        - "METAL: Caching Multi-level Indexes in Domain-Specific Architectures": ASPLOS/2024/Session-8B/metal-caching-multi-level-indexes-in-domain-specific-architectures.md
+        - "WASP: Workload-Aware Self-Replicating Page-Tables for NUMA Servers": ASPLOS/2024/Session-8B/wasp-workload-aware-self-replicating-page-tables-for-numa-servers.md
+      - "Session 8C: High Performance Systems (5)":
+        - "Session 8C: High Performance Systems": ASPLOS/2024/Session-8C/index.md
+        - "A shared compilation stack for distributed-memory parallelism in stencil DSLs": ASPLOS/2024/Session-8C/a-shared-compilation-stack-for-distributed-memory-parallelism-in-stencil-dsls.md
+        - "Boost Linear Algebra Computation Performance via Efficient VNNI Utilization": ASPLOS/2024/Session-8C/boost-linear-algebra-computation-performance-via-efficient-vnni-utilization.md
+        - "Compiling Loop-Based Nested Parallelism for Irregular Workloads": ASPLOS/2024/Session-8C/compiling-loop-based-nested-parallelism-for-irregular-workloads.md
+        - "SlimSLAM: An Adaptive Runtime for Visual-Inertial Simultaneous Localization and Mapping": ASPLOS/2024/Session-8C/slimslam-an-adaptive-runtime-for-visual-inertial-simultaneous-localization-and-mapping.md
+        - "Supporting Descendants in SIMD-Accelerated JSONPath": ASPLOS/2024/Session-8C/supporting-descendants-in-simd-accelerated-jsonpath.md
+      - "Session 8D: IoT and Embedded (5)":
+        - "Session 8D: IoT and Embedded": ASPLOS/2024/Session-8D/index.md
+        - "Energy-Adaptive Buffering for Efficient, Responsive, and Persistent Batteryless Systems": ASPLOS/2024/Session-8D/energy-adaptive-buffering-for-efficient-responsive-and-persistent-batteryless-systems.md
+        - "Exploiting Human Color Discrimination for Memory- and Energy-Efficient Image Encoding in Virtual Reality": ASPLOS/2024/Session-8D/exploiting-human-color-discrimination-for-memory-and-energy-efficient-image-encoding-in-virtual-reality.md
+        - "MicroVSA: An Ultra-Lightweight Vector Symbolic Architecture-based Classifier Library for Always-On Inference on Tiny Microcontrollers": ASPLOS/2024/Session-8D/microvsa-an-ultra-lightweight-vector-symbolic-architecture-based-classifier-library-for-always-on-inference-on-tiny-microcontrollers.md
+        - "MulBERRY: Enabling Bit-Error Robustness for Energy-Efficient Multi-Agent Autonomous Systems": ASPLOS/2024/Session-8D/mulberry-enabling-bit-error-robustness-for-energy-efficient-multi-agent-autonomous-systems.md
+        - "TinyForge: A Design Space Exploration to Advance Energy and Silicon Area Trade-offs in tinyML Compute Architectures with Custom Latch Arrays": ASPLOS/2024/Session-8D/tinyforge-a-design-space-exploration-to-advance-energy-and-silicon-area-trade-offs-in-tinyml-compute-architectures-with-custom-latch-arrays.md
+      - "Session 9A: Accelerated Applications (5)":
+        - "Session 9A: Accelerated Applications": ASPLOS/2024/Session-9A/index.md
+        - "JUNO: Optimizing High-Dimensional Approximate Nearest Neighbour Search with Sparsity-Aware Algorithm and Ray-Tracing Core Mapping": ASPLOS/2024/Session-9A/juno-optimizing-high-dimensional-approximate-nearest-neighbour-search-with-sparsity-aware-algorithm-and-ray-tracing-core-mapping.md
+        - "Manticore: Hardware-Accelerated RTL Simulation with Static Bulk-Synchronous Parallelism": ASPLOS/2024/Session-9A/manticore-hardware-accelerated-rtl-simulation-with-static-bulk-synchronous-parallelism.md
+        - "Marple: Scalable Spike Sorting for Untethered Brain-Machine Interfacing": ASPLOS/2024/Session-9A/marple-scalable-spike-sorting-for-untethered-brain-machine-interfacing.md
+        - "ngAP: Non-blocking Large-scale Automata Processing on GPUs": ASPLOS/2024/Session-9A/ngap-non-blocking-large-scale-automata-processing-on-gpus.md
+        - "ORIANNA: An Accelerator Generation Framework for Optimization-based Robotic Applications": ASPLOS/2024/Session-9A/orianna-an-accelerator-generation-framework-for-optimization-based-robotic-applications.md
+      - "Session 9B: SSDs (5)":
+        - "Session 9B: SSDs": ASPLOS/2024/Session-9B/index.md
+        - "Achieving Near-Zero Read Retry for 3D NAND Flash Memory": ASPLOS/2024/Session-9B/achieving-near-zero-read-retry-for-3d-nand-flash-memory.md
+        - "AERO: Adaptive Erase Operation for Improving Lifetime and Performance of Modern NAND Flash-Based SSDs": ASPLOS/2024/Session-9B/aero-adaptive-erase-operation-for-improving-lifetime-and-performance-of-modern-nand-flash-based-ssds.md
+        - "BypassD: Enabling fast userspace access to shared SSDs": ASPLOS/2024/Session-9B/bypassd-enabling-fast-userspace-access-to-shared-ssds.md
+        - "Eliminating Storage Management Overhead of Deduplication over SSD Arrays Through a Hardware/Software Co-Design": ASPLOS/2024/Session-9B/eliminating-storage-management-overhead-of-deduplication-over-ssd-arrays-through-a-hardware-software-co-design.md
+        - "LazyBarrier: Reconstructing Android IO Stack for Barrier-Enabled Flash Storage": ASPLOS/2024/Session-9B/lazybarrier-reconstructing-android-io-stack-for-barrier-enabled-flash-storage.md
+      - "Session 9C: ML Systems and Optimizations (5)":
+        - "Session 9C: ML Systems and Optimizations": ASPLOS/2024/Session-9C/index.md
+        - "Dr. DNA: Combating Silent Data Corruptions in Deep Learning using Distribution of Neuron Activations": ASPLOS/2024/Session-9C/dr-dna-combating-silent-data-corruptions-in-deep-learning-using-distribution-of-neuron-activations.md
+        - "GPU-based Private Information Retrieval for On-Device Machine Learning Inference": ASPLOS/2024/Session-9C/gpu-based-private-information-retrieval-for-on-device-machine-learning-inference.md
+        - "NDPipe: Exploiting Near-data Processing for Scalable Inference and Continuous Training in Photo Storage": ASPLOS/2024/Session-9C/ndpipe-exploiting-near-data-processing-for-scalable-inference-and-continuous-training-in-photo-storage.md
+        - "RECom: A Compiler Approach to Accelerate Recommendation Model Inference with Massive Embedding Columns": ASPLOS/2024/Session-9C/recom-a-compiler-approach-to-accelerate-recommendation-model-inference-with-massive-embedding-columns.md
+        - "SmartMem: Layout Transformation Elimination and Adaptation for Efficient DNN Execution on Mobile": ASPLOS/2024/Session-9C/smartmem-layout-transformation-elimination-and-adaptation-for-efficient-dnn-execution-on-mobile.md
+      - "Session 9D: Quantum Software (5)":
+        - "Session 9D: Quantum Software": ASPLOS/2024/Session-9D/index.md
+        - "Exploiting the Regular Structure of Modern Quantum Architectures for Compiling and Optimizing Programs with Permutable Operators": ASPLOS/2024/Session-9D/exploiting-the-regular-structure-of-modern-quantum-architectures-for-compiling-and-optimizing-programs-with-permutable-operators.md
+        - "Fermihedral: On the Optimal Compilation for Fermion-to-Qubit Encoding": ASPLOS/2024/Session-9D/fermihedral-on-the-optimal-compilation-for-fermion-to-qubit-encoding.md
+        - "MorphQPV: Exploiting Isomorphism in Quantum Programs to Facilitate Confident Verification": ASPLOS/2024/Session-9D/morphqpv-exploiting-isomorphism-in-quantum-programs-to-facilitate-confident-verification.md
+        - "One Gate Scheme to Rule Them All: Introducing a Complex Yet Reduced Instruction Set for Quantum Computing": ASPLOS/2024/Session-9D/one-gate-scheme-to-rule-them-all-introducing-a-complex-yet-reduced-instruction-set-for-quantum-computing.md
+        - "OnePerc: A Randomness-aware Compiler for Photonic Quantum Computing": ASPLOS/2024/Session-9D/oneperc-a-randomness-aware-compiler-for-photonic-quantum-computing.md
+      - "Session 10A: FPGAs and Reconfigurable Hardware (4)":
+        - "Session 10A: FPGAs and Reconfigurable Hardware": ASPLOS/2024/Session-10A/index.md
+        - "FPGA Technology Mapping Using Sketch-Guided Program Synthesis": ASPLOS/2024/Session-10A/fpga-technology-mapping-using-sketch-guided-program-synthesis.md
+        - "HIR: An MLIR-based Intermediate Representation for Hardware Accelerator Description": ASPLOS/2024/Session-10A/hir-an-mlir-based-intermediate-representation-for-hardware-accelerator-description.md
+        - "TAPA-CS: Enabling Scalable Accelerator Design on Distributed HBM-FPGAs": ASPLOS/2024/Session-10A/tapa-cs-enabling-scalable-accelerator-design-on-distributed-hbm-fpgas.md
+        - "Zoomie: A Software-like Debugging Tool for FPGAs": ASPLOS/2024/Session-10A/zoomie-a-software-like-debugging-tool-for-fpgas.md
+      - "Session 10B: Serverless Computing 2 (4)":
+        - "Session 10B: Serverless Computing 2": ASPLOS/2024/Session-10B/index.md
+        - "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration": ASPLOS/2024/Session-10B/dataflower-exploiting-the-data-flow-paradigm-for-serverless-workflow-orchestration.md
+        - "FaaSGraph: Enabling Scalable, Efficient, and Cost-Effective Graph Processing with Serverless Computing": ASPLOS/2024/Session-10B/faasgraph-enabling-scalable-efficient-and-cost-effective-graph-processing-with-serverless-computing.md
+        - "FUYAO: DPU-enabled Direct Data Transfer for Serverless Computing": ASPLOS/2024/Session-10B/fuyao-dpu-enabled-direct-data-transfer-for-serverless-computing.md
+        - "In-Storage Domain-Specific Acceleration for Serverless Computing": ASPLOS/2024/Session-10B/in-storage-domain-specific-acceleration-for-serverless-computing.md
+      - "Session 10C: ML Sparsity and Dynamic Shapes (4)":
+        - "Session 10C: ML Sparsity and Dynamic Shapes": ASPLOS/2024/Session-10C/index.md
+        - "DTC-SpMM: Bridging the Gap in Accelerating General Sparse Matrix Multiplication with Tensor Cores": ASPLOS/2024/Session-10C/dtc-spmm-bridging-the-gap-in-accelerating-general-sparse-matrix-multiplication-with-tensor-cores.md
+        - "Fractal: Joint Multi-Level Sparse Pattern Tuning of Accuracy and Performance for DNN Pruning": ASPLOS/2024/Session-10C/fractal-joint-multi-level-sparse-pattern-tuning-of-accuracy-and-performance-for-dnn-pruning.md
+        - "Optimizing Dynamic-Shape Neural Networks on Accelerators via On-the-Fly Micro-Kernel Polymerization": ASPLOS/2024/Session-10C/optimizing-dynamic-shape-neural-networks-on-accelerators-via-on-the-fly-micro-kernel-polymerization.md
+        - "SoD2: Statically Optimizing Dynamic Deep Neural Network Execution": ASPLOS/2024/Session-10C/sod2-statically-optimizing-dynamic-deep-neural-network-execution.md
+      - "Session 10D: Trusted Computing (4)":
+        - "Session 10D: Trusted Computing": ASPLOS/2024/Session-10D/index.md
+        - "A Midsummer Night’s Tree: Efficient and High Performance Secure SCM": ASPLOS/2024/Session-10D/a-midsummer-night-s-tree-efficient-and-high-performance-secure-scm.md
+        - "SEVeriFast: Minimizing the root of trust for fast startup of SEV microVMs": ASPLOS/2024/Session-10D/severifast-minimizing-the-root-of-trust-for-fast-startup-of-sev-microvms.md
+        - "sIOPMP: Scalable and Efficient I/O Protection for TEEs": ASPLOS/2024/Session-10D/siopmp-scalable-and-efficient-i-o-protection-for-tees.md
+        - "Veil: A Protected Services Framework for Confidential Virtual Machines": ASPLOS/2024/Session-10D/veil-a-protected-services-framework-for-confidential-virtual-machines.md
+      - "Session 11A: Cryptography and Privacy (5)":
+        - "Session 11A: Cryptography and Privacy": ASPLOS/2024/Session-11A/index.md
+        - "Accelerating Multi-Scalar Multiplication for Efficient Zero Knowledge Proofs with Multi-GPU Systems": ASPLOS/2024/Session-11A/accelerating-multi-scalar-multiplication-for-efficient-zero-knowledge-proofs-with-multi-gpu-systems.md
+        - "BitPacker: Enabling High Arithmetic Efficiency in Fully Homomorphic Encryption Accelerators": ASPLOS/2024/Session-11A/bitpacker-enabling-high-arithmetic-efficiency-in-fully-homomorphic-encryption-accelerators.md
+        - "LazyDP: Co-Designing Algorithm-Software for Scalable Training of Differentially Private Recommendation Models": ASPLOS/2024/Session-11A/lazydp-co-designing-algorithm-software-for-scalable-training-of-differentially-private-recommendation-models.md
+        - "Performance-aware Scale Analysis with Reserve for Homomorphic Encryption": ASPLOS/2024/Session-11A/performance-aware-scale-analysis-with-reserve-for-homomorphic-encryption.md
+        - "ZENO: A Type-based Optimization Framework for Zero Knowledge Neural Network Inference": ASPLOS/2024/Session-11A/zeno-a-type-based-optimization-framework-for-zero-knowledge-neural-network-inference.md
+      - "Session 11B: Scheduling (4)":
+        - "Session 11B: Scheduling": ASPLOS/2024/Session-11B/index.md
+        - "AUDIBLE: A Convolution-Based Resource Allocator for Oversubscribing Burstable Virtual Machines": ASPLOS/2024/Session-11B/audible-a-convolution-based-resource-allocator-for-oversubscribing-burstable-virtual-machines.md
+        - "CPS: A Cooperative Para-virtualized Scheduling Framework for Manycore Machines": ASPLOS/2024/Session-11B/cps-a-cooperative-para-virtualized-scheduling-framework-for-manycore-machines.md
+        - "Efficient Microsecond-scale Blind Scheduling with Tiny Quanta": ASPLOS/2024/Session-11B/efficient-microsecond-scale-blind-scheduling-with-tiny-quanta.md
+        - "Heet: Accelerating Elastic Training in Heterogeneous Deep Learning Clusters": ASPLOS/2024/Session-11B/heet-accelerating-elastic-training-in-heterogeneous-deep-learning-clusters.md
+      - "Session 11C: ML Training Optimizations (4)":
+        - "Session 11C: ML Training Optimizations": ASPLOS/2024/Session-11C/index.md
+        - "AdaPipe: Optimizing Pipeline Parallelism with Adaptive Recomputation and Partitioning": ASPLOS/2024/Session-11C/adapipe-optimizing-pipeline-parallelism-with-adaptive-recomputation-and-partitioning.md
+        - "EVT: Accelerating Deep Learning Training with Epilogue Visitor Tree": ASPLOS/2024/Session-11C/evt-accelerating-deep-learning-training-with-epilogue-visitor-tree.md
+        - "PrimePar: Efficient Spatial-temporal Tensor Partitioning for Large Transformer Model Training": ASPLOS/2024/Session-11C/primepar-efficient-spatial-temporal-tensor-partitioning-for-large-transformer-model-training.md
+        - "Slapo: A Schedule Language for Progressive Optimization of Large Deep Learning Model Training": ASPLOS/2024/Session-11C/slapo-a-schedule-language-for-progressive-optimization-of-large-deep-learning-model-training.md
+      - "Session 11D: More Processing-In-Memory (4)":
+        - "Session 11D: More Processing-In-Memory": ASPLOS/2024/Session-11D/index.md
+        - "BVAP: Energy and Memory Efficient Automata Processing for Regular Expressions with Bounded Repetitions": ASPLOS/2024/Session-11D/bvap-energy-and-memory-efficient-automata-processing-for-regular-expressions-with-bounded-repetitions.md
+        - "CIM-MLC: A Multi-level Compilation Stack for Computing-In-Memory Accelerators": ASPLOS/2024/Session-11D/cim-mlc-a-multi-level-compilation-stack-for-computing-in-memory-accelerators.md
+        - "IANUS: Integrated Accelerator based on NPU-PIM Unified Memory System": ASPLOS/2024/Session-11D/ianus-integrated-accelerator-based-on-npu-pim-unified-memory-system.md
+        - "PIM-STM: Software Transactional Memory for Processing-In-Memory Systems": ASPLOS/2024/Session-11D/pim-stm-software-transactional-memory-for-processing-in-memory-systems.md
   - 🛠️ DAC:
     - DAC 2026 (543):
       - DAC 2026: DAC/2026/index.md

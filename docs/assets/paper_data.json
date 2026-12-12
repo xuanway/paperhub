@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-11",
-  "content_hash": "71ea620831d87949",
-  "total_papers": 3548,
+  "content_hash": "ca4611498b1e7505",
+  "total_papers": 3741,
   "papers": [
     {
       "title": "A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs",
@@ -22311,6 +22311,1357 @@
       "url": "SC/2025/performance_benchmarks_and_optimization/mlr_scalable_laminography_reconstruction_based_on_memoization/",
       "conf": "SC 2025",
       "summary": "SC 2025 · Performance: Benchmarks and Optimization · Bin Ma; Victor Nikitin; Xi Wang; Tekin Bicer; Dong Li"
+    },
+    {
+      "title": "8-bit Transformer Inference and Fine-tuning for Edge Accelerators",
+      "title_zh": "面向边缘加速器的 8 位 Transformer 推理与微调",
+      "url": "ASPLOS/2024/Session-3D/8-bit-transformer-inference-and-fine-tuning-for-edge-accelerators/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3D · 面向边缘加速器的 8 位 Transformer 推理与微调"
+    },
+    {
+      "title": "A Fault-Tolerant Million Qubit-Scale Distributed Quantum Computer",
+      "title_zh": "容错的百万量子比特级分布式量子计算机",
+      "url": "ASPLOS/2024/Session-5D/a-fault-tolerant-million-qubit-scale-distributed-quantum-computer/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5D · 容错的百万量子比特级分布式量子计算机"
+    },
+    {
+      "title": "A Journey of a 1,000 Kernels Begins with a Single Step: A Retrospective of Deep Learning on GPUs",
+      "title_zh": "千里之行，始于足下：GPU 上深度学习的回顾性研究",
+      "url": "ASPLOS/2024/Session-1C/a-journey-of-a-1-000-kernels-begins-with-a-single-step-a-retrospective-of-deep-learning-on-gpus/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1C · 千里之行，始于足下：GPU 上深度学习的回顾性研究"
+    },
+    {
+      "title": "A Midsummer Night’s Tree: Efficient and High Performance Secure SCM",
+      "title_zh": "A Midsummer Night’s Tree：高效高性能的安全 SCM",
+      "url": "ASPLOS/2024/Session-10D/a-midsummer-night-s-tree-efficient-and-high-performance-secure-scm/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10D · A Midsummer Night’s Tree：高效高性能的安全 SCM"
+    },
+    {
+      "title": "A Quantitative Analysis and Guidelines of Data Streaming Accelerator in Modern Intel Xeon Scalable Processors",
+      "title_zh": "现代 Intel Xeon 可扩展处理器中数据流加速器的量化分析与编程指南",
+      "url": "ASPLOS/2024/Session-1C/a-quantitative-analysis-and-guidelines-of-data-streaming-accelerator-in-modern-intel-xeon-scalable-processors/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1C · 现代 Intel Xeon 可扩展处理器中数据流加速器的量化分析与编程指南"
+    },
+    {
+      "title": "A shared compilation stack for distributed-memory parallelism in stencil DSLs",
+      "title_zh": "面向模板 DSL 分布式内存并行性的共享编译栈",
+      "url": "ASPLOS/2024/Session-8C/a-shared-compilation-stack-for-distributed-memory-parallelism-in-stencil-dsls/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8C · 面向模板 DSL 分布式内存并行性的共享编译栈"
+    },
+    {
+      "title": "ACES: Accelerating Sparse Matrix Multiplication with Adaptive Execution Flow and Concurrency-Aware Cache Optimizations",
+      "title_zh": "ACES：以自适应执行流与并发感知缓存优化加速稀疏矩阵乘法",
+      "url": "ASPLOS/2024/Session-4A/aces-accelerating-sparse-matrix-multiplication-with-adaptive-execution-flow-and-concurrency-aware-cache-optimizations/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4A · ACES：以自适应执行流与并发感知缓存优化加速稀疏矩阵乘法"
+    },
+    {
+      "title": "AERO: Adaptive Erase Operation for Improving Lifetime and Performance of Modern NAND Flash-Based SSDs",
+      "title_zh": "AERO：提升现代 NAND 闪存 SSD 寿命与性能的自适应擦除操作",
+      "url": "ASPLOS/2024/Session-9B/aero-adaptive-erase-operation-for-improving-lifetime-and-performance-of-modern-nand-flash-based-ssds/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9B · AERO：提升现代 NAND 闪存 SSD 寿命与性能的自适应擦除操作"
+    },
+    {
+      "title": "AUDIBLE: A Convolution-Based Resource Allocator for Oversubscribing Burstable Virtual Machines",
+      "title_zh": "AUDIBLE：面向突发型虚拟机超售的基于卷积的资源分配器",
+      "url": "ASPLOS/2024/Session-11B/audible-a-convolution-based-resource-allocator-for-oversubscribing-burstable-virtual-machines/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11B · AUDIBLE：面向突发型虚拟机超售的基于卷积的资源分配器"
+    },
+    {
+      "title": "Accelerating Multi-Scalar Multiplication for Efficient Zero Knowledge Proofs with Multi-GPU Systems",
+      "title_zh": "用多 GPU 系统加速多标量乘法以实现高效的零知识证明",
+      "url": "ASPLOS/2024/Session-11A/accelerating-multi-scalar-multiplication-for-efficient-zero-knowledge-proofs-with-multi-gpu-systems/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11A · 用多 GPU 系统加速多标量乘法以实现高效的零知识证明"
+    },
+    {
+      "title": "Accurate Disassembly of Complex Binaries Without Use of Compiler Metadata",
+      "title_zh": "无需编译器元数据的复杂二进制精确反汇编",
+      "url": "ASPLOS/2024/Session-2A/accurate-disassembly-of-complex-binaries-without-use-of-compiler-metadata/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2A · 无需编译器元数据的复杂二进制精确反汇编"
+    },
+    {
+      "title": "Achieving Near-Zero Read Retry for 3D NAND Flash Memory",
+      "title_zh": "实现 3D NAND 闪存的近零读重试",
+      "url": "ASPLOS/2024/Session-9B/achieving-near-zero-read-retry-for-3d-nand-flash-memory/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9B · 实现 3D NAND 闪存的近零读重试"
+    },
+    {
+      "title": "AdaPipe: Optimizing Pipeline Parallelism with Adaptive Recomputation and Partitioning",
+      "title_zh": "AdaPipe：以自适应重计算与划分优化流水线并行",
+      "url": "ASPLOS/2024/Session-11C/adapipe-optimizing-pipeline-parallelism-with-adaptive-recomputation-and-partitioning/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11C · AdaPipe：以自适应重计算与划分优化流水线并行"
+    },
+    {
+      "title": "Amanda: Unified Instrumentation Framework for Deep Neural Networks",
+      "title_zh": "Amanda：面向深度神经网络的统一插桩框架",
+      "url": "ASPLOS/2024/Session-3A/amanda-unified-instrumentation-framework-for-deep-neural-networks/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3A · Amanda：面向深度神经网络的统一插桩框架"
+    },
+    {
+      "title": "An Encoding Scheme to Enlarge Practical DNA Storage Capacity by Reducing Primer-Payload Collisions",
+      "title_zh": "通过减少引物-载荷碰撞来扩大实用 DNA 存储容量的编码方案",
+      "url": "ASPLOS/2024/Session-5B/an-encoding-scheme-to-enlarge-practical-dna-storage-capacity-by-reducing-primer-payload-collisions/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5B · 通过减少引物-载荷碰撞来扩大实用 DNA 存储容量的编码方案"
+    },
+    {
+      "title": "Atalanta: A Bit is Worth a “Thousand” Tensor Values",
+      "title_zh": "Atalanta：一个比特抵得上「千」个张量值",
+      "url": "ASPLOS/2024/Session-3D/atalanta-a-bit-is-worth-a-thousand-tensor-values/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3D · Atalanta：一个比特抵得上「千」个张量值"
+    },
+    {
+      "title": "AttAcc! Unleashing the Power of PIM for Batched Transformer-based Generative Model Inference",
+      "title_zh": "AttAcc！释放 PIM 在批量 Transformer 生成式模型推理中的威力",
+      "url": "ASPLOS/2024/Session-6B/attacc-unleashing-the-power-of-pim-for-batched-transformer-based-generative-model-inference/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6B · AttAcc！释放 PIM 在批量 Transformer 生成式模型推理中的威力"
+    },
+    {
+      "title": "Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors",
+      "title_zh": "为可定制数字信号处理器自动生成向量化编译器",
+      "url": "ASPLOS/2024/Session-5A/automatic-generation-of-vectorizing-compilers-for-customizable-digital-signal-processors/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5A · 为可定制数字信号处理器自动生成向量化编译器"
+    },
+    {
+      "title": "Avoiding Instruction-Centric Microarchitectural Timing Channels Via Binary-Code Transformations",
+      "title_zh": "通过二进制代码变换规避以指令为中心的微架构时序信道",
+      "url": "ASPLOS/2024/Session-2B/avoiding-instruction-centric-microarchitectural-timing-channels-via-binary-code-transformations/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2B · 通过二进制代码变换规避以指令为中心的微架构时序信道"
+    },
+    {
+      "title": "BVAP: Energy and Memory Efficient Automata Processing for Regular Expressions with Bounded Repetitions",
+      "title_zh": "BVAP：面向有界重复正则表达式的能量与内存高效自动机处理",
+      "url": "ASPLOS/2024/Session-11D/bvap-energy-and-memory-efficient-automata-processing-for-regular-expressions-with-bounded-repetitions/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11D · BVAP：面向有界重复正则表达式的能量与内存高效自动机处理"
+    },
+    {
+      "title": "BaCO: A Fast and Portable Bayesian Compiler Optimization Framework",
+      "title_zh": "BaCO：快速且可移植的贝叶斯编译器优化框架",
+      "url": "ASPLOS/2024/Session-5A/baco-a-fast-and-portable-bayesian-compiler-optimization-framework/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5A · BaCO：快速且可移植的贝叶斯编译器优化框架"
+    },
+    {
+      "title": "BeeZip: Towards An Organized and Scalable Architecture for Data Compression",
+      "title_zh": "BeeZip：迈向有条理且可扩展的数据压缩架构",
+      "url": "ASPLOS/2024/Session-4A/beezip-towards-an-organized-and-scalable-architecture-for-data-compression/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4A · BeeZip：迈向有条理且可扩展的数据压缩架构"
+    },
+    {
+      "title": "BitPacker: Enabling High Arithmetic Efficiency in Fully Homomorphic Encryption Accelerators",
+      "title_zh": "BitPacker：在全同态加密加速器中实现高算术效率",
+      "url": "ASPLOS/2024/Session-11A/bitpacker-enabling-high-arithmetic-efficiency-in-fully-homomorphic-encryption-accelerators/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11A · BitPacker：在全同态加密加速器中实现高算术效率"
+    },
+    {
+      "title": "Boost Linear Algebra Computation Performance via Efficient VNNI Utilization",
+      "title_zh": "通过高效利用 VNNI 提升线性代数计算性能",
+      "url": "ASPLOS/2024/Session-8C/boost-linear-algebra-computation-performance-via-efficient-vnni-utilization/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8C · 通过高效利用 VNNI 提升线性代数计算性能"
+    },
+    {
+      "title": "BypassD: Enabling fast userspace access to shared SSDs",
+      "title_zh": "BypassD：实现共享 SSD 的快速用户态访问",
+      "url": "ASPLOS/2024/Session-9B/bypassd-enabling-fast-userspace-access-to-shared-ssds/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9B · BypassD：实现共享 SSD 的快速用户态访问"
+    },
+    {
+      "title": "C4CAM: A Compiler for CAM-based In-memory Accelerators",
+      "title_zh": "C4CAM：面向基于 CAM 的内存内加速器的编译器",
+      "url": "ASPLOS/2024/Session-5A/c4cam-a-compiler-for-cam-based-in-memory-accelerators/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5A · C4CAM：面向基于 CAM 的内存内加速器的编译器"
+    },
+    {
+      "title": "CC-NIC: a Cache-Coherent Interface to the NIC",
+      "title_zh": "CC-NIC：面向 NIC 的缓存一致性接口",
+      "url": "ASPLOS/2024/Session-2C/cc-nic-a-cache-coherent-interface-to-the-nic/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2C · CC-NIC：面向 NIC 的缓存一致性接口"
+    },
+    {
+      "title": "CIM-MLC: A Multi-level Compilation Stack for Computing-In-Memory Accelerators",
+      "title_zh": "CIM-MLC：面向存内计算加速器的多层级编译栈",
+      "url": "ASPLOS/2024/Session-11D/cim-mlc-a-multi-level-compilation-stack-for-computing-in-memory-accelerators/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11D · CIM-MLC：面向存内计算加速器的多层级编译栈"
+    },
+    {
+      "title": "CMC: Video Transformer Acceleration via CODEC Assisted Matrix Condensing",
+      "title_zh": "CMC：借助 CODEC 辅助矩阵压缩的视频 Transformer 加速",
+      "url": "ASPLOS/2024/Session-7A/cmc-video-transformer-acceleration-via-codec-assisted-matrix-condensing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7A · CMC：借助 CODEC 辅助矩阵压缩的视频 Transformer 加速"
+    },
+    {
+      "title": "CPS: A Cooperative Para-virtualized Scheduling Framework for Manycore Machines",
+      "title_zh": "CPS：面向众核机器的协作式半虚拟化调度框架",
+      "url": "ASPLOS/2024/Session-11B/cps-a-cooperative-para-virtualized-scheduling-framework-for-manycore-machines/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11B · CPS：面向众核机器的协作式半虚拟化调度框架"
+    },
+    {
+      "title": "CSSTs: A Dynamic Data Structure for Partial Orders in Concurrent Execution Analysis",
+      "title_zh": "CSSTs：并发执行分析中偏序的动态数据结构",
+      "url": "ASPLOS/2024/Session-6A/cssts-a-dynamic-data-structure-for-partial-orders-in-concurrent-execution-analysis/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6A · CSSTs：并发执行分析中偏序的动态数据结构"
+    },
+    {
+      "title": "Carat: Unlocking Value-Level Parallelism for Multiplier-Free GEMMs",
+      "title_zh": "Carat：为无乘法器 GEMM 释放值级并行性",
+      "url": "ASPLOS/2024/Session-7A/carat-unlocking-value-level-parallelism-for-multiplier-free-gemms/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7A · Carat：为无乘法器 GEMM 释放值级并行性"
+    },
+    {
+      "title": "Centauri: Enabling Efficient Scheduling for Communication-Computation Overlap in Large Model Training via Communication Partitioning",
+      "title_zh": "Centauri：通过通信划分实现大模型训练中通信与计算重叠的高效调度",
+      "url": "ASPLOS/2024/Session-1B/centauri-enabling-efficient-scheduling-for-communication-computation-overlap-in-large-model-training-via-communication-partitioning/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1B · Centauri：通过通信划分实现大模型训练中通信与计算重叠的高效调度"
+    },
+    {
+      "title": "Characterizing Power Management Opportunities for LLMs in the Cloud",
+      "title_zh": "刻画云中 LLM 的功耗管理机遇",
+      "url": "ASPLOS/2024/Session-4C/characterizing-power-management-opportunities-for-llms-in-the-cloud/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4C · 刻画云中 LLM 的功耗管理机遇"
+    },
+    {
+      "title": "Characterizing a Memory Allocator at Warehouse Scale",
+      "title_zh": "仓库级规模下的内存分配器刻画",
+      "url": "ASPLOS/2024/Session-5C/characterizing-a-memory-allocator-at-warehouse-scale/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5C · 仓库级规模下的内存分配器刻画"
+    },
+    {
+      "title": "Cocco: Hardware-Mapping Co-Exploration towards Memory Capacity-Communication Optimization",
+      "title_zh": "Cocco：面向内存容量-通信优化的硬件-映射协同探索",
+      "url": "ASPLOS/2024/Session-3D/cocco-hardware-mapping-co-exploration-towards-memory-capacity-communication-optimization/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3D · Cocco：面向内存容量-通信优化的硬件-映射协同探索"
+    },
+    {
+      "title": "CodeCrunch: Improving Serverless Performance via Function Compression and Cost-Aware Warmup Location Optimization",
+      "title_zh": "CodeCrunch：通过函数压缩与成本感知的预热位置优化提升无服务器性能",
+      "url": "ASPLOS/2024/Session-4B/codecrunch-improving-serverless-performance-via-function-compression-and-cost-aware-warmup-location-optimization/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4B · CodeCrunch：通过函数压缩与成本感知的预热位置优化提升无服务器性能"
+    },
+    {
+      "title": "Codesign of quantum error-correcting codes and modular chiplets in the presence of defects",
+      "title_zh": "存在缺陷时量子纠错码与模块化芯粒的协同设计",
+      "url": "ASPLOS/2024/Session-5D/codesign-of-quantum-error-correcting-codes-and-modular-chiplets-in-the-presence-of-defects/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5D · 存在缺陷时量子纠错码与模块化芯粒的协同设计"
+    },
+    {
+      "title": "Compiling Loop-Based Nested Parallelism for Irregular Workloads",
+      "title_zh": "为不规则负载编译基于循环的嵌套并行",
+      "url": "ASPLOS/2024/Session-8C/compiling-loop-based-nested-parallelism-for-irregular-workloads/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8C · 为不规则负载编译基于循环的嵌套并行"
+    },
+    {
+      "title": "Cornucopia Reloaded: Load Barriers for CHERI Heap Temporal Safety",
+      "title_zh": "Cornucopia Reloaded：面向 CHERI 堆内存时序安全的加载屏障",
+      "url": "ASPLOS/2024/Session-5C/cornucopia-reloaded-load-barriers-for-cheri-heap-temporal-safety/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5C · Cornucopia Reloaded：面向 CHERI 堆内存时序安全的加载屏障"
+    },
+    {
+      "title": "CrossPrefetch: Accelerating I/O Prefetching for Modern Storage",
+      "title_zh": "CrossPrefetch：面向现代存储的 I/O 预取加速",
+      "url": "ASPLOS/2024/Session-7C/crossprefetch-accelerating-i-o-prefetching-for-modern-storage/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7C · CrossPrefetch：面向现代存储的 I/O 预取加速"
+    },
+    {
+      "title": "DREAM: A Dynamic Scheduler for Dynamic Real-time Multi-model ML Workloads",
+      "title_zh": "DREAM：面向动态实时多模型 ML 负载的动态调度器",
+      "url": "ASPLOS/2024/Session-3C/dream-a-dynamic-scheduler-for-dynamic-real-time-multi-model-ml-workloads/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3C · DREAM：面向动态实时多模型 ML 负载的动态调度器"
+    },
+    {
+      "title": "DTC-SpMM: Bridging the Gap in Accelerating General Sparse Matrix Multiplication with Tensor Cores",
+      "title_zh": "DTC-SpMM：弥合用 Tensor Core 加速通用稀疏矩阵乘法中的差距",
+      "url": "ASPLOS/2024/Session-10C/dtc-spmm-bridging-the-gap-in-accelerating-general-sparse-matrix-multiplication-with-tensor-cores/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10C · DTC-SpMM：弥合用 Tensor Core 加速通用稀疏矩阵乘法中的差距"
+    },
+    {
+      "title": "DataFlower: Exploiting the Data-flow Paradigm for Serverless Workflow Orchestration",
+      "title_zh": "DataFlower：利用数据流范式进行无服务器工作流编排",
+      "url": "ASPLOS/2024/Session-10B/dataflower-exploiting-the-data-flow-paradigm-for-serverless-workflow-orchestration/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10B · DataFlower：利用数据流范式进行无服务器工作流编排"
+    },
+    {
+      "title": "Design of Novel Analog Compute Paradigms with Ark",
+      "title_zh": "用 Ark 设计新颖的模拟计算范式",
+      "url": "ASPLOS/2024/Session-5B/design-of-novel-analog-compute-paradigms-with-ark/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5B · 用 Ark 设计新颖的模拟计算范式"
+    },
+    {
+      "title": "Direct Memory Translation for Virtualized Clouds",
+      "title_zh": "面向虚拟化云环境的直接内存翻译",
+      "url": "ASPLOS/2024/Session-8B/direct-memory-translation-for-virtualized-clouds/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8B · 面向虚拟化云环境的直接内存翻译"
+    },
+    {
+      "title": "Dr. DNA: Combating Silent Data Corruptions in Deep Learning using Distribution of Neuron Activations",
+      "title_zh": "Dr. DNA：利用神经元激活分布对抗深度学习中的静默数据损坏",
+      "url": "ASPLOS/2024/Session-9C/dr-dna-combating-silent-data-corruptions-in-deep-learning-using-distribution-of-neuron-activations/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9C · Dr. DNA：利用神经元激活分布对抗深度学习中的静默数据损坏"
+    },
+    {
+      "title": "EVT: Accelerating Deep Learning Training with Epilogue Visitor Tree",
+      "title_zh": "EVT：利用尾声访客树加速深度学习训练",
+      "url": "ASPLOS/2024/Session-11C/evt-accelerating-deep-learning-training-with-epilogue-visitor-tree/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11C · EVT：利用尾声访客树加速深度学习训练"
+    },
+    {
+      "title": "EagleEye: Nanosatellite constellation design for high-coverage, high-resolution sensing",
+      "title_zh": "EagleEye：面向高覆盖率、高分辨率感知的纳卫星星座设计",
+      "url": "ASPLOS/2024/Session-5B/eagleeye-nanosatellite-constellation-design-for-high-coverage-high-resolution-sensing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5B · EagleEye：面向高覆盖率、高分辨率感知的纳卫星星座设计"
+    },
+    {
+      "title": "Efficient Microsecond-scale Blind Scheduling with Tiny Quanta",
+      "title_zh": "Tiny Quanta：微秒级时间片下的高效盲调度",
+      "url": "ASPLOS/2024/Session-11B/efficient-microsecond-scale-blind-scheduling-with-tiny-quanta/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11B · Tiny Quanta：微秒级时间片下的高效盲调度"
+    },
+    {
+      "title": "Eliminating Storage Management Overhead of Deduplication over SSD Arrays Through a Hardware/Software Co-Design",
+      "title_zh": "通过软硬件协同设计消除 SSD 阵列上去重的存储管理开销",
+      "url": "ASPLOS/2024/Session-9B/eliminating-storage-management-overhead-of-deduplication-over-ssd-arrays-through-a-hardware-software-co-design/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9B · 通过软硬件协同设计消除 SSD 阵列上去重的存储管理开销"
+    },
+    {
+      "title": "Elivagar: Efficient Quantum Circuit Search for Classification",
+      "title_zh": "Elivagar：面向分类的资源高效量子线路搜索",
+      "url": "ASPLOS/2024/Session-6D/elivagar-efficient-quantum-circuit-search-for-classification/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6D · Elivagar：面向分类的资源高效量子线路搜索"
+    },
+    {
+      "title": "Energy Efficient Convolutions with Temporal Arithmetic",
+      "title_zh": "使用时间算术实现高能效卷积",
+      "url": "ASPLOS/2024/Session-5B/energy-efficient-convolutions-with-temporal-arithmetic/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5B · 使用时间算术实现高能效卷积"
+    },
+    {
+      "title": "Energy-Adaptive Buffering for Efficient, Responsive, and Persistent Batteryless Systems",
+      "title_zh": "面向高效、响应及时且持久无电池系统的能量自适应缓冲",
+      "url": "ASPLOS/2024/Session-8D/energy-adaptive-buffering-for-efficient-responsive-and-persistent-batteryless-systems/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8D · 面向高效、响应及时且持久无电池系统的能量自适应缓冲"
+    },
+    {
+      "title": "Enforcing C/C++ Type and Scope at Runtime for Control-Flow and Data-Flow Integrity",
+      "title_zh": "在运行时强制 C/C++ 类型与作用域以实现控制流与数据流完整性",
+      "url": "ASPLOS/2024/Session-3B/enforcing-c-c-type-and-scope-at-runtime-for-control-flow-and-data-flow-integrity/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3B · 在运行时强制 C/C++ 类型与作用域以实现控制流与数据流完整性"
+    },
+    {
+      "title": "Everywhere All at Once: Co-Location Attacks on Public Cloud FaaS",
+      "title_zh": "处处同时：公共云 FaaS 上的同置攻击",
+      "url": "ASPLOS/2024/Session-1D/everywhere-all-at-once-co-location-attacks-on-public-cloud-faas/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1D · 处处同时：公共云 FaaS 上的同置攻击"
+    },
+    {
+      "title": "ExeGPT: Constraint-Aware Resource Scheduling for LLM Inference",
+      "title_zh": "ExeGPT：面向 LLM 推理的约束感知资源调度",
+      "url": "ASPLOS/2024/Session-2D/exegpt-constraint-aware-resource-scheduling-for-llm-inference/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2D · ExeGPT：面向 LLM 推理的约束感知资源调度"
+    },
+    {
+      "title": "Expanding Datacenter Capacity with DVFS Boosting: A safe and scalable deployment experience",
+      "title_zh": "通过 DVFS 提升扩展数据中心容量：一次安全且可扩展的部署实践",
+      "url": "ASPLOS/2024/Session-1C/expanding-datacenter-capacity-with-dvfs-boosting-a-safe-and-scalable-deployment-experience/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1C · 通过 DVFS 提升扩展数据中心容量：一次安全且可扩展的部署实践"
+    },
+    {
+      "title": "Explainable Port Mapping Inference with Sparse Performance Counters for AMD’s Zen Architectures",
+      "title_zh": "面向 AMD Zen 架构的稀疏性能计数器可解释端口映射推断",
+      "url": "ASPLOS/2024/Session-1A/explainable-port-mapping-inference-with-sparse-performance-counters-for-amd-s-zen-architectures/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1A · 面向 AMD Zen 架构的稀疏性能计数器可解释端口映射推断"
+    },
+    {
+      "title": "Explainable-DSE: An Agile and Explainable Exploration of Efficient HW/SW Codesigns of Deep Learning Accelerators Using Bottleneck Analysis",
+      "title_zh": "Explainable-DSE：利用瓶颈分析对深度学习加速器高效软硬件协同设计进行敏捷且可解释的探索",
+      "url": "ASPLOS/2024/Session-4A/explainable-dse-an-agile-and-explainable-exploration-of-efficient-hw-sw-codesigns-of-deep-learning-accelerators-using-bottleneck-analysis/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4A · Explainable-DSE：利用瓶颈分析对深度学习加速器高效软硬件协同设计进行敏捷且可解释的探索"
+    },
+    {
+      "title": "Exploiting Human Color Discrimination for Memory- and Energy-Efficient Image Encoding in Virtual Reality",
+      "title_zh": "利用人类颜色分辨能力实现虚拟现实中存储高效与节能的图像编码",
+      "url": "ASPLOS/2024/Session-8D/exploiting-human-color-discrimination-for-memory-and-energy-efficient-image-encoding-in-virtual-reality/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8D · 利用人类颜色分辨能力实现虚拟现实中存储高效与节能的图像编码"
+    },
+    {
+      "title": "Exploiting the Regular Structure of Modern Quantum Architectures for Compiling and Optimizing Programs with Permutable Operators",
+      "title_zh": "利用现代量子架构的规则结构来编译与优化含可置换算子的程序",
+      "url": "ASPLOS/2024/Session-9D/exploiting-the-regular-structure-of-modern-quantum-architectures-for-compiling-and-optimizing-programs-with-permutable-operators/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9D · 利用现代量子架构的规则结构来编译与优化含可置换算子的程序"
+    },
+    {
+      "title": "FEASTA: A Flexible and Efficient Accelerator for Sparse Tensor Algebra in Machine Learning",
+      "title_zh": "FEASTA：面向机器学习中稀疏张量代数的灵活高效加速器",
+      "url": "ASPLOS/2024/Session-7A/feasta-a-flexible-and-efficient-accelerator-for-sparse-tensor-algebra-in-machine-learning/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7A · FEASTA：面向机器学习中稀疏张量代数的灵活高效加速器"
+    },
+    {
+      "title": "FITS: Inferring Intermediate Taint Sources for Effective Vulnerability Analysis of IoT Device Firmware",
+      "title_zh": "FITS：推断中间污点源以有效分析 IoT 设备固件漏洞",
+      "url": "ASPLOS/2024/Session-2A/fits-inferring-intermediate-taint-sources-for-effective-vulnerability-analysis-of-iot-device-firmware/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2A · FITS：推断中间污点源以有效分析 IoT 设备固件漏洞"
+    },
+    {
+      "title": "FOCAL: A First-Order Carbon Model to Assess Processor Sustainability",
+      "title_zh": "FOCAL：评估处理器可持续性的一阶碳模型",
+      "url": "ASPLOS/2024/Session-4C/focal-a-first-order-carbon-model-to-assess-processor-sustainability/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4C · FOCAL：评估处理器可持续性的一阶碳模型"
+    },
+    {
+      "title": "FPGA Technology Mapping Using Sketch-Guided Program Synthesis",
+      "title_zh": "使用草图引导的程序综合进行 FPGA 工艺映射",
+      "url": "ASPLOS/2024/Session-10A/fpga-technology-mapping-using-sketch-guided-program-synthesis/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10A · 使用草图引导的程序综合进行 FPGA 工艺映射"
+    },
+    {
+      "title": "FUYAO: DPU-enabled Direct Data Transfer for Serverless Computing",
+      "title_zh": "FUYAO：面向无服务器计算的 DPU 使能直接数据传输",
+      "url": "ASPLOS/2024/Session-10B/fuyao-dpu-enabled-direct-data-transfer-for-serverless-computing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10B · FUYAO：面向无服务器计算的 DPU 使能直接数据传输"
+    },
+    {
+      "title": "FaaSGraph: Enabling Scalable, Efficient, and Cost-Effective Graph Processing with Serverless Computing",
+      "title_zh": "FaaSGraph：以无服务器计算实现可扩展、高效且高性价比的图处理",
+      "url": "ASPLOS/2024/Session-10B/faasgraph-enabling-scalable-efficient-and-cost-effective-graph-processing-with-serverless-computing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10B · FaaSGraph：以无服务器计算实现可扩展、高效且高性价比的图处理"
+    },
+    {
+      "title": "FaaSMem: Improving Memory Efficiency of Serverless Computing with Memory Pool Architecture",
+      "title_zh": "FaaSMem：以内存池架构提升无服务器计算的内存效率",
+      "url": "ASPLOS/2024/Session-4B/faasmem-improving-memory-efficiency-of-serverless-computing-with-memory-pool-architecture/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4B · FaaSMem：以内存池架构提升无服务器计算的内存效率"
+    },
+    {
+      "title": "Fast Instruction Selection for Fast Digital Signal Processing",
+      "title_zh": "面向快速数字信号处理的快速指令选择",
+      "url": "ASPLOS/2024/Session-5A/fast-instruction-selection-for-fast-digital-signal-processing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5A · 面向快速数字信号处理的快速指令选择"
+    },
+    {
+      "title": "Felix: Optimizing Tensor Programs with Gradient Descent",
+      "title_zh": "Felix：利用梯度下降优化张量程序",
+      "url": "ASPLOS/2024/Session-6C/felix-optimizing-tensor-programs-with-gradient-descent/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6C · Felix：利用梯度下降优化张量程序"
+    },
+    {
+      "title": "Fermihedral: On the Optimal Compilation for Fermion-to-Qubit Encoding",
+      "title_zh": "Fermihedral：面向费米子到量子比特编码的最优编译",
+      "url": "ASPLOS/2024/Session-9D/fermihedral-on-the-optimal-compilation-for-fermion-to-qubit-encoding/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9D · Fermihedral：面向费米子到量子比特编码的最优编译"
+    },
+    {
+      "title": "Flame: A Centralized Cache Controller for Serverless Computing",
+      "title_zh": "Flame：面向无服务器计算的集中式缓存控制器",
+      "url": "ASPLOS/2024/Session-4B/flame-a-centralized-cache-controller-for-serverless-computing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4B · Flame：面向无服务器计算的集中式缓存控制器"
+    },
+    {
+      "title": "Flexible Non-intrusive Dynamic Instrumentation for WebAssembly",
+      "title_zh": "WebAssembly 的灵活非侵入式动态插桩",
+      "url": "ASPLOS/2024/Session-3A/flexible-non-intrusive-dynamic-instrumentation-for-webassembly/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3A · WebAssembly 的灵活非侵入式动态插桩"
+    },
+    {
+      "title": "Formal Mechanised Semantics of CHERI C: Capabilities, Undefined Behaviour, and Provenance",
+      "title_zh": "CHERI C 的形式化机器可验证语义：能力、未定义行为与来源",
+      "url": "ASPLOS/2024/Session-4D/formal-mechanised-semantics-of-cheri-c-capabilities-undefined-behaviour-and-provenance/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4D · CHERI C 的形式化机器可验证语义：能力、未定义行为与来源"
+    },
+    {
+      "title": "Fractal: Joint Multi-Level Sparse Pattern Tuning of Accuracy and Performance for DNN Pruning",
+      "title_zh": "Fractal：面向 DNN 剪枝的精度与性能联合多级稀疏模式调优",
+      "url": "ASPLOS/2024/Session-10C/fractal-joint-multi-level-sparse-pattern-tuning-of-accuracy-and-performance-for-dnn-pruning/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10C · Fractal：面向 DNN 剪枝的精度与性能联合多级稀疏模式调优"
+    },
+    {
+      "title": "FreePart: Hardening Data Processing Software via Framework-based Partitioning and Isolation",
+      "title_zh": "FreePart：通过基于框架的分区与隔离加固数据处理软件",
+      "url": "ASPLOS/2024/Session-3B/freepart-hardening-data-processing-software-via-framework-based-partitioning-and-isolation/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3B · FreePart：通过基于框架的分区与隔离加固数据处理软件"
+    },
+    {
+      "title": "GIANTSAN: Efficient Memory Sanitization with Segment Folding",
+      "title_zh": "GIANTSAN：基于段折叠的高效内存净化",
+      "url": "ASPLOS/2024/Session-3B/giantsan-efficient-memory-sanitization-with-segment-folding/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3B · GIANTSAN：基于段折叠的高效内存净化"
+    },
+    {
+      "title": "GMLake: Efficient and Transparent GPU Memory Defragmentation for Large-scale DNN Training with Virtual Memory Stitching",
+      "title_zh": "GMLake：基于虚拟内存拼接的大规模 DNN 训练高效透明 GPU 内存碎片整理",
+      "url": "ASPLOS/2024/Session-8B/gmlake-efficient-and-transparent-gpu-memory-defragmentation-for-large-scale-dnn-training-with-virtual-memory-stitching/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8B · GMLake：基于虚拟内存拼接的大规模 DNN 训练高效透明 GPU 内存碎片整理"
+    },
+    {
+      "title": "GMT: GPU Orchestrated Memory Tiering for the Big Data Era",
+      "title_zh": "GMT：面向大数据时代的 GPU 编排内存分层",
+      "url": "ASPLOS/2024/Session-8B/gmt-gpu-orchestrated-memory-tiering-for-the-big-data-era/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8B · GMT：面向大数据时代的 GPU 编排内存分层"
+    },
+    {
+      "title": "GPU-based Private Information Retrieval for On-Device Machine Learning Inference",
+      "title_zh": "面向端侧机器学习推理的基于 GPU 的隐私信息检索",
+      "url": "ASPLOS/2024/Session-9C/gpu-based-private-information-retrieval-for-on-device-machine-learning-inference/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9C · 面向端侧机器学习推理的基于 GPU 的隐私信息检索"
+    },
+    {
+      "title": "GSCore: Efficient Radiance Field Rendering via Architectural Support for 3D Gaussian Splatting",
+      "title_zh": "GSCore：通过 3D 高斯泼溅的架构支持实现高效辐射场渲染",
+      "url": "ASPLOS/2024/Session-4A/gscore-efficient-radiance-field-rendering-via-architectural-support-for-3d-gaussian-splatting/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4A · GSCore：通过 3D 高斯泼溅的架构支持实现高效辐射场渲染"
+    },
+    {
+      "title": "Getting a Handle on Unmanaged Memory",
+      "title_zh": "为非托管内存引入句柄",
+      "url": "ASPLOS/2024/Session-5C/getting-a-handle-on-unmanaged-memory/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5C · 为非托管内存引入句柄"
+    },
+    {
+      "title": "Going Green for Less Green: Optimizing the Cost of Reducing Cloud Carbon Emissions",
+      "title_zh": "花更少的钱变绿：优化降低云碳排放的成本",
+      "url": "ASPLOS/2024/Session-4C/going-green-for-less-green-optimizing-the-cost-of-reducing-cloud-carbon-emissions/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4C · 花更少的钱变绿：优化降低云碳排放的成本"
+    },
+    {
+      "title": "Grafu: Unleashing the Full Potential of Future Value Computation for Out-of-core Synchronous Graph Processing",
+      "title_zh": "Grafu：为核外同步图处理充分释放未来值计算的潜力",
+      "url": "ASPLOS/2024/Session-7C/grafu-unleashing-the-full-potential-of-future-value-computation-for-out-of-core-synchronous-graph-processing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7C · Grafu：为核外同步图处理充分释放未来值计算的潜力"
+    },
+    {
+      "title": "Greybox Fuzzing for Concurrency Testing",
+      "title_zh": "面向并发测试的灰盒模糊测试",
+      "url": "ASPLOS/2024/Session-6A/greybox-fuzzing-for-concurrency-testing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6A · 面向并发测试的灰盒模糊测试"
+    },
+    {
+      "title": "HIDA: A Hierarchical Dataflow Compiler for High-Level Synthesis",
+      "title_zh": "HIDA：面向高层次综合的分层数据流编译器",
+      "url": "ASPLOS/2024/Session-1A/hida-a-hierarchical-dataflow-compiler-for-high-level-synthesis/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1A · HIDA：面向高层次综合的分层数据流编译器"
+    },
+    {
+      "title": "HIR: An MLIR-based Intermediate Representation for Hardware Accelerator Description",
+      "title_zh": "HIR：一种基于 MLIR 的硬件加速器描述中间表示",
+      "url": "ASPLOS/2024/Session-10A/hir-an-mlir-based-intermediate-representation-for-hardware-accelerator-description/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10A · HIR：一种基于 MLIR 的硬件加速器描述中间表示"
+    },
+    {
+      "title": "Harp: Leveraging Quasi-Sequential Characteristics to Accelerate Sequence-to-Graph Mapping of Long Reads",
+      "title_zh": "Harp：利用准顺序特性加速长读段的序列到图映射",
+      "url": "ASPLOS/2024/Session-4A/harp-leveraging-quasi-sequential-characteristics-to-accelerate-sequence-to-graph-mapping-of-long-reads/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4A · Harp：利用准顺序特性加速长读段的序列到图映射"
+    },
+    {
+      "title": "Hector: An Efficient Programming and Compilation Framework for Implementing Relational Graph Neural Networks in GPU Architectures",
+      "title_zh": "Hector：在 GPU 架构中实现关系图神经网络的高效编程与编译框架",
+      "url": "ASPLOS/2024/Session-7D/hector-an-efficient-programming-and-compilation-framework-for-implementing-relational-graph-neural-networks-in-gpu-architectures/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7D · Hector：在 GPU 架构中实现关系图神经网络的高效编程与编译框架"
+    },
+    {
+      "title": "Heet: Accelerating Elastic Training in Heterogeneous Deep Learning Clusters",
+      "title_zh": "Heet：异构深度学习集群中加速弹性训练",
+      "url": "ASPLOS/2024/Session-11B/heet-accelerating-elastic-training-in-heterogeneous-deep-learning-clusters/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11B · Heet：异构深度学习集群中加速弹性训练"
+    },
+    {
+      "title": "Hydride: A Retargetable and Extensible Synthesis-based Compiler for Modern Hardware Architectures",
+      "title_zh": "Hydride：面向现代硬件架构的可重定向、可扩展综合式编译器",
+      "url": "ASPLOS/2024/Session-7B/hydride-a-retargetable-and-extensible-synthesis-based-compiler-for-modern-hardware-architectures/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7B · Hydride：面向现代硬件架构的可重定向、可扩展综合式编译器"
+    },
+    {
+      "title": "IANUS: Integrated Accelerator based on NPU-PIM Unified Memory System",
+      "title_zh": "IANUS：基于 NPU-PIM 统一内存系统的集成加速器",
+      "url": "ASPLOS/2024/Session-11D/ianus-integrated-accelerator-based-on-npu-pim-unified-memory-system/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11D · IANUS：基于 NPU-PIM 统一内存系统的集成加速器"
+    },
+    {
+      "title": "In-Storage Domain-Specific Acceleration for Serverless Computing",
+      "title_zh": "面向无服务器计算的存储内领域专用加速",
+      "url": "ASPLOS/2024/Session-10B/in-storage-domain-specific-acceleration-for-serverless-computing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10B · 面向无服务器计算的存储内领域专用加速"
+    },
+    {
+      "title": "JUNO: Optimizing High-Dimensional Approximate Nearest Neighbour Search with Sparsity-Aware Algorithm and Ray-Tracing Core Mapping",
+      "title_zh": "JUNO：面向高维近似最近邻搜索的稀疏感知算法与光线追踪核心映射优化",
+      "url": "ASPLOS/2024/Session-9A/juno-optimizing-high-dimensional-approximate-nearest-neighbour-search-with-sparsity-aware-algorithm-and-ray-tracing-core-mapping/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9A · JUNO：面向高维近似最近邻搜索的稀疏感知算法与光线追踪核心映射优化"
+    },
+    {
+      "title": "Kaleidoscope: Precise Invariant-Guided Pointer Analysis",
+      "title_zh": "Kaleidoscope：精确的不变式引导指针分析",
+      "url": "ASPLOS/2024/Session-4D/kaleidoscope-precise-invariant-guided-pointer-analysis/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4D · Kaleidoscope：精确的不变式引导指针分析"
+    },
+    {
+      "title": "Kimbap: A Node-Property Map System for Distributed Graph Analytics",
+      "title_zh": "Kimbap：面向分布式图分析的节点属性映射系统",
+      "url": "ASPLOS/2024/Session-2C/kimbap-a-node-property-map-system-for-distributed-graph-analytics/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2C · Kimbap：面向分布式图分析的节点属性映射系统"
+    },
+    {
+      "title": "Last-Level Cache Side-Channel Attacks Are Feasible in the Modern Public Cloud",
+      "title_zh": "末级缓存侧信道攻击在现代公共云中是可行的",
+      "url": "ASPLOS/2024/Session-2B/last-level-cache-side-channel-attacks-are-feasible-in-the-modern-public-cloud/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2B · 末级缓存侧信道攻击在现代公共云中是可行的"
+    },
+    {
+      "title": "LazyBarrier: Reconstructing Android IO Stack for Barrier-Enabled Flash Storage",
+      "title_zh": "LazyBarrier：为屏障使能闪存存储重构 Android IO 栈",
+      "url": "ASPLOS/2024/Session-9B/lazybarrier-reconstructing-android-io-stack-for-barrier-enabled-flash-storage/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9B · LazyBarrier：为屏障使能闪存存储重构 Android IO 栈"
+    },
+    {
+      "title": "LazyDP: Co-Designing Algorithm-Software for Scalable Training of Differentially Private Recommendation Models",
+      "title_zh": "LazyDP：面向差分隐私推荐模型可扩展训练的算法—软件协同设计",
+      "url": "ASPLOS/2024/Session-11A/lazydp-co-designing-algorithm-software-for-scalable-training-of-differentially-private-recommendation-models/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11A · LazyDP：面向差分隐私推荐模型可扩展训练的算法—软件协同设计"
+    },
+    {
+      "title": "Lifting Micro-Update Models from RTL for Formal Security Analysis",
+      "title_zh": "从 RTL 中提取微更新模型以进行形式化安全分析",
+      "url": "ASPLOS/2024/Session-4D/lifting-micro-update-models-from-rtl-for-formal-security-analysis/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4D · 从 RTL 中提取微更新模型以进行形式化安全分析"
+    },
+    {
+      "title": "LightRidge: An End-to-end Agile Design Framework for Diffractive Optical Neural Networks",
+      "title_zh": "LightRidge：面向衍射光学神经网络的端到端敏捷设计框架",
+      "url": "ASPLOS/2024/Session-5B/lightridge-an-end-to-end-agile-design-framework-for-diffractive-optical-neural-networks/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5B · LightRidge：面向衍射光学神经网络的端到端敏捷设计框架"
+    },
+    {
+      "title": "Lightweight Fault Isolation: Practical, Efficient, and Secure Software Sandboxing",
+      "title_zh": "轻量级故障隔离：实用、高效且安全的软件沙箱",
+      "url": "ASPLOS/2024/Session-3B/lightweight-fault-isolation-practical-efficient-and-secure-software-sandboxing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3B · 轻量级故障隔离：实用、高效且安全的软件沙箱"
+    },
+    {
+      "title": "Lightweight, Modular Verification for WebAssembly-to-Native Instruction Selection",
+      "title_zh": "轻量级模块化的 WebAssembly 到原生指令选择验证",
+      "url": "ASPLOS/2024/Session-4D/lightweight-modular-verification-for-webassembly-to-native-instruction-selection/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4D · 轻量级模块化的 WebAssembly 到原生指令选择验证"
+    },
+    {
+      "title": "Limoncello: Prefetchers for Scale",
+      "title_zh": "Limoncello：面向规模化系统的预取器",
+      "url": "ASPLOS/2024/Session-8A/limoncello-prefetchers-for-scale/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8A · Limoncello：面向规模化系统的预取器"
+    },
+    {
+      "title": "Longnail: High-Level Synthesis of Portable Custom Instruction Set Extensions for RISC-V Processors from Descriptions in the Open-Source CoreDSL Language",
+      "title_zh": "Longnail：从开源 CoreDSL 语言描述出发为 RISC-V 处理器高层次综合可移植定制指令集扩展",
+      "url": "ASPLOS/2024/Session-1A/longnail-high-level-synthesis-of-portable-custom-instruction-set-extensions-for-risc-v-processors-from-descriptions-in-the-open-source-coredsl-language/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1A · Longnail：从开源 CoreDSL 语言描述出发为 RISC-V 处理器高层次综合可移植定制指令集扩展"
+    },
+    {
+      "title": "Loupe: Driving the Development of OS Compatibility Layers",
+      "title_zh": "Loupe：驱动操作系统兼容层的开发",
+      "url": "ASPLOS/2024/Session-3A/loupe-driving-the-development-of-os-compatibility-layers/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3A · Loupe：驱动操作系统兼容层的开发"
+    },
+    {
+      "title": "MAGIS: Memory Optimization via Coordinated Graph Transformation and Scheduling for DNN",
+      "title_zh": "MAGIS：面向 DNN 的图变换与调度协同内存优化",
+      "url": "ASPLOS/2024/Session-3D/magis-memory-optimization-via-coordinated-graph-transformation-and-scheduling-for-dnn/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3D · MAGIS：面向 DNN 的图变换与调度协同内存优化"
+    },
+    {
+      "title": "MECH: Multi-Entry Communication Highway for Superconducting Quantum Chiplets",
+      "title_zh": "MECH：面向超导量子芯粒的多入口通信高速公路",
+      "url": "ASPLOS/2024/Session-5D/mech-multi-entry-communication-highway-for-superconducting-quantum-chiplets/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5D · MECH：面向超导量子芯粒的多入口通信高速公路"
+    },
+    {
+      "title": "METAL: Caching Multi-level Indexes in Domain-Specific Architectures",
+      "title_zh": "METAL：在领域专用架构中缓存多级索引",
+      "url": "ASPLOS/2024/Session-8B/metal-caching-multi-level-indexes-in-domain-specific-architectures/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8B · METAL：在领域专用架构中缓存多级索引"
+    },
+    {
+      "title": "Manticore: Hardware-Accelerated RTL Simulation with Static Bulk-Synchronous Parallelism",
+      "title_zh": "Manticore：基于静态批量同步并行的硬件加速 RTL 仿真",
+      "url": "ASPLOS/2024/Session-9A/manticore-hardware-accelerated-rtl-simulation-with-static-bulk-synchronous-parallelism/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9A · Manticore：基于静态批量同步并行的硬件加速 RTL 仿真"
+    },
+    {
+      "title": "Marple: Scalable Spike Sorting for Untethered Brain-Machine Interfacing",
+      "title_zh": "Marple：面向无束缚脑机接口的可扩展脉冲分选",
+      "url": "ASPLOS/2024/Session-9A/marple-scalable-spike-sorting-for-untethered-brain-machine-interfacing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9A · Marple：面向无束缚脑机接口的可扩展脉冲分选"
+    },
+    {
+      "title": "MaxK-GNN: Extremely Fast GPU Kernel Design for Accelerating Graph Neural Networks Training",
+      "title_zh": "MaxK-GNN：加速图神经网络训练的极速 GPU 内核设计",
+      "url": "ASPLOS/2024/Session-7D/maxk-gnn-extremely-fast-gpu-kernel-design-for-accelerating-graph-neural-networks-training/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7D · MaxK-GNN：加速图神经网络训练的极速 GPU 内核设计"
+    },
+    {
+      "title": "MemSnap μCheckpoints: A Data Single Level Store for Fearless Persistence",
+      "title_zh": "MemSnap μ检查点：面向无惧持久化的数据单层存储",
+      "url": "ASPLOS/2024/Session-7C/memsnap-checkpoints-a-data-single-level-store-for-fearless-persistence/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7C · MemSnap μ检查点：面向无惧持久化的数据单层存储"
+    },
+    {
+      "title": "Merlin: Multi-tier Optimization of eBPF Code for Performance and Compactness",
+      "title_zh": "Merlin：面向性能与紧凑性的 eBPF 代码多层次优化",
+      "url": "ASPLOS/2024/Session-5A/merlin-multi-tier-optimization-of-ebpf-code-for-performance-and-compactness/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5A · Merlin：面向性能与紧凑性的 eBPF 代码多层次优化"
+    },
+    {
+      "title": "MicroVSA: An Ultra-Lightweight Vector Symbolic Architecture-based Classifier Library for Always-On Inference on Tiny Microcontrollers",
+      "title_zh": "MicroVSA：面向微型微控制器常开推理的超轻量向量符号架构分类器库",
+      "url": "ASPLOS/2024/Session-8D/microvsa-an-ultra-lightweight-vector-symbolic-architecture-based-classifier-library-for-always-on-inference-on-tiny-microcontrollers/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8D · MicroVSA：面向微型微控制器常开推理的超轻量向量符号架构分类器库"
+    },
+    {
+      "title": "MiniMalloc: A Lightweight Memory Allocator for Hardware-Accelerated Machine Learning",
+      "title_zh": "MiniMalloc：面向硬件加速机器学习的轻量级内存分配器",
+      "url": "ASPLOS/2024/Session-5C/minimalloc-a-lightweight-memory-allocator-for-hardware-accelerated-machine-learning/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5C · MiniMalloc：面向硬件加速机器学习的轻量级内存分配器"
+    },
+    {
+      "title": "More Apps, Faster Hot-Launch on Mobile Devices via Fore/Background-aware GC-Swap Co-design",
+      "title_zh": "基于前台/后台感知 GC-Swap 协同设计的移动设备更多应用与更快热启动",
+      "url": "ASPLOS/2024/Session-5C/more-apps-faster-hot-launch-on-mobile-devices-via-fore-background-aware-gc-swap-co-design/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5C · 基于前台/后台感知 GC-Swap 协同设计的移动设备更多应用与更快热启动"
+    },
+    {
+      "title": "MorphQPV: Exploiting Isomorphism in Quantum Programs to Facilitate Confident Verification",
+      "title_zh": "MorphQPV：利用量子程序中的同构来支持可信验证",
+      "url": "ASPLOS/2024/Session-9D/morphqpv-exploiting-isomorphism-in-quantum-programs-to-facilitate-confident-verification/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9D · MorphQPV：利用量子程序中的同构来支持可信验证"
+    },
+    {
+      "title": "MulBERRY: Enabling Bit-Error Robustness for Energy-Efficient Multi-Agent Autonomous Systems",
+      "title_zh": "MulBERRY：面向高能效多智能体自主系统的位错误鲁棒性使能框架",
+      "url": "ASPLOS/2024/Session-8D/mulberry-enabling-bit-error-robustness-for-energy-efficient-multi-agent-autonomous-systems/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8D · MulBERRY：面向高能效多智能体自主系统的位错误鲁棒性使能框架"
+    },
+    {
+      "title": "Multi-Dimensional and Message-Guided Fuzzing for Robotic Programs in Robot Operating System",
+      "title_zh": "面向机器人操作系统中机器人程序的多维与消息引导模糊测试",
+      "url": "ASPLOS/2024/Session-6A/multi-dimensional-and-message-guided-fuzzing-for-robotic-programs-in-robot-operating-system/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6A · 面向机器人操作系统中机器人程序的多维与消息引导模糊测试"
+    },
+    {
+      "title": "NDPipe: Exploiting Near-data Processing for Scalable Inference and Continuous Training in Photo Storage",
+      "title_zh": "NDPipe：利用近数据处理在照片存储中实现可扩展推理与持续训练",
+      "url": "ASPLOS/2024/Session-9C/ndpipe-exploiting-near-data-processing-for-scalable-inference-and-continuous-training-in-photo-storage/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9C · NDPipe：利用近数据处理在照片存储中实现可扩展推理与持续训练"
+    },
+    {
+      "title": "NetRen: Service Migration-Driven Network Renascence with Synthesizing Updated Configuration",
+      "title_zh": "NetRen：服务迁移驱动的网络重生与更新配置综合",
+      "url": "ASPLOS/2024/Session-7B/netren-service-migration-driven-network-renascence-with-synthesizing-updated-configuration/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7B · NetRen：服务迁移驱动的网络重生与更新配置综合"
+    },
+    {
+      "title": "NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing",
+      "title_zh": "NeuPIMs：面向批量 LLM 推理的 NPU-PIM 异构加速",
+      "url": "ASPLOS/2024/Session-6B/neupims-npu-pim-heterogeneous-acceleration-for-batched-llm-inferencing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6B · NeuPIMs：面向批量 LLM 推理的 NPU-PIM 异构加速"
+    },
+    {
+      "title": "ORIANNA: An Accelerator Generation Framework for Optimization-based Robotic Applications",
+      "title_zh": "ORIANNA：面向基于优化的机器人应用的加速器生成框架",
+      "url": "ASPLOS/2024/Session-9A/orianna-an-accelerator-generation-framework-for-optimization-based-robotic-applications/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9A · ORIANNA：面向基于优化的机器人应用的加速器生成框架"
+    },
+    {
+      "title": "One Gate Scheme to Rule Them All: Introducing a Complex Yet Reduced Instruction Set for Quantum Computing",
+      "title_zh": "一套通吃的门方案：为量子计算引入复杂而精简的指令集",
+      "url": "ASPLOS/2024/Session-9D/one-gate-scheme-to-rule-them-all-introducing-a-complex-yet-reduced-instruction-set-for-quantum-computing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9D · 一套通吃的门方案：为量子计算引入复杂而精简的指令集"
+    },
+    {
+      "title": "OnePerc: A Randomness-aware Compiler for Photonic Quantum Computing",
+      "title_zh": "OnePerc：面向光子量子计算的随机性感知编译器",
+      "url": "ASPLOS/2024/Session-9D/oneperc-a-randomness-aware-compiler-for-photonic-quantum-computing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9D · OnePerc：面向光子量子计算的随机性感知编译器"
+    },
+    {
+      "title": "Optimal Kernel Orchestration for Tensor Programs with Korch",
+      "title_zh": "基于 Korch 的张量程序最优内核编排",
+      "url": "ASPLOS/2024/Session-6C/optimal-kernel-orchestration-for-tensor-programs-with-korch/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6C · 基于 Korch 的张量程序最优内核编排"
+    },
+    {
+      "title": "Optimizing Deep Learning Inference via Global Analysis and Tensor Expressions",
+      "title_zh": "通过全局分析与张量表达式优化深度学习推理",
+      "url": "ASPLOS/2024/Session-6C/optimizing-deep-learning-inference-via-global-analysis-and-tensor-expressions/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6C · 通过全局分析与张量表达式优化深度学习推理"
+    },
+    {
+      "title": "Optimizing Dynamic-Shape Neural Networks on Accelerators via On-the-Fly Micro-Kernel Polymerization",
+      "title_zh": "通过即时微内核聚合在加速器上优化动态形状神经网络",
+      "url": "ASPLOS/2024/Session-10C/optimizing-dynamic-shape-neural-networks-on-accelerators-via-on-the-fly-micro-kernel-polymerization/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10C · 通过即时微内核聚合在加速器上优化动态形状神经网络"
+    },
+    {
+      "title": "PATHFINDER: Practical Real-Time Learning for Data Prefetching",
+      "title_zh": "PATHFINDER：面向数据预取的实用实时学习",
+      "url": "ASPLOS/2024/Session-8A/pathfinder-practical-real-time-learning-for-data-prefetching/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8A · PATHFINDER：面向数据预取的实用实时学习"
+    },
+    {
+      "title": "PDIP: Priority Directed Instruction Prefetching",
+      "title_zh": "PDIP：优先级导向的指令预取",
+      "url": "ASPLOS/2024/Session-8A/pdip-priority-directed-instruction-prefetching/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8A · PDIP：优先级导向的指令预取"
+    },
+    {
+      "title": "PIM-DL: Expanding the Applicability of Commodity DRAM-PIMs for Deep Learning via Algorithm-System Co-Optimization",
+      "title_zh": "PIM-DL：通过算法-系统协同优化拓展商用 DRAM-PIM 在深度学习中的适用性",
+      "url": "ASPLOS/2024/Session-6B/pim-dl-expanding-the-applicability-of-commodity-dram-pims-for-deep-learning-via-algorithm-system-co-optimization/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6B · PIM-DL：通过算法-系统协同优化拓展商用 DRAM-PIM 在深度学习中的适用性"
+    },
+    {
+      "title": "PIM-STM: Software Transactional Memory for Processing-In-Memory Systems",
+      "title_zh": "PIM-STM：面向存内计算系统的软件事务内存",
+      "url": "ASPLOS/2024/Session-11D/pim-stm-software-transactional-memory-for-processing-in-memory-systems/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11D · PIM-STM：面向存内计算系统的软件事务内存"
+    },
+    {
+      "title": "Palantir: Hierarchical Similarity Detection for Post-Deduplication Delta Compression",
+      "title_zh": "Palantir：面向重删后 Delta 压缩的层次化相似性检测",
+      "url": "ASPLOS/2024/Session-7C/palantir-hierarchical-similarity-detection-for-post-deduplication-delta-compression/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7C · Palantir：面向重删后 Delta 压缩的层次化相似性检测"
+    },
+    {
+      "title": "Pathfinder: High-Resolution Control-Flow Attacks Exploiting the Conditional Branch Predictor",
+      "title_zh": "Pathfinder：利用条件分支预测器的高分辨率控制流攻击",
+      "url": "ASPLOS/2024/Session-2B/pathfinder-high-resolution-control-flow-attacks-exploiting-the-conditional-branch-predictor/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2B · Pathfinder：利用条件分支预测器的高分辨率控制流攻击"
+    },
+    {
+      "title": "Pentimento: Data Remanence in Cloud FPGAs",
+      "title_zh": "Pentimento：云 FPGA 中的数据残留",
+      "url": "ASPLOS/2024/Session-2B/pentimento-data-remanence-in-cloud-fpgas/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2B · Pentimento：云 FPGA 中的数据残留"
+    },
+    {
+      "title": "Performance-aware Scale Analysis with Reserve for Homomorphic Encryption",
+      "title_zh": "面向同态加密的性能感知预留式尺度分析",
+      "url": "ASPLOS/2024/Session-11A/performance-aware-scale-analysis-with-reserve-for-homomorphic-encryption/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11A · 面向同态加密的性能感知预留式尺度分析"
+    },
+    {
+      "title": "Plankton: Reconciling Binary Code and Debug Information",
+      "title_zh": "Plankton：调和二进制代码与调试信息",
+      "url": "ASPLOS/2024/Session-2A/plankton-reconciling-binary-code-and-debug-information/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2A · Plankton：调和二进制代码与调试信息"
+    },
+    {
+      "title": "Predict; Don’t React for Enabling Efficient Fine-Grain DVFS in GPUs",
+      "title_zh": "预测而非反应：在 GPU 中实现高效细粒度 DVFS",
+      "url": "ASPLOS/2024/Session-4C/predict-don-t-react-for-enabling-efficient-fine-grain-dvfs-in-gpus/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4C · 预测而非反应：在 GPU 中实现高效细粒度 DVFS"
+    },
+    {
+      "title": "PrimePar: Efficient Spatial-temporal Tensor Partitioning for Large Transformer Model Training",
+      "title_zh": "PrimePar：面向大型 Transformer 模型训练的高效时空张量划分",
+      "url": "ASPLOS/2024/Session-11C/primepar-efficient-spatial-temporal-tensor-partitioning-for-large-transformer-model-training/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11C · PrimePar：面向大型 Transformer 模型训练的高效时空张量划分"
+    },
+    {
+      "title": "Promatch: Extending the Reach of Real-Time Quantum Error Correction with Adaptive Predecoding",
+      "title_zh": "Promatch：以自适应预解码拓展实时量子纠错的可达范围",
+      "url": "ASPLOS/2024/Session-5D/promatch-extending-the-reach-of-real-time-quantum-error-correction-with-adaptive-predecoding/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5D · Promatch：以自适应预解码拓展实时量子纠错的可达范围"
+    },
+    {
+      "title": "Proteus: A High-Throughput Inference-Serving System with Accuracy Scaling",
+      "title_zh": "Proteus：具备精度伸缩的高吞吐推理服务系统",
+      "url": "ASPLOS/2024/Session-2D/proteus-a-high-throughput-inference-serving-system-with-accuracy-scaling/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2D · Proteus：具备精度伸缩的高吞吐推理服务系统"
+    },
+    {
+      "title": "ProxiML: Building Machine Learning Classifiers for Photonic Quantum Computing",
+      "title_zh": "ProxiML：面向光子量子计算构建机器学习分类器",
+      "url": "ASPLOS/2024/Session-6D/proximl-building-machine-learning-classifiers-for-photonic-quantum-computing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6D · ProxiML：面向光子量子计算构建机器学习分类器"
+    },
+    {
+      "title": "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation",
+      "title_zh": "PyTorch 2：通过动态 Python 字节码变换与图编译加速机器学习",
+      "url": "ASPLOS/2024/Session-6C/pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transformation-and-graph-compilation/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6C · PyTorch 2：通过动态 Python 字节码变换与图编译加速机器学习"
+    },
+    {
+      "title": "Pythia: Compiler-Guided Defense Against Non-Control Data Attacks",
+      "title_zh": "Pythia：编译器引导的非控制数据攻击防御",
+      "url": "ASPLOS/2024/Session-1D/pythia-compiler-guided-defense-against-non-control-data-attacks/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1D · Pythia：编译器引导的非控制数据攻击防御"
+    },
+    {
+      "title": "QuFEM: Fast and Accurate Quantum Readout Calibration Using the Finite Element Method",
+      "title_zh": "QuFEM：基于有限元法的快速精确量子读出校准",
+      "url": "ASPLOS/2024/Session-5D/qufem-fast-and-accurate-quantum-readout-calibration-using-the-finite-element-method/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 5D · QuFEM：基于有限元法的快速精确量子读出校准"
+    },
+    {
+      "title": "RAP: Resource-aware Automated GPU Sharing for Multi-GPU Recommendation Model Training and Input Preprocessing",
+      "title_zh": "RAP：面向多 GPU 推荐模型训练与输入预处理的资源感知自动 GPU 共享",
+      "url": "ASPLOS/2024/Session-3C/rap-resource-aware-automated-gpu-sharing-for-multi-gpu-recommendation-model-training-and-input-preprocessing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3C · RAP：面向多 GPU 推荐模型训练与输入预处理的资源感知自动 GPU 共享"
+    },
+    {
+      "title": "RECom: A Compiler Approach to Accelerate Recommendation Model Inference with Massive Embedding Columns",
+      "title_zh": "RECom：加速大规模嵌入列推荐模型推理的编译器方法",
+      "url": "ASPLOS/2024/Session-9C/recom-a-compiler-approach-to-accelerate-recommendation-model-inference-with-massive-embedding-columns/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9C · RECom：加速大规模嵌入列推荐模型推理的编译器方法"
+    },
+    {
+      "title": "RPG^2: Robust Profile-Guided Runtime Prefetch Generation",
+      "title_zh": "RPG^2：鲁棒的剖析引导运行时预取生成",
+      "url": "ASPLOS/2024/Session-8A/rpg-2-robust-profile-guided-runtime-prefetch-generation/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8A · RPG^2：鲁棒的剖析引导运行时预取生成"
+    },
+    {
+      "title": "RTL-Repair: Fast Symbolic Repair of Hardware Design Code",
+      "title_zh": "RTL-Repair：硬件设计代码的快速符号化修复",
+      "url": "ASPLOS/2024/Session-7B/rtl-repair-fast-symbolic-repair-of-hardware-design-code/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7B · RTL-Repair：硬件设计代码的快速符号化修复"
+    },
+    {
+      "title": "RainbowCake: Mitigating Cold-starts in Serverless with Layer-wise Container Caching and Sharing",
+      "title_zh": "RainbowCake：以分层容器缓存与共享缓解无服务器中的冷启动",
+      "url": "ASPLOS/2024/Session-4B/rainbowcake-mitigating-cold-starts-in-serverless-with-layer-wise-container-caching-and-sharing/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4B · RainbowCake：以分层容器缓存与共享缓解无服务器中的冷启动"
+    },
+    {
+      "title": "Red-QAOA: Efficient Variational Optimization through Circuit Reduction",
+      "title_zh": "Red-QAOA：通过线路约简实现高效变分优化",
+      "url": "ASPLOS/2024/Session-6D/red-qaoa-efficient-variational-optimization-through-circuit-reduction/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6D · Red-QAOA：通过线路约简实现高效变分优化"
+    },
+    {
+      "title": "Rubix: Reducing the Overhead of Secure Rowhammer Mitigations via Randomized Line-to-Row Mapping",
+      "title_zh": "Rubix：通过随机化 line-to-row 映射降低安全 Rowhammer 缓解机制的开销",
+      "url": "ASPLOS/2024/Session-1D/rubix-reducing-the-overhead-of-secure-rowhammer-mitigations-via-randomized-line-to-row-mapping/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1D · Rubix：通过随机化 line-to-row 映射降低安全 Rowhammer 缓解机制的开销"
+    },
+    {
+      "title": "SEER: Super-Optimization Explorer for High-Level Synthesis using E-graph Rewriting",
+      "title_zh": "SEER：基于 E-graph 重写的高层次综合超级优化探索器",
+      "url": "ASPLOS/2024/Session-1A/seer-super-optimization-explorer-for-high-level-synthesis-using-e-graph-rewriting/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1A · SEER：基于 E-graph 重写的高层次综合超级优化探索器"
+    },
+    {
+      "title": "SEVeriFast: Minimizing the root of trust for fast startup of SEV microVMs",
+      "title_zh": "SEVeriFast：最小化信任根以实现 SEV 微虚拟机的快速启动",
+      "url": "ASPLOS/2024/Session-10D/severifast-minimizing-the-root-of-trust-for-fast-startup-of-sev-microvms/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10D · SEVeriFast：最小化信任根以实现 SEV 微虚拟机的快速启动"
+    },
+    {
+      "title": "SIRO: Empowering Version Compatibility in Intermediate Representations via Program Synthesis",
+      "title_zh": "SIRO：通过程序综合增强中间表示的版本兼容性",
+      "url": "ASPLOS/2024/Session-7B/siro-empowering-version-compatibility-in-intermediate-representations-via-program-synthesis/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7B · SIRO：通过程序综合增强中间表示的版本兼容性"
+    },
+    {
+      "title": "SUIT: Secure Undervolting with Instruction Traps",
+      "title_zh": "SUIT：利用指令陷阱实现安全降压",
+      "url": "ASPLOS/2024/Session-4C/suit-secure-undervolting-with-instruction-traps/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4C · SUIT：利用指令陷阱实现安全降压"
+    },
+    {
+      "title": "Scaling Up Memory Disaggregated Applications with SMART",
+      "title_zh": "用 SMART 扩展内存解耦应用",
+      "url": "ASPLOS/2024/Session-2C/scaling-up-memory-disaggregated-applications-with-smart/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2C · 用 SMART 扩展内存解耦应用"
+    },
+    {
+      "title": "ShapleyIQ: Influence Quantification by Shapley Values for Performance Debugging of Microservices",
+      "title_zh": "ShapleyIQ：面向微服务性能调试的 Shapley 值影响量化",
+      "url": "ASPLOS/2024/Session-3A/shapleyiq-influence-quantification-by-shapley-values-for-performance-debugging-of-microservices/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3A · ShapleyIQ：面向微服务性能调试的 Shapley 值影响量化"
+    },
+    {
+      "title": "Skip It: Take Control of Your Cache!",
+      "title_zh": "Skip It：掌控你的缓存！",
+      "url": "ASPLOS/2024/Session-8A/skip-it-take-control-of-your-cache/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8A · Skip It：掌控你的缓存！"
+    },
+    {
+      "title": "Slapo: A Schedule Language for Progressive Optimization of Large Deep Learning Model Training",
+      "title_zh": "Slapo：面向大型深度学习模型训练渐进式优化的调度语言",
+      "url": "ASPLOS/2024/Session-11C/slapo-a-schedule-language-for-progressive-optimization-of-large-deep-learning-model-training/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11C · Slapo：面向大型深度学习模型训练渐进式优化的调度语言"
+    },
+    {
+      "title": "Sleuth: A Trace-Based Root Cause Analysis System for Large-Scale Microservices with Graph Neural Networks",
+      "title_zh": "Sleuth：基于调用链的图神经网络大规模微服务根因分析系统",
+      "url": "ASPLOS/2024/Session-7D/sleuth-a-trace-based-root-cause-analysis-system-for-large-scale-microservices-with-graph-neural-networks/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7D · Sleuth：基于调用链的图神经网络大规模微服务根因分析系统"
+    },
+    {
+      "title": "SlimSLAM: An Adaptive Runtime for Visual-Inertial Simultaneous Localization and Mapping",
+      "title_zh": "SlimSLAM：面向视觉惯性同时定位与建图的自适应运行时",
+      "url": "ASPLOS/2024/Session-8C/slimslam-an-adaptive-runtime-for-visual-inertial-simultaneous-localization-and-mapping/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8C · SlimSLAM：面向视觉惯性同时定位与建图的自适应运行时"
+    },
+    {
+      "title": "SmartMem: Layout Transformation Elimination and Adaptation for Efficient DNN Execution on Mobile",
+      "title_zh": "SmartMem：面向移动端高效 DNN 执行的布局变换消除与适配",
+      "url": "ASPLOS/2024/Session-9C/smartmem-layout-transformation-elimination-and-adaptation-for-efficient-dnn-execution-on-mobile/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9C · SmartMem：面向移动端高效 DNN 执行的布局变换消除与适配"
+    },
+    {
+      "title": "SoCFlow: Efficient and Scalable DNN Training on SoC-Clustered Edge Servers",
+      "title_zh": "SoCFlow：在 SoC 集群边缘服务器上高效可扩展地训练 DNN",
+      "url": "ASPLOS/2024/Session-3C/socflow-efficient-and-scalable-dnn-training-on-soc-clustered-edge-servers/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3C · SoCFlow：在 SoC 集群边缘服务器上高效可扩展地训练 DNN"
+    },
+    {
+      "title": "SoD2: Statically Optimizing Dynamic Deep Neural Network Execution",
+      "title_zh": "SoD2：静态优化动态深度神经网络执行",
+      "url": "ASPLOS/2024/Session-10C/sod2-statically-optimizing-dynamic-deep-neural-network-execution/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10C · SoD2：静态优化动态深度神经网络执行"
+    },
+    {
+      "title": "SpecInfer: Accelerating Large Language Model Serving with Tree-based Speculative Inference and Verification",
+      "title_zh": "SpecInfer：基于树形推测推理与验证的大语言模型服务加速",
+      "url": "ASPLOS/2024/Session-2D/specinfer-accelerating-large-language-model-serving-with-tree-based-speculative-inference-and-verification/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2D · SpecInfer：基于树形推测推理与验证的大语言模型服务加速"
+    },
+    {
+      "title": "SpecPIM: Accelerating Speculative Inference on PIM-Enabled System via Architecture-Dataflow Co-Exploration",
+      "title_zh": "SpecPIM：通过架构-数据流协同探索在 PIM 系统上加速投机推理",
+      "url": "ASPLOS/2024/Session-6B/specpim-accelerating-speculative-inference-on-pim-enabled-system-via-architecture-dataflow-co-exploration/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6B · SpecPIM：通过架构-数据流协同探索在 PIM 系统上加速投机推理"
+    },
+    {
+      "title": "SpotServe: Serving Generative Large Language Models on Preemptible Instances",
+      "title_zh": "SpotServe：在可抢占实例上服务生成式大语言模型",
+      "url": "ASPLOS/2024/Session-2D/spotserve-serving-generative-large-language-models-on-preemptible-instances/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2D · SpotServe：在可抢占实例上服务生成式大语言模型"
+    },
+    {
+      "title": "Supporting Descendants in SIMD-Accelerated JSONPath",
+      "title_zh": "在 SIMD 加速的 JSONPath 中支持后代轴",
+      "url": "ASPLOS/2024/Session-8C/supporting-descendants-in-simd-accelerated-jsonpath/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8C · 在 SIMD 加速的 JSONPath 中支持后代轴"
+    },
+    {
+      "title": "T3: Transparent Tracking & Triggering for Fine-grained Overlap of Compute & Collectives",
+      "title_zh": "T3：通过透明跟踪与触发实现计算与集合通信的细粒度重叠",
+      "url": "ASPLOS/2024/Session-1B/t3-transparent-tracking-triggering-for-fine-grained-overlap-of-compute-collectives/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1B · T3：通过透明跟踪与触发实现计算与集合通信的细粒度重叠"
+    },
+    {
+      "title": "TAPA-CS: Enabling Scalable Accelerator Design on Distributed HBM-FPGAs",
+      "title_zh": "TAPA-CS：在分布式 HBM-FPGA 上实现可扩展的加速器设计",
+      "url": "ASPLOS/2024/Session-10A/tapa-cs-enabling-scalable-accelerator-design-on-distributed-hbm-fpgas/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10A · TAPA-CS：在分布式 HBM-FPGA 上实现可扩展的加速器设计"
+    },
+    {
+      "title": "TAROT: A CXL SmartNIC-Based Defense Against Multi-bit Errors by Row-Hammer Attacks",
+      "title_zh": "TAROT：基于 CXL SmartNIC 的 Row-Hammer 攻击多比特错误防御",
+      "url": "ASPLOS/2024/Session-1D/tarot-a-cxl-smartnic-based-defense-against-multi-bit-errors-by-row-hammer-attacks/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1D · TAROT：基于 CXL SmartNIC 的 Row-Hammer 攻击多比特错误防御"
+    },
+    {
+      "title": "TCCL: Discovering Better Communication Paths for PCIe GPU Clusters",
+      "title_zh": "TCCL：为 PCIe GPU 集群发现更优通信路径",
+      "url": "ASPLOS/2024/Session-1B/tccl-discovering-better-communication-paths-for-pcie-gpu-clusters/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1B · TCCL：为 PCIe GPU 集群发现更优通信路径"
+    },
+    {
+      "title": "TGLite: A Lightweight Programming Framework for Continuous-Time Temporal Graph Neural Networks",
+      "title_zh": "TGLite：面向连续时间时序图神经网络的轻量级编程框架",
+      "url": "ASPLOS/2024/Session-7D/tglite-a-lightweight-programming-framework-for-continuous-time-temporal-graph-neural-networks/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7D · TGLite：面向连续时间时序图神经网络的轻量级编程框架"
+    },
+    {
+      "title": "Tandem Processor: Grappling with Emerging Operators in Neural Networks",
+      "title_zh": "Tandem Processor：应对神经网络中新兴算子的挑战",
+      "url": "ASPLOS/2024/Session-7A/tandem-processor-grappling-with-emerging-operators-in-neural-networks/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 7A · Tandem Processor：应对神经网络中新兴算子的挑战"
+    },
+    {
+      "title": "Thesios: Synthesizing Accurate Counterfactual I/O Traces from I/O Samples",
+      "title_zh": "Thesios：从 I/O 采样合成精确的反事实 I/O 轨迹",
+      "url": "ASPLOS/2024/Session-1C/thesios-synthesizing-accurate-counterfactual-i-o-traces-from-i-o-samples/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1C · Thesios：从 I/O 采样合成精确的反事实 I/O 轨迹"
+    },
+    {
+      "title": "TinyForge: A Design Space Exploration to Advance Energy and Silicon Area Trade-offs in tinyML Compute Architectures with Custom Latch Arrays",
+      "title_zh": "TinyForge：利用定制锁存器阵列推进 tinyML 计算架构能耗与硅面积权衡的设计空间探索",
+      "url": "ASPLOS/2024/Session-8D/tinyforge-a-design-space-exploration-to-advance-energy-and-silicon-area-trade-offs-in-tinyml-compute-architectures-with-custom-latch-arrays/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8D · TinyForge：利用定制锁存器阵列推进 tinyML 计算架构能耗与硅面积权衡的设计空间探索"
+    },
+    {
+      "title": "TrackFM: Far-out Compiler Support for a Far Memory World",
+      "title_zh": "TrackFM：面向远内存世界的远程编译器支持",
+      "url": "ASPLOS/2024/Session-2C/trackfm-far-out-compiler-support-for-a-far-memory-world/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2C · TrackFM：面向远内存世界的远程编译器支持"
+    },
+    {
+      "title": "Training Job Placement in Clusters with Statistical In-Network Aggregation",
+      "title_zh": "带统计型网内聚合的集群中的训练作业放置",
+      "url": "ASPLOS/2024/Session-3C/training-job-placement-in-clusters-with-statistical-in-network-aggregation/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 3C · 带统计型网内聚合的集群中的训练作业放置"
+    },
+    {
+      "title": "Two-Face: Combining Collective and One-Sided Communication for Efficient Distributed SpMM",
+      "title_zh": "Two-Face：结合集合通信与单边通信实现高效的分布式 SpMM",
+      "url": "ASPLOS/2024/Session-1B/two-face-combining-collective-and-one-sided-communication-for-efficient-distributed-spmm/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 1B · Two-Face：结合集合通信与单边通信实现高效的分布式 SpMM"
+    },
+    {
+      "title": "UBFuzz: Finding Bugs in Sanitizer Implementations",
+      "title_zh": "UBFuzz：发现 sanitizer 实现中的缺陷",
+      "url": "ASPLOS/2024/Session-6A/ubfuzz-finding-bugs-in-sanitizer-implementations/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6A · UBFuzz：发现 sanitizer 实现中的缺陷"
+    },
+    {
+      "title": "VarSaw: Application-tailored Measurement Error Mitigation for Variational Quantum Algorithms",
+      "title_zh": "VarSaw：面向变分量子算法的应用定制化测量误差缓解",
+      "url": "ASPLOS/2024/Session-6D/varsaw-application-tailored-measurement-error-mitigation-for-variational-quantum-algorithms/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 6D · VarSaw：面向变分量子算法的应用定制化测量误差缓解"
+    },
+    {
+      "title": "Veil: A Protected Services Framework for Confidential Virtual Machines",
+      "title_zh": "Veil：面向机密虚拟机的受保护服务框架",
+      "url": "ASPLOS/2024/Session-10D/veil-a-protected-services-framework-for-confidential-virtual-machines/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10D · Veil：面向机密虚拟机的受保护服务框架"
+    },
+    {
+      "title": "Verifying Rust Implementation of Page Tables in a Software Enclave Hypervisor",
+      "title_zh": "验证软件 enclave hypervisor 中页表的 Rust 实现",
+      "url": "ASPLOS/2024/Session-4D/verifying-rust-implementation-of-page-tables-in-a-software-enclave-hypervisor/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4D · 验证软件 enclave hypervisor 中页表的 Rust 实现"
+    },
+    {
+      "title": "WASP: Workload-Aware Self-Replicating Page-Tables for NUMA Servers",
+      "title_zh": "WASP：面向 NUMA 服务器的工作负载感知自复制页表",
+      "url": "ASPLOS/2024/Session-8B/wasp-workload-aware-self-replicating-page-tables-for-numa-servers/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 8B · WASP：面向 NUMA 服务器的工作负载感知自复制页表"
+    },
+    {
+      "title": "What You Trace is What You Get: Dynamic Stack-Layout Recovery for Binary Recompilation",
+      "title_zh": "所见即所得：面向二进制重编译的动态栈布局恢复",
+      "url": "ASPLOS/2024/Session-2A/what-you-trace-is-what-you-get-dynamic-stack-layout-recovery-for-binary-recompilation/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 2A · 所见即所得：面向二进制重编译的动态栈布局恢复"
+    },
+    {
+      "title": "ZENO: A Type-based Optimization Framework for Zero Knowledge Neural Network Inference",
+      "title_zh": "ZENO：面向零知识神经网络推断的基于类型的优化框架",
+      "url": "ASPLOS/2024/Session-11A/zeno-a-type-based-optimization-framework-for-zero-knowledge-neural-network-inference/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 11A · ZENO：面向零知识神经网络推断的基于类型的优化框架"
+    },
+    {
+      "title": "Zoomie: A Software-like Debugging Tool for FPGAs",
+      "title_zh": "Zoomie：一种类软件的 FPGA 调试工具",
+      "url": "ASPLOS/2024/Session-10A/zoomie-a-software-like-debugging-tool-for-fpgas/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10A · Zoomie：一种类软件的 FPGA 调试工具"
+    },
+    {
+      "title": "ngAP: Non-blocking Large-scale Automata Processing on GPUs",
+      "title_zh": "ngAP：GPU 上的非阻塞大规模自动机处理",
+      "url": "ASPLOS/2024/Session-9A/ngap-non-blocking-large-scale-automata-processing-on-gpus/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 9A · ngAP：GPU 上的非阻塞大规模自动机处理"
+    },
+    {
+      "title": "sIOPMP: Scalable and Efficient I/O Protection for TEEs",
+      "title_zh": "sIOPMP：面向 TEE 的可扩展高效 I/O 保护",
+      "url": "ASPLOS/2024/Session-10D/siopmp-scalable-and-efficient-i-o-protection-for-tees/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 10D · sIOPMP：面向 TEE 的可扩展高效 I/O 保护"
+    },
+    {
+      "title": "λFS:: A Scalable and Elastic Distributed File System Metadata Service using Serverless Functions",
+      "title_zh": "λFS：使用无服务器函数构建的可扩展弹性分布式文件系统元数据服务",
+      "url": "ASPLOS/2024/Session-4B/fs-a-scalable-and-elastic-distributed-file-system-metadata-service-using-serverless-functions/",
+      "conf": "ASPLOS 2024",
+      "summary": "ASPLOS 2024 · Session 4B · λFS：使用无服务器函数构建的可扩展弹性分布式文件系统元数据服务"
     },
     {
       "title": "Baleen: ML Admission & Prefetching for Flash Caches",
